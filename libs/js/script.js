@@ -162,8 +162,15 @@ animateSkillSquare();
 let index = 0;
 
 function updateSlider(sliderTrack) {
-  const imgWidth = sliderTrack.width() + 64;
-  sliderTrack.css("transform", `translateX(${-index * imgWidth}px)`);
+  const images = sliderTrack.find("img:visible");
+  if (!images.length) return;
+
+  const targetIndex = Math.max(0, Math.min(index, images.length - 1));
+  const firstImage = images.eq(0)[0];
+  const targetImage = images.eq(targetIndex)[0];
+  const offset = targetImage.offsetLeft - firstImage.offsetLeft;
+
+  sliderTrack.css("transform", `translateX(${-offset}px)`);
 }
 
 $(".map-switch-1").on("click", function () {
@@ -194,7 +201,7 @@ $(".map-switch-2").on("click", function () {
   });
 });
 
-$("#overview-switch").on("click", function () {
+const toggleMapOverview = () => {
   const isOverviewExpanded =
     $("#map-overview").attr("aria-expanded") === "true";
 
@@ -216,40 +223,14 @@ $("#overview-switch").on("click", function () {
   $(".slider-track").each(function () {
     $(this).css("transform", `translateX(0px)`);
   });
-});
+};
 
-$(".exit-overview").on("click", function () {
-  index = 0;
-  $(this).closest(".fixed").attr("aria-disabled", "true");
-  $("body").css("overflow", "auto");
-
-  $(".slider-track").each(function () {
-    $(this).css("transform", `translateX(0px)`);
-  });
-});
-
-$("#map-overview-button").on("click", function () {
-  $("#map-overview").attr("aria-disabled", "false");
-  $("body").css("overflow", "hidden");
-});
-
-$("#taskx-overview-button").on("click", function () {
-  $("#taskx-overview").attr("aria-disabled", "false");
-  $("body").css("overflow", "hidden");
-});
-
-$("#whatsong-overview-button").on("click", function () {
-  $("#whatsong-overview").attr("aria-disabled", "false");
-  $("body").css("overflow", "hidden");
-});
-
-$("#hackernews-overview-button").on("click", function () {
-  $("#hackernews-overview").attr("aria-disabled", "false");
-  $("body").css("overflow", "hidden");
-});
-$("#directory-overview-button").on("click", function () {
-  $("#directory-overview").attr("aria-disabled", "false");
-  $("body").css("overflow", "hidden");
+$("#overview-switch").on("click", toggleMapOverview);
+$("#overview-switch").on("keydown", function (e) {
+  if (e.key === "Enter" || e.key === " ") {
+    e.preventDefault();
+    toggleMapOverview();
+  }
 });
 
 $(".next-photo").on("click", function () {
@@ -265,12 +246,25 @@ $(".next-photo").on("click", function () {
 });
 
 $(".prev-photo").on("click", function () {
-  let sliderTrack = $(this).closest(".slider-container").find(".slider-track");
+  let sliderTrack = $(this)
+    .closest(".slider-container")
+    .find(".slider-track:visible");
 
   if (index > 0) {
     index--;
     updateSlider(sliderTrack);
   }
+});
+
+$(window).on("resize", function () {
+  $(".slider-track").each(function () {
+    const sliderTrack = $(this);
+    const images = sliderTrack.find("img:visible");
+    if (!images.length) return;
+
+    index = Math.min(index, images.length - 1);
+    updateSlider(sliderTrack);
+  });
 });
 
 $(".prev-photo").on("mouseenter", function () {

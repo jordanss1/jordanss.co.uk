@@ -1,5 +1,228 @@
-@import 'tailwindcss';
-@config "../../tailwind.config.js";
+@import "tailwindcss";
 
-@tailwind utilities;
+@source "../../index.html";
+@source "../../html/*.html";
 
+/* Custom theme */
+@theme {
+  /* ----------------------------------------
+     Breakpoints
+  ---------------------------------------- */
+
+  --breakpoint-xs: 424px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 1024px;
+  --breakpoint-lg: 1280px;
+  --breakpoint-xl: 1920px;
+
+  /* ----------------------------------------
+     Fonts
+  ---------------------------------------- */
+
+  --font-quantico: Quantico, Arial, sans-serif;
+  --font-oxanium: Oxanium, Arial, sans-serif;
+  --font-abel: Abel, Arial, sans-serif;
+
+  /* ----------------------------------------
+     Colours
+  ---------------------------------------- */
+
+  --color-yellow-50: #fdffcc;
+  --color-yellow-100: #faff99;
+  --color-yellow-200: #f4ff66;
+  --color-yellow-300: #efff33;
+  --color-yellow-400: #ecff00;
+  --color-yellow-500: #d4e600;
+  --color-yellow-600: #bccc00;
+  --color-yellow-700: #a3b300;
+  --color-yellow-800: #8b9900;
+  --color-yellow-900: #727f00;
+
+  /* ----------------------------------------
+     Animation definitions
+  ---------------------------------------- */
+
+  --animate-start_absolute: startAbsolute 500ms forwards;
+  --animate-end_absolute: endAbsolute 1s forwards;
+
+  --animate-fall: fall 5s linear var(--fall-delay) infinite;
+  --animate-blink: blink 500ms linear infinite;
+
+  --animate-typing:
+    typing 4s steps(25, end) infinite, blink_caret 0.5s step-end infinite;
+
+  --animate-explosion: explosion 5s linear var(--fall-delay) infinite;
+
+  --animate-scale_then_transform: scale_then_transform 1.5s ease-in-out 0.3s
+    forwards;
+
+  --animate-reverse_scale_transform: reverse_scale_transform 1.5s ease-in-out
+    forwards;
+
+  /* ----------------------------------------
+     Keyframes
+  ---------------------------------------- */
+
+  @keyframes startAbsolute {
+    0% {
+      position: absolute;
+    }
+    100% {
+      position: relative;
+    }
+  }
+
+  @keyframes endAbsolute {
+    0% {
+      position: relative;
+    }
+    100% {
+      position: absolute;
+    }
+  }
+
+  @keyframes reverse_scale_transform {
+    0% {
+      transform: scale(2) perspective(7em) rotate3d(50, 20, 100, 23deg)
+        translateZ(-10px);
+    }
+    30% {
+      transform: scale(2) perspective(0.9em) rotate3d(0, 0, 0, 0deg)
+        translateZ(0px);
+    }
+    100% {
+      transform: scale(1) perspective(0.9em) rotate3d(0, 0, 0, 0deg)
+        translateZ(0px);
+    }
+  }
+
+  @keyframes scale_then_transform {
+    0% {
+      transform: scale(1) perspective(4em) rotate3d(0, 0, 0, 0deg)
+        translateZ(0px);
+    }
+    75% {
+      transform: scale(2) perspective(7em) rotate3d(50, 20, 100, 23deg)
+        translateZ(-10px);
+    }
+    100% {
+      transform: scale(2) perspective(7em) rotate3d(50, 20, 100, 23deg)
+        translateZ(-10px);
+    }
+  }
+
+  @keyframes fall {
+    0% {
+      transform: translateY(-100%);
+      opacity: 1;
+    }
+    7% {
+      opacity: var(--middle-opacity, 0.4);
+    }
+    10% {
+      transform: translateY(90vh);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(90vh);
+      opacity: 0;
+    }
+  }
+
+  @keyframes blink {
+    25% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0;
+    }
+    75% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes explosion {
+    0% {
+      box-shadow: 0 0 15px 25px var(--explosion-color);
+    }
+    2% {
+      box-shadow: 0 0 0 0 var(--explosion-color);
+    }
+    100% {
+      box-shadow: 0 0 0 0 var(--explosion-color);
+    }
+  }
+
+  @keyframes typing {
+    0% {
+      width: 0%;
+    }
+    66% {
+      width: 100%;
+    }
+    100% {
+      width: 100%;
+    }
+  }
+
+  @keyframes blink_caret {
+    from {
+      border-color: transparent;
+    }
+    50% {
+      border-color: white;
+    }
+    to {
+      border-color: transparent;
+    }
+  }
+}
+
+@layer components {
+  .project-body {
+    @apply bg-[#07070a] text-white;
+  }
+
+  .project-body a:focus-visible {
+    @apply outline-2 outline-offset-[3px] outline-[#fbbf24];
+  }
+
+  .project-header {
+    @apply sticky top-0 z-50 flex items-center justify-between gap-4 border-b border-[rgba(148,163,184,0.22)] bg-[rgba(3,3,11,0.88)] px-5 py-[0.9rem] font-oxanium backdrop-blur-md;
+  }
+
+  .project-header__brand {
+    @apply font-quantico text-xl font-bold tracking-[0.04em] text-amber-400 no-underline transition-[color,transform] duration-150 ease-out;
+  }
+
+  .project-header__brand:hover {
+    @apply -translate-y-px text-[#fef08a];
+  }
+
+  .project-header__back {
+    @apply inline-flex items-center gap-[0.55rem] rounded-md border border-[rgba(148,163,184,0.35)] px-[0.85rem] py-2 text-[0.95rem] text-slate-200 no-underline transition-[background-color,border-color,color,transform] duration-150 ease-out;
+  }
+
+  .project-header__back:hover {
+    @apply -translate-y-px border-[rgba(251,191,36,0.6)] bg-[rgba(94,24,225,0.25)] text-[#fef3c7];
+  }
+
+  .project-page {
+    @apply min-h-[calc(100vh_-_65px)] bg-fixed [background-image:linear-gradient(111.4deg,rgba(7,7,9,1)_6.5%,#0c1878_93.2%)];
+  }
+
+  .project-gallery {
+    @apply w-full;
+  }
+
+  .project-page__inner {
+    @apply mx-auto  w-full px-[clamp(1rem,4vw,4rem)] pt-6 pb-12 sm:px-[clamp(1.75rem,4vw,4rem)] sm:pt-10 sm:pb-14;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .project-header__brand,
+    .project-header__back {
+      @apply transition-none;
+    }
+  }
+}
