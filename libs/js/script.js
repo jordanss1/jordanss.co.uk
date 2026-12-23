@@ -388,3 +388,53 @@ $("#contact-button").on("click", async function (e) {
     contactSending = false;
   }
 });
+
+// Scroll-driven home hero transition
+(() => {
+  const home = document.getElementById("home");
+  const content = document.querySelector(".home-scroll-content");
+  const blackout = document.querySelector(".home-blackout");
+
+  if (!home || !content || !blackout) return;
+
+  const clamp = (value, min = 0, max = 1) =>
+    Math.min(max, Math.max(min, value));
+  const easeIn = (t) => t * t;
+  const smoothstep = (t) => t * t * (3 - 2 * t);
+
+  content.style.willChange = "transform, opacity";
+  blackout.style.willChange = "opacity";
+
+  let ticking = false;
+
+  const update = () => {
+    const rect = home.getBoundingClientRect();
+    const height = rect.height || window.innerHeight || 1;
+    const progress = clamp(-rect.top / height);
+
+    const exitProgress = clamp((progress - 0.35) / 0.2);
+    const easedExit = easeIn(exitProgress);
+    const translateX = Math.min(window.innerWidth * 0.3, 300) * easedExit;
+    const fadeProgress = clamp(exitProgress / 0.95);
+    const fadeOut = 1 - Math.pow(1 - fadeProgress, 2);
+
+    content.style.opacity = (1 - fadeOut).toFixed(3);
+    content.style.transform = `translate3d(${translateX.toFixed(2)}px, 0, 0)`;
+    content.style.pointerEvents = fadeProgress >= 1 ? "none" : "";
+
+    const blackoutProgress = clamp((progress - 0.2) / 0.3);
+    blackout.style.opacity = smoothstep(blackoutProgress).toFixed(3);
+
+    ticking = false;
+  };
+
+  const requestUpdate = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(update);
+  };
+
+  window.addEventListener("scroll", requestUpdate, { passive: true });
+  window.addEventListener("resize", requestUpdate);
+  update();
+})();

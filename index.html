@@ -109,135 +109,114 @@
 
       <section
         id="home"
-        class="h-screen p-4 flex justify-center items-center relative contain-layout bg-[linear-gradient(197deg,_#130f40_0%,_#000000_74%)]"
+        class="h-screen overflow-hidden p-4 flex justify-center items-center relative contain-layout bg-[linear-gradient(197deg,_#130f40_0%,_#000000_74%)]"
       >
         <div
-          class="top-0 w-1 rounded-full left-[15%] [--explosion-color:#efff33] animate-explosion absolute [--fall-delay:1s]"
-        ></div>
-        <div
-          class="top-0 w-1 left-[45%] [--explosion-color:#efff33] animate-explosion rounded-full absolute [--fall-delay:2s]"
-        ></div>
-        <div
-          class="top-0 w-1 left-[5%] [--explosion-color:#efff33] animate-explosion rounded-full absolute [--fall-delay:0.5s]"
-        ></div>
-        <div
-          class="top-0 w-1 left-[15%] [--explosion-color:#ff1d6c] animate-explosion rounded-full absolute [--fall-delay:3.5s]"
-        ></div>
-        <div
-          class="top-0 w-1 left-[55%] [--explosion-color:#ff1d6c] animate-explosion rounded-full absolute [--fall-delay:2s]"
-        ></div>
-        <div
-          class="top-0 w-1 left-[95%] [--explosion-color:#ff1d6c] animate-explosion rounded-full absolute [--fall-delay:0s]"
-        ></div>
-        <div
-          class="top-0 w-1 left-1/2 [--explosion-color:#93ff2d] animate-explosion rounded-full absolute [--fall-delay:3s]"
-        ></div>
-        <div
-          class="top-0 w-1 left-1/2 [--explosion-color:#93ff2d] animate-explosion rounded-full absolute [--fall-delay:1.3s]"
-        ></div>
-        <div
-          class="top-0 w-1 left-3/4 [--explosion-color:#93ff2d] animate-explosion rounded-full absolute [--fall-delay:0.3s]"
-        ></div>
-
-        <div
-          class="bg-yellow-400 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#efff33,_0_0_20px_#efff33] [--fall-delay:1s] transition-all transform h-36 w-1 absolute left-[15%]"
-        ></div>
-        <div
-          class="bg-yellow-400 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#efff33,_0_0_20px_#efff33] [--fall-delay:2s] transition-all transform h-36 w-1 absolute left-[45%]"
-        ></div>
-        <div
-          class="bg-yellow-400 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#efff33,_0_0_20px_#efff33] [--fall-delay:0.5s] transition-all transform h-36 w-1 absolute left-[5%]"
-        ></div>
-        <div
-          class="bg-red-500 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#ff1d6c,_0_0_30px_#ff1d6c] [--fall-delay:2s] transition-all transform h-36 w-1 absolute !border !border-blue-600 left-[55%]"
-        ></div>
-        <div
-          class="bg-red-500 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#ff1d6c,_0_0_30px_#ff1d6c] [--fall-delay:3.5s] transition-all transform h-36 w-1 absolute !border !border-blue-600 left-[15%]"
-        ></div>
-        <div
-          class="bg-red-500 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#ff1d6c,_0_0_30px_#ff1d6c] [--fall-delay:0s] transition-all transform h-36 w-1 absolute !border !border-blue-600 left-[95%]"
-        ></div>
-        <div
-          class="bg-green-700 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#93ff2d,_0_0_30px_#6cd20c] [--fall-delay:3s] transition-all transform h-36 w-1 absolute border-blue-600 left-1/2"
-        ></div>
-        <div
-          class="bg-green-700 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#93ff2d,_0_0_30px_#6cd20c] [--fall-delay:1.3s] transition-all transform h-36 w-1 absolute border-blue-600 left-1/2"
-        ></div>
-        <div
-          class="bg-green-700 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#93ff2d,_0_0_30px_#6cd20c] [--fall-delay:0.3s] transition-all transform h-36 w-1 absolute border-blue-600 left-3/4"
-        ></div>
-        <div
-          class="p-2 xs:p-6 w-full md:h-60 xs:h-52 h-[133px] max-w-lg md:max-w-3xl flex justify-center bg-[#160c3d] rounded-sm fixed"
+          class="home-ambient pointer-events-none absolute inset-x-0 top-0 z-0 h-[62%] overflow-hidden"
+          aria-hidden="true"
         >
           <div
-            class="absolute w-[90%] xs:w-[85%] opacity-100 md:opacity-80 sm:w-full h-[25%] xs:h-[20%] bg-[#3e30ba] transform-[perspective(3.9em)_rotatex(13deg)] top-[150%] scale-y-[.8] blur-2xl"
+            class="animate-home-pulse motion-reduce:animate-none absolute -top-24 left-[4%] h-[28rem] w-[28rem] rounded-full bg-[radial-gradient(circle,rgba(112,84,255,0.78),rgba(28,20,120,0.25)_55%,transparent_74%)] mix-blend-screen blur-3xl"
+          ></div>
+          <div
+            class="animate-home-pulse motion-reduce:animate-none absolute -top-32 right-[6%] h-[26rem] w-[26rem] rounded-full bg-[radial-gradient(circle,rgba(0,220,255,0.55),rgba(20,100,190,0.18)_55%,transparent_74%)] mix-blend-screen blur-3xl [animation-delay:2.2s]"
+          ></div>
+          <div
+            class="animate-home-grid motion-reduce:animate-none absolute inset-0 mix-blend-screen [background-image:linear-gradient(to_right,rgba(140,210,255,0.2)_1px,transparent_1px),linear-gradient(to_bottom,rgba(140,210,255,0.2)_1px,transparent_1px)] [background-size:44px_44px]"
+          ></div>
+          <div
+            class="animate-home-grid motion-reduce:animate-none absolute inset-0 mix-blend-screen [animation-delay:1.4s] [background-image:linear-gradient(to_right,rgba(120,150,255,0.14)_1px,transparent_1px),linear-gradient(to_bottom,rgba(120,150,255,0.14)_1px,transparent_1px)] [background-size:132px_132px]"
           ></div>
         </div>
         <div
-          class="p-2 xs:!p-6 outline-2 outline outline-[#3400ff] !shadow-[0_0_2em_0px_black,inset_0_0_1em_5px_#110e3b,0_0_1em_5px_#110e3b] relative backdrop-blur-lg backdrop-saturate-200 overflow-hidden w-full max-w-lg md:max-w-3xl flex justify-center bg-[#160c3d] rounded-sm z-10"
-        >
-          <div class="h-full w-screen absolute bottom-1 -z-10">
+          class="max-sm:animate-none z-[1] top-0 w-1 rounded-full left-[15%] [--explosion-color:#efff33] animate-explosion absolute [animation-delay:1s]"
+        ></div>
+        <div
+          class="max-sm:animate-none z-[1] top-0 w-1 left-[45%] [--explosion-color:#efff33] animate-explosion rounded-full absolute [animation-delay:2s]"
+        ></div>
+        <div
+          class="max-sm:animate-none z-[1] top-0 w-1 left-[5%] [--explosion-color:#efff33] animate-explosion rounded-full absolute [animation-delay:0.5s]"
+        ></div>
+        <div
+          class="max-sm:animate-none z-[1] top-0 w-1 left-[15%] [--explosion-color:#ff1d6c] animate-explosion rounded-full absolute [animation-delay:3.5s]"
+        ></div>
+        <div
+          class="max-sm:animate-none z-[1] top-0 w-1 left-[55%] [--explosion-color:#ff1d6c] animate-explosion rounded-full absolute [animation-delay:2s]"
+        ></div>
+        <div
+          class="max-sm:animate-none z-[1] top-0 w-1 left-[95%] [--explosion-color:#ff1d6c] animate-explosion rounded-full absolute [animation-delay:0s]"
+        ></div>
+        <div
+          class="max-sm:animate-none z-[1] top-0 w-1 left-1/2 [--explosion-color:#93ff2d] animate-explosion rounded-full absolute [animation-delay:3s]"
+        ></div>
+        <div
+          class="max-sm:animate-none z-[1] top-0 w-1 left-1/2 [--explosion-color:#93ff2d] animate-explosion rounded-full absolute [animation-delay:1.3s]"
+        ></div>
+        <div
+          class="max-sm:animate-none z-[1] top-0 w-1 left-3/4 [--explosion-color:#93ff2d] animate-explosion rounded-full absolute [animation-delay:0.3s]"
+        ></div>
+
+        <div
+          class="z-[1] bg-yellow-400 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#efff33,_0_0_20px_#efff33] [animation-delay:1s] transition-all transform h-36 w-1 absolute left-[15%]"
+        ></div>
+        <div
+          class="z-[1] bg-yellow-400 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#efff33,_0_0_20px_#efff33] [animation-delay:2s] transition-all transform h-36 w-1 absolute left-[45%]"
+        ></div>
+        <div
+          class="z-[1] bg-yellow-400 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#efff33,_0_0_20px_#efff33] [animation-delay:0.5s] transition-all transform h-36 w-1 absolute left-[5%]"
+        ></div>
+        <div
+          class="z-[1] bg-red-500 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#ff1d6c,_0_0_30px_#ff1d6c] [animation-delay:2s] transition-all transform h-36 w-1 absolute !border !border-blue-600 left-[55%]"
+        ></div>
+        <div
+          class="z-[1] bg-red-500 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#ff1d6c,_0_0_30px_#ff1d6c] [animation-delay:3.5s] transition-all transform h-36 w-1 absolute !border !border-blue-600 left-[15%]"
+        ></div>
+        <div
+          class="z-[1] bg-red-500 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#ff1d6c,_0_0_30px_#ff1d6c] [animation-delay:0s] transition-all transform h-36 w-1 absolute !border !border-blue-600 left-[95%]"
+        ></div>
+        <div
+          class="z-[1] bg-green-700 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#93ff2d,_0_0_30px_#6cd20c] [animation-delay:3s] transition-all transform h-36 w-1 absolute border-blue-600 left-1/2"
+        ></div>
+        <div
+          class="z-[1] bg-green-700 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#93ff2d,_0_0_30px_#6cd20c] [animation-delay:1.3s] transition-all transform h-36 w-1 absolute border-blue-600 left-1/2"
+        ></div>
+        <div
+          class="z-[1] bg-green-700 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] rounded-full -top-40 drop-shadow-[0_0_10px_#93ff2d,_0_0_30px_#6cd20c] [animation-delay:0.3s] transition-all transform h-36 w-1 absolute border-blue-600 left-3/4"
+        ></div>
+        <div
+          class="home-blackout pointer-events-none absolute inset-0 z-[5] bg-black opacity-0"
+          aria-hidden="true"
+        ></div>
+        <div class="home-scroll-content relative isolate z-10 w-full max-w-4xl">
+          <div class="flex w-full flex-col items-center gap-4">
             <div
-              class="bg-yellow-400 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] blur-lg -top-40 drop-shadow-[0_0_10px_#efff33,_0_0_20px_#efff33] [--fall-delay:1.2s] transition-all transform h-36 w-1 absolute left-[15%]"
-            ></div>
-            <div
-              class="bg-yellow-400 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] blur-lg -top-40 drop-shadow-[0_0_10px_#efff33,_0_0_20px_#efff33] [--fall-delay:2.2s] transition-all transform h-36 w-1 absolute left-[45%]"
-            ></div>
-            <div
-              class="bg-yellow-400 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] blur-lg -top-40 drop-shadow-[0_0_10px_#efff33,_0_0_20px_#efff33] [--fall-delay:0.7s] transition-all transform h-36 w-1 absolute left-[5%]"
-            ></div>
-            <div
-              class="bg-red-500 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] blur-lg -top-40 drop-shadow-[0_0_10px_#ff1d6c,_0_0_30px_#ff1d6c] [--fall-delay:2.2s] transition-all transform h-36 w-1 absolute !border !border-blue-600 left-[55%]"
-            ></div>
-            <div
-              class="bg-red-500 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] blur-lg -top-40 drop-shadow-[0_0_10px_#ff1d6c,_0_0_30px_#ff1d6c] [--fall-delay:3.7s] transition-all transform h-36 w-1 absolute !border !border-blue-600 left-[15%]"
-            ></div>
-            <div
-              class="bg-red-500 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] blur-lg -top-40 drop-shadow-[0_0_10px_#ff1d6c,_0_0_30px_#ff1d6c] [--fall-delay:0.2s] transition-all transform h-36 w-1 absolute !border !border-blue-600 left-[95%]"
-            ></div>
-            <div
-              class="bg-green-700 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] blur-lg -top-40 drop-shadow-[0_0_10px_#93ff2d,_0_0_30px_#6cd20c] [--fall-delay:3.2s] transition-all transform h-36 w-1 absolute border-blue-600 left-1/2"
-            ></div>
-            <div
-              class="bg-green-700 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] blur-lg -top-40 drop-shadow-[0_0_10px_#93ff2d,_0_0_30px_#6cd20c] [--fall-delay:1.5s] transition-all transform h-36 w-1 absolute border-blue-600 left-1/2"
-            ></div>
-            <div
-              class="bg-green-700 animate-fall xs:[--middle-opacity:.4] [--middle-opacity:0] blur-lg -top-40 drop-shadow-[0_0_10px_#93ff2d,_0_0_30px_#6cd20c] [--fall-delay:0.5s] transition-all transform h-36 w-1 absolute border-blue-600 left-3/4"
-            ></div>
-          </div>
-          <div
-            class="grid grid-cols-[auto_1fr] gap-2 xs:gap-4 w-full items-center"
-          >
-            <div
-              class="border-white border-4 size-20 min-[368px]:size-24 xs:size-28 md:size-44 shadow-[30px_0px_40px_red_inset,_-25px_-25px_30px_green_inset] flex justify-center items-center rounded-full relative"
+              class="border-white border-4 h-74 w-92 shadow-[30px_0px_40px_red_inset,_-25px_-25px_30px_green_inset] flex justify-center items-center rounded-full relative"
             >
               <img
                 src="/libs/css/assets/images/sticker(11).png"
-                class="relative top-0.5 md:top-0 md:w-[170px] md:h-44 md:max-w-none"
+                class="relative -top-2"
               />
             </div>
-            <div class="flex flex-col gap-4">
+            <div class="flex w-full flex-col items-center gap-6">
               <h1
-                class="font-quantico m-auto font-bold text-2xl xs:text-3xl sm:text-4xl md:text-[80px] drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] whitespace-nowrap text-slate-100"
+                class="font-quantico m-auto mt-6 font-bold text-5xl xs:text-6xl sm:text-[90px] drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] whitespace-nowrap text-slate-100"
               >
                 Jordan Shade
               </h1>
               <div
-                class="grid md:grid-cols-[1fr_40px] grid-cols-[1fr_20px] items-center mx-auto min-[368px]:w-[70%] w-[90%] xs:w-[80%] xs:ml-auto justify-items-center gap-2 md:gap-3 xs:mr-10 sm:mx-auto mb-0 xs:mb-5"
+                class="grid grid-cols-[auto] items-center mx-auto w-fit justify-items-center gap-2 md:gap-3 sm:mx-auto mb-0 xs:mb-5"
               >
                 <h2
                   id="occupation"
-                  class="font-oxanium text-xs xs:text-sm xs:w-auto sm:text-xl md:text-4xl overflow-hidden whitespace-nowrap relative max-w-fit delay-1000 tracking-wide text-slate-100 border-r ml-auto"
+                  class="font-oxanium xs:w-auto -mt-2 text-2xl xs:text-3xl md:text-4xl md:mt-0 overflow-hidden whitespace-nowrap relative max-w-fit delay-1000 tracking-wide text-slate-100 border-r ml-auto"
                 >
                   Frontend Developer
                 </h2>
-                <div
-                  class="md:size-9 size-5 min-w-5 xs:size-6 xs:min-w-6 md:min-w-8"
-                >
+                <div class="hidden">
                   <img class="" src="/libs/css/assets/images/syntax-1.svg" />
                 </div>
               </div>
-              <div class="ml-auto flex gap-2">
+              <div class="flex gap-2">
                 <a
                   title="https://www.github.com/jordanss1"
                   href="https://www.github.com/jordanss1"
@@ -245,12 +224,20 @@
                   class="cursor-pointer p-2 group flex justify-center items-center"
                 >
                   <i
-                    class="fa-brands fa-github text-slate-100 group-hover:text-white group-active:text-white transition-all duration-300 group-hover:scale-110 group-active:scale-110 group-hover:translate-y-0.5 group-active:translate-y-0.5 ease-out sm:text-2xl text-lg xs:text-xl"
+                    class="fa-brands fa-github text-slate-100 group-hover:text-white group-active:text-white transition-all duration-300 group-hover:scale-110 group-active:scale-110 group-hover:translate-y-0.5 group-active:translate-y-0.5 ease-out mt-0 sm:mt-2 text-5xl sm:text-6xl"
                   ></i>
                 </a>
               </div>
             </div>
           </div>
+        </div>
+        <div
+          class="pointer-events-none absolute inset-x-0 top-[calc(50%_+_1rem)] scale-x-115 z-0 mx-auto h-102 w-full transform-[perspective(9.9em)_rotatex(38deg)] scale-y-[.8] border-t border-[rgba(62,48,186,0.35)] bg-[linear-gradient(#00000052,#2218641f_55%,#0000_92%)]"
+          aria-hidden="true"
+        >
+          <div
+            class="h-full w-full [background-image:repeating-linear-gradient(90deg,#7896ff12_0_1px,#0000_1px_36px)] [mask-image:linear-gradient(to_bottom,#000000_90%,#00000030_100%)] [-webkit-mask-image:linear-gradient(to_bottom,#000000_90%,#00000030_100%)]"
+          ></div>
         </div>
       </section>
       <section
