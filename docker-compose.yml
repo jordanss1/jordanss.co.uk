@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile
     container_name: web4
     ports:
-      - 8080:8080
+      - "127.0.0.1:8080:8080"
     depends_on:
       - api4
     develop:
@@ -17,26 +17,19 @@ services:
           target: /etc/nginx/conf.d/
           action: rebuild
     restart: no
-    env_file:
-      - ./.env
 
   api4:
     build:
       context: ./libs/php
       dockerfile: Dockerfile
-      args:
-        SMTP_USER: ${SMTP_USER}
-        SMTP_EMAIL: ${SMTP_EMAIL}
-        SMTP_SERVER: ${SMTP_SERVER}
-        PASSWORD: ${PASSWORD}
     ports:
-      - 9000:9000
+      - "127.0.0.1:9000:9000"
     container_name: api4
     restart: no
+    env_file:
+      - ./.env
     develop:
       watch:
         - path: ./libs/php
           target: /var/www/html/
           action: sync
-    env_file:
-      - ./.env
