@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Doublemap is a mapping project offering modern points of interest and historical map views." />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/libs/css/styles.css" />
+    <link rel="stylesheet" href="/libs/css/output.css" />
+    <link href="/assets/font-awesome/css/fontawesome.css" rel="stylesheet" />
+    <link href="/assets/font-awesome/css/regular.css" rel="stylesheet" />
+    <link href="/assets/font-awesome/css/solid.css" rel="stylesheet" />
+    <link href="/assets/font-awesome/css/brands.css" rel="stylesheet" />
+    <title>Doublemap | Jordan S.</title>
+  </head>
+  <body class="project-body">
+    <header class="project-header">
+      <a href="/" class="project-header__brand">Jordan S.</a>
+      <a href="/#portfolio" class="project-header__back">
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+        Back to portfolio
+      </a>
+    </header>
+
+    <main class="project-page">
+      <div id="map-overview" class="group/container" aria-expanded="false">
+        <div class="project-gallery">
+          <div
+                                class="[box-shadow:rgba(0,_0,_0,_0.4)_0px_2px_4px,_rgba(0,_0,_0,_0.3)_0px_7px_13px_-3px,_rgba(0,_0,_0,_0.2)_0px_-3px_0px_inset] [background:conic-gradient(from_90deg_at_50%_125%,_#20b2aa,_#135da5,_#0d0895,_#4b0082,_#4b0082,_#0d0895,_#135da5,_#20b2aa)] overflow-hidden relative p-8 xs:p-14 md:p-36 slider-container h-full"
+                              >
+                                <div
+                                  class="absolute flex delay-75 transition-all ease-in-out [background:linear-gradient(to_right,_var(--left-grad,rgba(0,_0,_0,_0.5)),_rgba(0,_0,_0,_0)_20%,_rgba(0,_0,_0,_0)_80%,_var(--right-grad,rgba(0,_0,_0,_0.5))),_linear-gradient(to_bottom,_rgba(0,_0,_0,_0.3),_rgba(0,_0,_0,_0)_20%,_rgba(0,_0,_0,_0)_80%,_rgba(0,_0,_0,_0.3))] justify-between bottom-0 w-full h-full items-center left-0 z-10"
+                                >
+                                  <button
+                                    class="h-full w-20 xs:w-32 transition-all ease-in-out p-4 cursor-pointer group prev-photo"
+                                  >
+                                    <i
+                                      class="fa-solid fa-angle-left text-[70px] transition-all ease-in-out group-hover:text-slate-300 text-slate-400"
+                                    ></i>
+                                  </button>
+                                  <button
+                                    class="h-full w-20 xs:w-32 transition-all ease-in-out p-4 cursor-pointer group next-photo"
+                                  >
+                                    <i
+                                      class="fa-solid fa-angle-right text-[70px] transition-all ease-in-out group-hover:text-slate-300 text-slate-400"
+                                    ></i>
+                                  </button>
+                                </div>
+                                <div
+                                  class="flex group-aria-expanded/container:hidden gap-16 mx-[15%] sm:mx-0 max-w-xs sm:max-w-none slider-track transition-all ease-in-out duration-1000 h-full"
+                                >
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap1-1.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap1-1.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap1-2.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap1-2.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap1-3.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap1-3.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap1-4.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap1-4.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap1-5.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap1-6.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap1-7.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap1-8.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap1-5.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap1-6.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap1-7.webp"
+                                    alt=""
+                                  />
+                                </div>
+                                <div
+                                  class="hidden group-aria-expanded/container:flex gap-16 mx-[15%] sm:mx-0 max-w-xs sm:max-w-none slider-track transition-all ease-in-out duration-1000 h-full"
+                                >
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap2-1.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap2-1.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap2-2.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap2-2.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap2-3.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap2-3.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap2-4.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap2-4.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
+                                    src="/libs/css/assets/images/projects/desktop/doublemap2-5.webp"
+                                    alt=""
+                                  />
+                                  <img
+                                    class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
+                                    src="/libs/css/assets/images/projects/mobile/doublemap2-5.webp"
+                                    alt=""
+                                  />
+                                </div>
+                              </div>
+        </div>
+        <div class="project-page__inner">
+          <div
+            class="flex items-baseline drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] mb-2"
+          >
+            <h4
+              class="font-oxanium w-full py-2 text-amber-400 text-2xl sm:text-3xl lg:text-4xl"
+            >
+              Doublemap
+              <div
+                role="button"
+                id="overview-switch"
+                tabindex="0"
+                class="block cursor-pointer group xs:inline xs:ml-0 ml-4 relative"
+              >
+                <span
+                  class="text-xs xs:text-sm sm:text-lg transition-all ease-out text-slate-400 group-active:text-slate-300 group-hover:text-slate-300 ml-2 inline group-aria-expanded/container:hidden"
+                >
+                  mapbox version
+                </span>
+                <span
+                  class="text-xs xs:text-sm sm:text-lg transition-all ease-out text-slate-400 group-hover:text-slate-300 ml-2 hidden group-aria-expanded/container:inline"
+                >
+                  leaflet version
+                </span>
+                <i
+                  class="fa-solid fa-right-left transition-all ease-out group-hover:scale-105 group-active:scale-105 text-xs xs:text-sm ml-2 text-slate-400 group-hover:text-slate-300 group-active:text-slate-300"
+                ></i>
+              </div>
+            </h4>
+
+          </div>
+          <div
+            class="w-full h-full flex md:flex-row flex-col justify-between gap-8 p-1 xs:p-2"
+          >
+            <div
+              class="md:flex-shrink md:basis-2/3 md:min-w-[500px] py-2 md:p-2 lg:min-w-[600px]"
+            >
+              <h4
+                class="font-oxanium w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_5px,_rgb(240_46_170_/28%)_0px_5px,_rgb(52_105_170)_0px_10px,_rgb(240_46_170_/0%)_0px_17px] before:absolute before:content-[''] before:w-2 before:h-5 before:bg-slate-200 before:left-0 before:top-3 text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-2"
+              >
+                Overview
+              </h4>
+              <div class="block group-aria-expanded/container:hidden">
+                <div
+                  class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+                >
+                  The Mapbox version of Doublemap uses JQuery with a PHP
+                  backend and MySQL for database needs. Tailwind was used to
+                  give the application a decent feel and design. It was
+                  deployed using Docker on a VPS with an Nginx container and a
+                  PHP-FPM container. The map has a
+                  <span class="font-bold">modern</span>
+                  side and a
+                  <span class="font-bold">historical</span>
+                  side.
+                  <div class="mt-2">
+                    The modern side delivers:
+                    <ul class="list-disc first:mt-2 *:mb-2 last:mb-0 px-8">
+                      <li>
+                        Points of interest based on where the map is centered
+                        using the OpenStreetMap Overpass API. The user can
+                        expand the search for POIs at will.
+                      </li>
+                      <li>
+                        A search box that uses the Mapbox Search API to
+                        deliver countries, regions, cities, towns and streets.
+                      </li>
+                      <li>
+                        Users can select countries with the cursor or the
+                        select box and get information on a countries
+                        population, capital, region etc.
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="mt-2">
+                    The historical side delivers:
+                    <ul class="list-disc first:mt-2 *:mb-2 last:mb-0 px-8">
+                      <li>
+                        A range slider allowing users to choose a day of the
+                        year where the Wikipedia 'On This Day' API is used and
+                        combined with ChatGPT API to convert events to
+                        latitude and longitude that can be mapped.
+                      </li>
+                      <li>
+                        OpenHistoricalMap API is used so when users choose an
+                        event in time the tiles on the map change to represent
+                        the year in question, giving a context to the event.
+                      </li>
+                      <li>
+                        Users can select countries with the cursor or the
+                        select box where the history of that country is
+                        retrieved from Wikipedia and presented to the user.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <h4
+                  class="font-oxanium w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_5px,_rgb(240_46_170_/28%)_0px_5px,_rgb(52_105_170)_0px_10px,_rgb(240_46_170_/0%)_0px_17px] before:absolute before:content-[''] before:w-2 before:h-5 before:bg-slate-200 before:left-0 before:top-3 text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-2"
+                >
+                  Challenges and Solutions
+                </h4>
+                <div
+                  class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+                >
+                  There were many challenges and things I had to experiment
+                  with while creating this map but I will name the most
+                  significant:
+                  <ul class="list-disc first:mt-2 *:mb-2 last:mb-0 px-8">
+                    <li>
+                      <span class="font-bold">Challenge 1:</span>
+                      Is there an API that provides historical events with
+                      latitude and longitude? If not, how can this be done and
+                      what possible solutions are there?
+                    </li>
+                    <li>
+                      <span class="font-bold">Challenge 2:</span>
+                      ChatGPT API costs and can be slow in response especially
+                      GPT-4. GPT-3 is not accurate and can't be trusted, how
+                      can I get this working?
+                    </li>
+                    <li>
+                      <span class="font-bold">Challenge 3:</span>
+                      Mapbox also costs after a certain amount of requests,
+                      how can I ensure I don't go over this limit?
+                    </li>
+                  </ul>
+                </div>
+                <div class="p-2">
+                  <h4
+                    class="font-oxanium w-fit text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-2 -translate-x-4"
+                  >
+                    Solution 1
+                  </h4>
+                  <p
+                    class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 mb-1 pb-0"
+                  >
+                    After a few weeks of research I realised my needs were
+                    very niche and no API would provide what I needed. I knew
+                    Wikipedia would be a great resource but didn't know where
+                    to start. After researching the API I found 'On This Day'.
+                    Events that stretch back sometimes 2000 years -
+                    <span class="font-bold">perfect!</span>
+                    Wait, these events don't come with latitude and
+                    longitude...
+                  </p>
+                  <p
+                    class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 mb-1 pb-0"
+                  >
+                    On inspection the events have text with popular figures in
+                    pop culture, famous landmarks, and many times country,
+                    city or town names. There must be a way to deduce
+                    coordinates in this modern age if I have all this
+                    information to hand, right? Enter ChatGPT.
+                  </p>
+                  <p
+                    class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 mb-1 pb-0"
+                  >
+                    The answer was clear. ChatGPT excelled at this. Within
+                    these events are famous places, historical landmarks, and
+                    well-known figures. With the right approach, there had to
+                    be a way to extract locations. ChatGPT could recognize
+                    names and infer places even when they weren't explicitly
+                    mentioned. It wasn't just matching text - it was
+                    reasoning, connecting history, and filling in the gaps
+                    where a traditional API would fail. It could adapt, making
+                    it the perfect tool to bridge the missing latitude and
+                    longitude gap.
+                  </p>
+                  <h4
+                    class="font-oxanium w-fit text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-2 -translate-x-4"
+                  >
+                    Solution 2
+                  </h4>
+                  <p
+                    class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 mb-1 pb-0"
+                  >
+                    ChatGPT costs. After testing, GPT-3 is less expensive at
+                    the cost of reasoning and accuracy, struggling with
+                    ambiguous locations or missing context. It might recognize
+                    a famous landmark but fail entirely to provide its
+                    coordinates, even mixing up events (as they are sent in
+                    batches). GPT-4, on the other hand, excels with a better
+                    understanding of historical events, better disambiguation,
+                    and a good grasp of geographic clues. GPT-4 is much slower
+                    and costs more with much better results, while GPT-3 is
+                    much faster and cheaper with less accurate results.
+                    Solution?
+                  </p>
+                  <p
+                    class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 mb-1 pb-0"
+                  >
+                    I
+                    <span class="font-bold">had</span>
+                    to use GPT-4 otherwise this was pointless. Streaming the
+                    response to my PHP backend was the key to prevent
+                    timeouts. How to reduce costs overall? Storing the events
+                    was the key, that way a user makes one request for that
+                    specific day, I could be almost certain I wouldn't have to
+                    send the events to GPT ever again. Enter MySQL. After
+                    receiving the events back from ChatGPT I would fill my
+                    database up with the events. When a user selects the day
+                    again, the events would be ready, and if ChatGPT failed to
+                    provide coords for one of the events, I would send a batch
+                    of these events again on this new request. This worked
+                    surprisingly well!
+                  </p>
+                  <h4
+                    class="font-oxanium w-fit text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-2 -translate-x-4"
+                  >
+                    Solution 3
+                  </h4>
+                  <p
+                    class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 mb-1 pb-0"
+                  >
+                    This one is similar to the second problem and was a more
+                    easy solution. Loading the map and searching POIs go
+                    towards two seperate API calls that will cost after a
+                    certain amount of requests each month. Once again nothing
+                    a simple MySQL table can't solve.
+                  </p>
+                  <p
+                    class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 mb-1 pb-0"
+                  >
+                    I setup a table to track the amount of requests per API
+                    and increment the counts after each request. If the app is
+                    at the limit the request never makes it to Mapbox and a
+                    429 error is returned to the user letting them know no
+                    more requests can be made. To reset the request counts on
+                    the 1st of the month I created a scheduled event. Viola,
+                    problem solved.
+                  </p>
+                </div>
+              </div>
+              <div class="hidden group-aria-expanded/container:block">
+                <p
+                  class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+                >
+                  The leaflet version of Doublemap, Gazeteer, uses JQuery and
+                  PHP to perform routines retrieving news articles, wikipedia
+                  articles, country information, weather for the capital and
+                  providing a currency converter. Tailwind and Bootstrap give
+                  the app a modern and simple design. Docker was used for
+                  deployment on a VPS with an Nginx container and a PHP-FPM
+                  container.
+                </p>
+                <p
+                  class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 mb-1 pb-0"
+                >
+                  When a user first uses the map they are asked to give the
+                  map permission to access location using the Geolocation API.
+                  This is where the routine finds the coordinates and can
+                  select the correct country and query PHP to retrieve the
+                  country's information. There are also cities and airports
+                  pinned to the map and clustered.
+                </p>
+              </div>
+            </div>
+            <div
+              class="md:flex-shrink-[2] md:basis-1/3 md:ml-auto flex flex-col gap-4 mx-auto md:mr-0 md:max-w-none w-full md:w-fit h-fit p-0 xs:p-5 md:p-2"
+            >
+              <div class="">
+                <h4
+                  class="font-oxanium w-full md:w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_5px,_rgb(240_46_170_/28%)_0px_5px,_rgb(52_105_170)_0px_10px,_rgb(240_46_170_/0%)_0px_17px] before:absolute before:content-[''] before:w-2 before:h-5 before:bg-slate-200 before:left-0 before:top-3 text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-0"
+                >
+                  Skills
+                </h4>
+                <div
+                  class="justify-self-end md:justify-normal w-full p-2 grid-cols-[repeat(auto-fit,minmax(50px,65px))] h-fit justify-items-center grid *:cursor-pointer"
+                >
+                  <div
+                    class="flex flex-col justify-center h-20 sm:h-24 md:h-[86px] lg:h-24 group scale-110 md:scale-100 lg:scale-110"
+                  >
+                    <img
+                      class="size-9 sm:size-13 rounded-lg mx-auto p-1 bg-blue-800 translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
+                      src="/libs/css/assets/images/jquery.svg"
+                    />
+                    <span
+                      class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium block mx-auto text-center"
+                    >
+                      JQuery
+                    </span>
+                  </div>
+                  <div
+                    class="flex flex-col justify-center h-20 sm:h-24 md:h-[86px] lg:h-24 group scale-110 md:scale-100 lg:scale-110"
+                  >
+                    <img
+                      class="size-9 sm:size-13 rounded-lg mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
+                      src="/libs/css/assets/images/javascript.svg"
+                    />
+                    <span
+                      class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium block mx-auto text-center"
+                    >
+                      Javascript
+                    </span>
+                  </div>
+                  <div
+                    class="flex flex-col justify-center h-20 sm:h-24 md:h-[86px] lg:h-24 group scale-110 md:scale-100 lg:scale-110"
+                  >
+                    <img
+                      class="size-9 sm:size-13 rounded-lg mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
+                      src="/libs/css/assets/images/php.svg"
+                    />
+                    <span
+                      class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium block mx-auto text-center"
+                    >
+                      PHP
+                    </span>
+                  </div>
+                  <div
+                    class="flex flex-col justify-center h-20 sm:h-24 md:h-[86px] lg:h-24 group scale-110 md:scale-100 lg:scale-110"
+                  >
+                    <img
+                      class="size-9 sm:size-13 p-1 rounded-lg mx-auto bg-slate-200 translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
+                      src="/libs/css/assets/images/docker.svg"
+                    />
+                    <span
+                      class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium block mx-auto text-center"
+                    >
+                      Docker
+                    </span>
+                  </div>
+                  <div
+                    class="flex flex-col justify-center h-20 sm:h-24 md:h-[86px] lg:h-24 group scale-110 md:scale-100 lg:scale-110"
+                  >
+                    <img
+                      class="size-9 sm:size-13 rounded-lg bg-slate-200 border-[#44a8b3] border-1 mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
+                      src="/libs/css/assets/images/tailwind.svg"
+                    />
+                    <span
+                      class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium block mx-auto text-center"
+                    >
+                      Tailwind
+                    </span>
+                  </div>
+                  <div
+                    class="hidden group-aria-expanded/container:flex flex-col justify-center h-20 sm:h-24 md:h-[86px] lg:h-24 group scale-110 md:scale-100 lg:scale-110"
+                  >
+                    <img
+                      class="size-9 sm:size-13 rounded-lg border-1 mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
+                      src="/libs/css/assets/images/bootstrap.svg"
+                    />
+                    <span
+                      class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium block mx-auto text-center"
+                    >
+                      Bootstrap
+                    </span>
+                  </div>
+                  <div
+                    class="flex group-aria-expanded/container:hidden flex-col justify-center h-20 sm:h-24 md:h-[86px] lg:h-24 group scale-110 md:scale-100 lg:scale-110"
+                  >
+                    <img
+                      class="size-9 sm:size-13 rounded-lg p-1 bg-white mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
+                      src="/libs/css/assets/images/mysql.svg"
+                    />
+                    <span
+                      class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium block mx-auto text-center"
+                    >
+                      MySQL
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <h4
+                  class="font-oxanium w-full md:w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_5px,_rgb(240_46_170_/28%)_0px_5px,_rgb(52_105_170)_0px_10px,_rgb(240_46_170_/0%)_0px_17px] before:absolute before:content-[''] before:w-2 before:h-5 before:bg-slate-200 before:left-0 before:top-3 text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-0"
+                >
+                  Links
+                </h4>
+                <div
+                  class="flex group-aria-expanded/container:hidden p-4 gap-6 items-center"
+                >
+                  <a
+                    class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *: *:text-white cursor-pointer p-1 relative rounded-md"
+                    title="https://github.com/jordanss1/doublemap"
+                    href="https://github.com/jordanss1/doublemap"
+                    target="_blank"
+                  >
+                    <i
+                      class="fa-brands fa-square-github text-2xl group-hover:text-amber-300 group-active:text-amber-300 transition-all delay-75 ease-in-out duration-150 z-20"
+                    ></i>
+                    <div
+                      class="absolute rounded-md group-hover:h-full group-active:h-full bottom-0 -left-0 w-full h-[0%] bg-gradient-to-r from-[#5e18e188] to-black/40 z-10"
+                    ></div>
+                  </a>
+                  <a
+                    title="https://www.double-map.online/"
+                    href="https://www.double-map.online/"
+                    target="_blank"
+                    class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:text-white cursor-pointer p-1 relative rounded-md"
+                  >
+                    <i
+                      class="fa-solid group-hover:text-amber-300 group-active:text-amber-300 fa-arrow-right-from-bracket z-20 text-2xl"
+                    ></i>
+                    <div
+                      class="absolute rounded-md group-hover:h-full group-active:h-full bottom-0 -left-0 w-full h-[0%] bg-gradient-to-r from-[#5e18e188] to-black/40 z-10"
+                    ></div>
+                  </a>
+                </div>
+                <div
+                  class="hidden group-aria-expanded/container:flex p-4 gap-6 items-center"
+                >
+                  <a
+                    class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *: *:text-white cursor-default p-1 relative rounded-md"
+                  >
+                    <i
+                      class="fa-brands fa-square-github text-2xl group-hover:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 z-20"
+                    ></i>
+                    <div
+                      class="absolute pointer-events-none -top-4 left-1/2 w-36 -translate-x-1/2 group-hover:-translate-y-14 group-active:-translate-y-14 -translate-y-10 p-2 mx-auto opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
+                    >
+                      Code not available yet
+                    </div>
+                    <div
+                      class="absolute rounded-md group-hover:h-full group-active:h-full bottom-0 -left-0 w-full h-[0%] bg-gradient-to-r from-[#5e18e188] to-black/40 z-10"
+                    ></div>
+                  </a>
+                  <a
+                    title="https://map.double-map.online/"
+                    href="https://map.double-map.online/"
+                    target="_blank"
+                    class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:text-white cursor-pointer p-1 relative rounded-md"
+                  >
+                    <i
+                      class="fa-solid group-hover:text-amber-300 group-active:text-amber-300 fa-arrow-right-from-bracket z-20 text-2xl"
+                    ></i>
+                    <div
+                      class="absolute rounded-md group-hover:h-full group-active:h-full bottom-0 -left-0 w-full h-[0%] bg-gradient-to-r from-[#5e18e188] to-black/40 z-10"
+                    ></div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <script src="/libs/js/jquery.js"></script>
+    <script src="/libs/js/script.js"></script>
+  </body>
+</html>
