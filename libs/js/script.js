@@ -22,25 +22,25 @@ $(function () {
     $preloader.delay(1000).fadeOut('slow', () => $preloader.remove());
   }
 
-  const updateOccupation = () => {
-    let occupations = [
-      'Frontend Developer',
-      'PHP Developer',
-      'Javascript Developer',
-    ];
+  const occupations = [
+    'Javascript Developer',
+    'PHP Developer',
+    'Frontend Developer',
+  ];
+  const $occupation = $('#occupation');
 
-    let index = 0;
+  if ($occupation.length) {
+    let occupationIndex = occupations.indexOf($occupation.text().trim());
+    if (occupationIndex === -1) occupationIndex = 0;
 
-    setInterval(() => {
-      index = index === occupations.length - 1 ? 0 : index + 1;
+    $occupation.addClass('animate-typing');
+    $occupation.on('animationiteration', (e) => {
+      if (e.originalEvent.animationName !== 'typing') return;
 
-      $('#occupation').text(occupations[index]);
-    }, 4000);
-  };
-
-  $('#occupation').addClass('animate-typing');
-
-  updateOccupation();
+      occupationIndex = (occupationIndex + 1) % occupations.length;
+      $occupation.text(occupations[occupationIndex]);
+    });
+  }
 
   const handleIntersection = (entries) => {
     entries.forEach((entry) => {
