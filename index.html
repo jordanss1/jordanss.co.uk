@@ -246,8 +246,12 @@
       >
         <section
           id="about"
-          class="h-full min-h-[500px] py-32 xs:min-h-[750px] relative px-4 sm:px-10 [background:linear-gradient(16deg,_#192a9778_0%,_#130f40e6_45%,_#000000_70%),_conic-gradient(from_215deg_at_0_0,_#0a0a42_0%,_#2d0ab4)] overflow-hidden"
+          class="h-full min-h-[500px] pt-32 pb-48 sm:pb-64 xs:min-h-[750px] relative px-4 sm:px-10 [background:linear-gradient(16deg,_#192a9778_0%,_#130f40e6_45%,_#000000_70%),_conic-gradient(from_215deg_at_0_0,_#0a0a42_0%,_#2d0ab4)] overflow-hidden"
         >
+          <div
+            aria-hidden="true"
+            class="section-blend-top blend-home-about"
+          ></div>
           <div
             class="absolute -bottom-96 xs:-bottom-48 -right-80 xs:-right-60 sm:-right-[280px] sm:-bottom-[358px] md:-bottom-[428px] md:-right-80 [mask-mode:luminance] [mask-size:30%_33%] xs:[mask-size:40%] sm:[mask-size:100%] mix-blend-color-dodge [mask-image:url('/libs/css/assets/images/crazy-shape.svg')]"
           >
@@ -266,158 +270,275 @@
               alt=""
             />
           </div>
-          <div class="h-full contain-layout">
+          <div class="relative z-10 h-full contain-layout">
             <div
               aria-disabled="true"
-              class="font-oxanium group max-w-7xl p-1 md:p-6 mx-auto rounded-sm observed"
+              class="font-oxanium group max-w-6xl p-1 md:p-6 mx-auto rounded-sm observed"
             >
-              <h4
-                class="flex items-baseline gap-2 group-aria-disabled:blur-sm transition-all duration-500 group-aria-disabled:-translate-x-48 group-aria-disabled:opacity-0 opacity-100 translate-x-0 group-aria-disabled:scale-90 ease-in-out scale-100 blur-[0px]"
-              >
-                <img
-                  src="/libs/css/assets/images/shapes.svg"
-                  class="w-7 xs:w-12"
-                />
-                <span
-                  class="text-amber-500 relative text-xl xs:text-4xl sm:text-[48px] underline underline-offset-4 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
-                >
-                  <span class="font-bold text-amber-400">Hi,</span>
-                  my name is Jordan.
-                </span>
-              </h4>
               <div
-                class="text-slate-200 ps-2 xs:px-4 md:px-9 my-6 xs:my-10 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#969696] text-sm xs:text-2xl sm:text-3xl md:text-4xl leading-7 xs:*:leading-normal group-aria-disabled:blur-sm transition-all duration-500 delay-200 group-aria-disabled:translate-y-20 translate-y-0 group-aria-disabled:opacity-0 opacity-100 group-aria-disabled:scale-90 scale-100 blur-[0px] ease-in-out"
+                class="relative overflow-hidden rounded-2xl border border-[rgba(251,191,36,0.18)] bg-[linear-gradient(135deg,rgba(8,12,44,0.78),rgba(22,12,61,0.55)_55%,rgba(8,8,20,0.78))] p-5 xs:p-8 sm:p-10 md:p-12 shadow-[0_24px_80px_rgba(0,0,0,0.35)] backdrop-blur-md transition-all duration-500 group-aria-disabled:translate-y-10 group-aria-disabled:opacity-0 group-aria-disabled:blur-sm opacity-100 translate-y-0 blur-[0px]"
               >
-                <p class="mb-1 xs:mb-4 pl-10 xs:pl-10 md:pl-3">
-                  I'm a web developer with 3 years experience who's all about
-                  making apps that look awesome on any device. I've teamed up
-                  with some amazing folks, building and maintaining web apps
-                  from small businesses to big companies with all sorts of
-                  requirements. I'm always up for a new challenge and confident
-                  I can hold my own on any development team!
-                </p>
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber-400/80 to-transparent"
+                ></div>
+                <div
+                  aria-hidden="true"
+                  class="animate-home-pulse motion-reduce:animate-none pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(251,191,36,0.2),transparent_70%)] blur-2xl"
+                ></div>
+                <div
+                  aria-hidden="true"
+                  class="animate-home-pulse motion-reduce:animate-none pointer-events-none absolute -bottom-28 -left-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(52,0,255,0.34),rgba(52,0,255,0.08)_55%,transparent_72%)] blur-3xl [animation-delay:1.6s]"
+                ></div>
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute inset-0 opacity-20 [background-image:linear-gradient(to_right,rgba(251,191,36,0.22)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.2)_1px,transparent_1px)] [background-size:64px_64px] [mask-image:radial-gradient(ellipse_at_top_right,black_0%,transparent_68%)] [-webkit-mask-image:radial-gradient(ellipse_at_top_right,black_0%,transparent_68%)]"
+                ></div>
+                <div class="relative">
+                  <p
+                    class="flex items-center gap-3 text-xs xs:text-sm uppercase tracking-[0.32em] text-amber-400"
+                  >
+                    <img
+                      src="/libs/css/assets/images/shapes.svg"
+                      class="w-7 xs:w-9"
+                      alt=""
+                    />
+                    About me
+                  </p>
+                  <h2
+                    class="font-quantico mt-4 text-3xl xs:text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
+                  >
+                    Hi, I'm <span class="text-amber-400">Jordan</span>.
+                  </h2>
+                  <p
+                    class="mt-6 max-w-4xl text-base xs:text-lg sm:text-xl leading-7 sm:leading-8 text-slate-100"
+                  >
+                    Hi there! I'm Jordan, and I enjoy building things for the
+                    web. I'm a full-stack web developer with a passion for
+                    creating thoughtful, well-crafted applications that look
+                    great and work just as well under the hood. I enjoy working
+                    across the stack, from crafting responsive, accessible
+                    interfaces with React, Next.js and TypeScript to building
+                    backend functionality, integrating APIs and working with
+                    databases. I take pride in writing clean, maintainable code,
+                    solving problems and paying attention to the little details
+                    that make a difference to the overall experience.
+                  </p>
+                  <div
+                    class="mt-8 grid gap-5 border-t border-[rgba(148,163,184,0.16)] pt-8 md:grid-cols-[1.35fr_0.65fr] md:gap-10"
+                  >
+                    <p
+                      class="text-sm xs:text-base sm:text-lg leading-7 sm:leading-8 text-slate-300"
+                    >
+                      I've had the opportunity to work with a diverse range of
+                      clients, from small independent businesses to larger
+                      organisations and complex ecommerce distributors. This has
+                      given me experience working across different platforms,
+                      business requirements and technical challenges, from
+                      building websites from the ground up to extending existing
+                      systems, integrating third-party services and improving
+                      established applications. I'm always exploring new
+                      technologies, experimenting with ideas and looking for
+                      better ways to approach problems. I particularly enjoy the
+                      intersection of design and engineering, where a good
+                      understanding of both can turn an idea into something
+                      genuinely useful.
+                    </p>
+                    <div
+                      class="rounded-xl border border-[rgba(251,191,36,0.22)] bg-[rgba(12,18,120,0.18)] p-4 sm:p-5"
+                    >
+                      <div
+                        class="mb-3 flex items-center gap-2 text-xs uppercase tracking-[0.22em] text-amber-400"
+                      >
+                        <span class="h-px w-6 bg-amber-400/70"></span>
+                        Beyond the code
+                      </div>
+                      <p
+                        class="text-sm xs:text-base sm:text-lg leading-7 sm:leading-8 text-slate-300"
+                      >
+                        Away from the code, I'm usually tinkering with Linux,
+                        exploring self-hosted services, experimenting with local
+                        AI or finding something new to learn.
+                      </p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
-            <div
-              class="flex relative gap-0 xs:gap-4 justify-center max-w-6xl xs:px-4 md:px-0 w-full mx-auto mt-20 contain-layout"
-            >
-              <div
-                aria-disabled="true"
-                class="hidden sm:flex relative flex-col group flex-1 mt-28 after:absolute after:-z-[1] after:left-0 after:content-[''] after:-top-1 after:w-[70px] after:h-[52px] md:after:h-[61px] after:brightness-90 after:bg-[#3400ff] after:[transform:perspective(4rem)_rotateY(27deg)_translateY(34px)_scale(.5)_skewY(215deg)_translate(-28px)] after:delay-200 after:transition-all after:ease-out after:duration-500 aria-disabled:after:blur-sm blur-[0px] aria-disabled:after:-translate-x-20 translate-x-0 aria-disabled:after:opacity-0 opacity-100 observed contain-layout"
-              >
-                <div
-                  class="md:-right-16 -right-[60px] -top-2 border-4 bg-slate-200 border-[#3400ff] absolute translate-y-1/2 p-3 md:p-4 rounded-full group-aria-disabled:border-white/0 group-aria-disabled:blur-sm blur-[0px] duration-500 ease-out delay-500 group-aria-disabled:scale-50 scale-100"
-                ></div>
-                <div class="flex flex-col gap-4 w-full">
-                  <div
-                    class="md:text-3xl text-xl text-slate-200 font-oxanium p-3 w-full text-center bg-[#3400ff] rounded-r-full [box-shadow:rgba(9,30,66,0.25)_0px_0px_0px_-2px,_rgb(171_171_171_/_10%)_0px_8px_10px_3px] group-aria-disabled:blur-sm blur-[0px] relative duration-500 ease-out delay-200 group-aria-disabled:-translate-x-20 translate-x-0 gap-4 group-aria-disabled:opacity-0 opacity-100"
-                  >
-                    <span
-                      class="text-amber-500 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
-                    >
-                      Jan 2023 - April 2023
-                    </span>
-                  </div>
-                  <div
-                    class="md:text-2xl text-lg text-slate-200 font-oxanium p-3 w-full group-aria-disabled:blur-sm blur-[0px] duration-500 ease-out delay-200 group-aria-disabled:-translate-x-20 translate-x-0 group-aria-disabled:opacity-0 opacity-100"
-                  >
-                    <div class="flex gap-4 pl-4">
-                      <i
-                        class="fa-regular fa-building text-2xl md:text-3xl"
-                      ></i>
-                      <span
-                        class="drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
-                      >
-                        CD2 Solutions - Web Developer
-                      </span>
-                    </div>
-                  </div>
-                </div>
+            <div class="max-w-6xl mx-auto mt-28 sm:mt-36 lg:mt-44 w-full">
+              <div class="flex items-center gap-3 sm:gap-5">
+                <span
+                  class="h-px flex-1 bg-gradient-to-r from-transparent via-amber-400/40 to-amber-400/70"
+                ></span>
+                <h3
+                  class="font-quantico text-2xl xs:text-3xl sm:text-4xl tracking-tight text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
+                >
+                  Work <span class="text-amber-400">Experience</span>
+                </h3>
+                <span
+                  class="h-px flex-1 bg-gradient-to-l from-transparent via-amber-400/40 to-amber-400/70"
+                ></span>
               </div>
-              <div
-                class="w-14 flex flex-col justify-center items-center flex-[0_0_56px]"
+              <p
+                class="font-oxanium mt-4 text-center text-sm xs:text-base text-slate-400 max-w-2xl mx-auto"
               >
-                <div
-                  class="bg-slate-500 w-10 flex justify-center items-center p-2 rounded-full"
-                >
-                  <i
-                    class="fa-solid fa-briefcase text-2xl text-slate-200 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
-                  ></i>
-                </div>
-                <div class="w-0.5 rounded-md h-full bg-slate-200"></div>
+                A few milestones from my journey so far.
+              </p>
+            </div>
+            <div class="relative mx-auto mt-12 w-full max-w-6xl sm:mt-16">
+              <div
+                class="pointer-events-none absolute bottom-0 left-5 top-5 w-px -translate-x-1/2 rounded-full bg-[linear-gradient(to_bottom,rgba(251,191,36,0.65),rgba(52,0,255,0.55)_50%,rgba(239,68,68,0.45))] md:left-1/2"
+              ></div>
+              <div
+                class="absolute left-5 top-0 z-30 flex size-10 -translate-x-1/2 items-center justify-center rounded-full border border-amber-400/40 bg-[#090d26] shadow-[0_0_24px_rgba(52,0,255,0.45)] md:left-1/2"
+              >
+                <i
+                  class="fa-solid fa-briefcase text-base text-amber-300 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
+                ></i>
               </div>
-              <div
-                class="flex flex-col max-w-[400px] sm:max-w-none gap-10 mt-28 sm:mt-64 flex-1"
-              >
+              <div class="space-y-8 pt-16 md:space-y-12">
                 <div
-                  aria-disabled="true"
-                  class="sm:hidden group relative flex flex-col gap-4 w-full after:absolute after:-z-[1] after:right-0 after:h-[52px] md:after:h-[61px] after:-top-0 after:w-[70px] after:content-[''] after:brightness-75 after:bg-[#3400ff] after:[transform:perspective(4rem)_rotateY(166deg)_translateY(34px)_scale(.5)_skewY(215deg)_translateX(-28px)] after:delay-200 after:transition-all after:ease-out after:duration-500 aria-disabled:after:blur-sm blur-[0px] duration-500 ease-out delay-200 aria-disabled:after:translate-x-20 translate-x-0 aria-disabled:after:opacity-0 opacity-100 observed"
+                  class="relative md:grid md:grid-cols-2 md:gap-16 md:items-start"
                 >
                   <div
-                    class="md:-left-16 xs:-left-[60px] -left-11 -top-2 border-4 bg-slate-200 border-[#3400ff] absolute translate-y-1/2 p-3 md:p-4 rounded-full group-aria-disabled:border-white/0 group-aria-disabled:blur-sm blur-[0px] duration-500 ease-out delay-500 group-aria-disabled:scale-50 scale-100"
+                    class="absolute left-5 top-10 z-20 flex size-4 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-amber-300 bg-[#090d26] shadow-[0_0_16px_rgba(52,0,255,0.45)] md:left-1/2"
                   ></div>
-                  <div
-                    class="md:text-3xl xs:text-xl text-lg text-slate-200 font-oxanium p-3 w-full text-center bg-[#3400ff] rounded-l-full [box-shadow:rgba(9,30,66,0.25)_0px_0px_0px_-2px,_rgb(171_171_171_/_10%)_0px_8px_10px_3px] relative group-aria-disabled:blur-sm blur-[0px] duration-500 ease-out delay-200 group-aria-disabled:translate-x-20 translate-x-0 group-aria-disabled:opacity-0 opacity-100"
+                  <span
+                    class="hidden md:block absolute right-1/2 top-10 h-px w-10 bg-gradient-to-l from-amber-400/50 to-transparent"
+                  ></span>
+                  <article
+                    aria-disabled="true"
+                    class="observed group relative ml-12 w-auto md:ml-0 md:w-full md:col-start-1 md:row-start-1 md:pr-2 md:text-right"
                   >
-                    <span
-                      class="text-amber-500 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
+                    <div
+                      class="relative overflow-hidden rounded-2xl border border-amber-400/25 bg-[linear-gradient(135deg,rgba(13,18,58,0.88),rgba(7,10,30,0.78))] p-5 shadow-[0_18px_50px_rgba(0,0,0,0.35)] backdrop-blur-md transition-all duration-500 group-aria-disabled:translate-y-6 group-aria-disabled:opacity-0 group-aria-disabled:blur-sm sm:p-6"
                     >
-                      Jan 2023 - April 2023
-                    </span>
-                  </div>
-                  <div
-                    class="md:text-2xl xs:text-lg text-sm text-slate-200 font-oxanium p-3 w-full group-aria-disabled:blur-sm blur-[0px] duration-500 ease-out delay-200 group-aria-disabled:translate-x-20 translate-x-0 group-aria-disabled:opacity-0 opacity-100"
-                  >
-                    <div class="flex gap-2 xs:gap-4 pl-1 xs:pl-4">
-                      <i
-                        class="fa-regular fa-building text-2xl md:text-3xl"
-                      ></i>
                       <span
-                        class="drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
+                        class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber-400/50 to-transparent"
+                      ></span>
+                      <div
+                        class="flex flex-wrap items-center gap-3 md:justify-end"
                       >
-                        CD2 Solutions - Web Developer
-                      </span>
+                        <span
+                          class="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 font-oxanium text-[0.68rem] uppercase tracking-[0.16em] text-amber-300 sm:text-xs"
+                        >
+                          <i class="fa-regular fa-calendar text-[0.7rem]"></i>
+                          July 2025 - Oct 2026
+                        </span>
+                      </div>
+                      <h4
+                        class="font-quantico mt-4 text-xl leading-tight text-slate-100 sm:text-2xl"
+                      >
+                        Web Developer
+                      </h4>
+                      <div
+                        class="mt-2 flex items-center gap-2.5 font-oxanium text-sm text-slate-300 sm:text-base md:justify-end"
+                      >
+                        <i
+                          class="fa-regular fa-building text-base text-amber-300 sm:text-lg"
+                        ></i>
+                        <span>Rusty Monkey</span>
+                      </div>
                     </div>
-                  </div>
+                  </article>
                 </div>
                 <div
-                  aria-disabled="true"
-                  class="flex group relative flex-col gap-4 w-full observed after:absolute after:-z-[1] after:right-0 md:after:h-[61px] after:h-[52px] after:-top-0.5 sm:after:top-0 after:w-[70px] after:content-[''] after:brightness-75 after:bg-[#ef4444] after:[transform:perspective(4rem)_rotateY(166deg)_translateY(34px)_scale(.5)_skewY(215deg)_translateX(-28px)] after:delay-200 after:transition-all after:ease-out after:duration-500 aria-disabled:after:blur-sm blur-[0px] duration-500 ease-out delay-200 aria-disabled:after:translate-x-20 translate-x-0 aria-disabled:after:opacity-0 opacity-100 contain-layout"
+                  class="relative md:grid md:grid-cols-2 md:gap-16 md:items-start"
                 >
                   <div
-                    class="md:-left-16 xs:-left-[60px] -left-11 -top-2 md:-top-2.5 border-4 bg-slate-200 border-[#ef4444] absolute translate-y-1/2 p-3 md:p-4 rounded-full group-aria-disabled:border-white/0 group-aria-disabled:blur-sm blur-[0px] duration-500 ease-out delay-500 group-aria-disabled:scale-50 scale-100"
+                    class="absolute left-5 top-10 z-20 flex size-4 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#7c6bff] bg-[#090d26] shadow-[0_0_16px_rgba(52,0,255,0.45)] md:left-1/2"
                   ></div>
-                  <div
-                    class="md:text-3xl xs:text-xl text-lg relative text-slate-200 font-oxanium p-3 w-full text-center bg-[#ef4444] rounded-l-full [box-shadow:rgba(9,30,66,0.25)_0px_0px_0px_-2px,_rgb(171_171_171_/_10%)_0px_8px_10px_3px] group-aria-disabled:blur-sm blur-[0px] duration-500 ease-out delay-200 group-aria-disabled:translate-x-20 translate-x-0 group-aria-disabled:opacity-0 opacity-100"
+                  <span
+                    class="hidden md:block absolute left-1/2 top-10 h-px w-10 bg-gradient-to-r from-[rgba(52,0,255,0.7)] to-transparent"
+                  ></span>
+                  <article
+                    aria-disabled="true"
+                    class="observed group relative ml-12 w-auto md:ml-0 md:w-full md:col-start-2 md:row-start-1 md:pl-2"
                   >
-                    <span
-                      class="text-amber-500 drop-shadow-[0px_0px_.2em_#000000c9,0px_0px_.1em_#c4c4c4]"
+                    <div
+                      class="relative overflow-hidden rounded-2xl border border-[#3400ff]/40 bg-[linear-gradient(135deg,rgba(13,18,58,0.88),rgba(7,10,30,0.78))] p-5 shadow-[0_18px_50px_rgba(0,0,0,0.35)] backdrop-blur-md transition-all duration-500 group-aria-disabled:translate-y-6 group-aria-disabled:opacity-0 group-aria-disabled:blur-sm sm:p-6"
                     >
-                      Feb 2022 - Jan 2023
-                    </span>
-                  </div>
-                  <div
-                    class="md:text-2xl xs:text-lg text-sm text-slate-200 font-oxanium p-3 w-full group-aria-disabled:blur-sm blur-[0px] duration-500 ease-out delay-200 group-aria-disabled:translate-x-20 translate-x-0 group-aria-disabled:opacity-0 opacity-100"
-                  >
-                    <div class="flex gap-2 xs:gap-4 pl-1 xs:pl-4">
-                      <i
-                        class="fa-regular fa-building text-2xl md:text-3xl"
-                      ></i>
                       <span
-                        class="drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
+                        class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#3400ff]/70 to-transparent"
+                      ></span>
+                      <div class="flex flex-wrap items-center gap-3">
+                        <span
+                          class="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 font-oxanium text-[0.68rem] uppercase tracking-[0.16em] text-amber-300 sm:text-xs"
+                        >
+                          <i class="fa-regular fa-calendar text-[0.7rem]"></i>
+                          Jan 2023 - April 2023
+                        </span>
+                      </div>
+                      <h4
+                        class="font-quantico mt-4 text-xl leading-tight text-slate-100 sm:text-2xl"
                       >
-                        Software Engineer Apprentice - ROOTs Technology
-                      </span>
+                        Web Developer
+                      </h4>
+                      <div
+                        class="mt-2 flex items-center gap-2.5 font-oxanium text-sm text-slate-300 sm:text-base"
+                      >
+                        <i
+                          class="fa-regular fa-building text-base text-[#7c6bff] sm:text-lg"
+                        ></i>
+                        <span>CD2 Solutions</span>
+                      </div>
                     </div>
-                  </div>
+                  </article>
+                </div>
+                <div
+                  class="relative md:grid md:grid-cols-2 md:gap-16 md:items-start"
+                >
+                  <div
+                    class="absolute left-5 top-10 z-20 flex size-4 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#fb7185] bg-[#090d26] shadow-[0_0_16px_rgba(52,0,255,0.45)] md:left-1/2"
+                  ></div>
+                  <span
+                    class="hidden md:block absolute right-1/2 top-10 h-px w-10 bg-gradient-to-l from-[rgba(239,68,68,0.6)] to-transparent"
+                  ></span>
+                  <article
+                    aria-disabled="true"
+                    class="observed group relative ml-12 w-auto md:ml-0 md:w-full md:col-start-1 md:row-start-1 md:pr-2 md:text-right"
+                  >
+                    <div
+                      class="relative overflow-hidden rounded-2xl border border-[#ef4444]/35 bg-[linear-gradient(135deg,rgba(13,18,58,0.88),rgba(7,10,30,0.78))] p-5 shadow-[0_18px_50px_rgba(0,0,0,0.35)] backdrop-blur-md transition-all duration-500 group-aria-disabled:translate-y-6 group-aria-disabled:opacity-0 group-aria-disabled:blur-sm sm:p-6"
+                    >
+                      <span
+                        class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#ef4444]/60 to-transparent"
+                      ></span>
+                      <div
+                        class="flex flex-wrap items-center gap-3 md:justify-end"
+                      >
+                        <span
+                          class="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 font-oxanium text-[0.68rem] uppercase tracking-[0.16em] text-amber-300 sm:text-xs"
+                        >
+                          <i class="fa-regular fa-calendar text-[0.7rem]"></i>
+                          Feb 2022 - Jan 2023
+                        </span>
+                      </div>
+                      <h4
+                        class="font-quantico mt-4 text-xl leading-tight text-slate-100 sm:text-2xl"
+                      >
+                        Software Engineer Apprentice
+                      </h4>
+                      <div
+                        class="mt-2 flex items-center gap-2.5 font-oxanium text-sm text-slate-300 sm:text-base md:justify-end"
+                      >
+                        <i
+                          class="fa-regular fa-building text-base text-[#fb7185] sm:text-lg"
+                        ></i>
+                        <span>ROOTs Technology</span>
+                      </div>
+                    </div>
+                  </article>
                 </div>
               </div>
             </div>
           </div>
         </section>
+      </section>
+      <div class="sections-flow">
         <section
           id="skills"
-          class="h-[600px] xs:h-[900px] px-4 sm:px-10 w-full relative overflow-hidden [background:linear-gradient(157deg,_#201893_20%,_#00000038_100%),_conic-gradient(from_90deg_at_50%_125%,_#20b2aa,_#135da5,_#0d0895,_#4b0082,_#782ca0,_#0d0895,_#135da5,_#20b2aa)]"
+          class="h-[740px] xs:h-[1080px] sm:h-[1120px] px-4 sm:px-10 w-full relative overflow-hidden"
         >
           <div
             class="skills-square w-full h-full left-1/2 -translate-x-1/2 absolute mx-auto transition-all overflow-hidden top-6 [clip-path:_polygon(0%_0%,_0%_100%,_25%_100%,_25%_25%,_75%_25%,_75%_75%,_25%_75%,_25%_100%,_100%_100%,_100%_0%)]"
@@ -433,7 +554,7 @@
           </div>
           <div
             aria-disabled="true"
-            class="max-w-4xl group/main h-full mx-auto flex-col flex contain-layout mt-14 xs:mt-20 sm:mt-24 observed"
+            class="relative z-10 max-w-4xl group/main h-full mx-auto flex-col flex contain-layout mt-16 xs:mt-24 sm:mt-28 observed"
           >
             <h3
               class="font-oxanium w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_10px,_rgb(240_46_170_/28%)_0px_10px,_rgb(52_105_170)_0px_20px,_rgb(240_46_170_/0%)_0px_25px] before:absolute before:content-[''] before:w-4 xs:before:w-4 before:h-7 xs:before:h-9 before:bg-slate-200 before:-left-4 before:top-1 text-3xl xs:text-4xl relative whitespace-nowrap p-3 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-4 sm:ml-0 ml-6 group-aria-disabled/main:blur-sm transition-all duration-500 group-aria-disabled/main:translate-y-20 translate-y-0 group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:scale-150 scale-100 blur-[0px] ease-in-out"
@@ -443,7 +564,7 @@
             <div class="w-full h-full mt-0 xs:mt-10 relative">
               <div
                 id=""
-                class="skills-square max-w-md xs:w-full mx-auto xs:h-[457px] transition-all rounded-xl overflow-hidden mt-20 xs:mt-14 sm:scale-110 md:scale-125 top-0 [background:conic-gradient(from_var(--conic-deg)_at_50%_50%,_#20b2aa33,_var(--spotlight-color,#19879cb3)_var(--coverage-one,7%),_#20b2aa30_var(--coverage-two,15%),_#0d089500,_#4b008200,_#782ca000,_#0d089500,_#135da500),_conic-gradient(from_107deg_at_50%_125%,_#20b2aa,_#135da5,_#0d0895,_indigo,_indigo,_#0d0895,_#1b78ae,_#20b2aa)] animate-spinReverse [clip-path:_polygon(0%_0%,_0%_100%,_25%_100%,_25%_25%,_75%_25%,_75%_75%,_25%_75%,_25%_100%,_100%_100%,_100%_0%)] [box-shadow:rgb(0_0_0_/_46%)_0px_-30px_36px_-28px_inset,_rgb(19_15_86_/_69%)_-20px_10px_33px_-13px_inset,_rgb(19_15_86_/_69%)_10px_0px_33px_-12px_inset] relative h-80 w-[304px] aspect-square gap-0 xs:gap-2 py-1 px-2 xs:p-0 xs:py-4 xs:px-4 sm:px-7 flex flex-col group-aria-disabled/main:blur-sm duration-500 group-aria-disabled/main:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] translate-x-0 group-aria-disabled/main:-translate-x-48 group-aria-disabled/main:opacity-0 opacity-100 blur-[0px] ease-in-out"
+                class="skills-list skills-square max-w-md xs:w-full mx-auto xs:h-[457px] transition-all rounded-xl overflow-hidden mt-20 xs:mt-14 sm:scale-110 md:scale-125 top-0 skills-spotlight-bg animate-spinReverse [clip-path:_polygon(0%_0%,_0%_100%,_25%_100%,_25%_25%,_75%_25%,_75%_75%,_25%_75%,_25%_100%,_100%_100%,_100%_0%)] [box-shadow:rgb(0_0_0_/_46%)_0px_-30px_36px_-28px_inset,_rgb(19_15_86_/_69%)_-20px_10px_33px_-13px_inset,_rgb(19_15_86_/_69%)_10px_0px_33px_-12px_inset] relative h-80 w-[304px] aspect-square gap-0 xs:gap-2 py-1 px-2 xs:p-0 xs:py-4 xs:px-4 sm:px-7 flex flex-col group-aria-disabled/main:blur-sm duration-500 group-aria-disabled/main:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] translate-x-0 group-aria-disabled/main:-translate-x-48 group-aria-disabled/main:opacity-0 opacity-100 blur-[0px] ease-in-out"
               >
                 <div
                   class="flex justify-between *:my-auto *:cursor-pointer *:transition-all *:ease-out *:!overflow-visible *:xs:[scale:inherit] *:scale-75 *:flex *:flex-col *:items-center min-h-[65px] xs:min-h-[73px] -translate-x-1 xs:translate-x-0"
@@ -562,6 +683,20 @@
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
                     >
                       Redux
+                    </span>
+                  </div>
+                  <div
+                    aria-disabled="false"
+                    class="gap-1 h-12 xs:h-13 group skill nextjs-skill hover:h-[65px] xs:hover:h-[73px] active:h-[65px] xs:active:h-[73px] aria-disabled:scale-[0.6] aria-disabled:brightness-75 xs:aria-disabled:scale-90 scale-100 blur-[0px] aria-disabled:blur-[2px] transition-all ease-in-out"
+                  >
+                    <img
+                      class="size-12 xs:size-13 rounded-lg bg-slate-200 my-auto p-1"
+                      src="/libs/css/assets/images/next-js.svg"
+                    />
+                    <span
+                      class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
+                    >
+                      Next.js
                     </span>
                   </div>
                 </div>
@@ -721,787 +856,799 @@
             </div>
           </div>
         </section>
-      </section>
-      <section
-        id="portfolio"
-        class="min-h-screen px-4 sm:px-10 w-full [background:conic-gradient(from_92deg_at_54%_-7%,_#378286,_#144c85,_#10207f00,_#421d85,_#3c1b87,_#134381,_#135da5,_#156e84),_linear-gradient(181deg,_#140c7c_15%,_#130d7e_100%)] overflow-hidden"
-      >
-        <div
-          class="w-full h-full mx-auto observed flex-col flex contain-layout mt-20 sm:mt-24"
+        <section
+          id="portfolio"
+          class="min-h-screen px-4 sm:px-10 w-full overflow-hidden"
         >
-          <h3
-            aria-disabled="true"
-            class="font-oxanium w-full mr-auto sm:ml-auto max-w-4xl before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_10px,_rgb(240_46_170_/28%)_0px_10px,_rgb(52_105_170)_0px_20px,_rgb(240_46_170_/0%)_0px_25px] before:absolute before:content-[''] before:w-4 xs:before:w-4 before:h-7 xs:before:h-9 before:bg-slate-200 before:-left-4 before:top-1 text-3xl xs:text-4xl relative whitespace-nowrap p-3 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-4 ml-6 transition-all duration-500 aria-disabled:translate-y-20 translate-y-0 aria-disabled:opacity-0 opacity-100 aria-disabled:scale-150 aria-disabled:blur-sm scale-100 blur-[0px] ease-in-out observed"
-          >
-            Portfolio
-          </h3>
           <div
-            class="max-w-4xl w-full mx-auto h-full mt-8 sm:mt-24 py-8 px-8 min-[800px]:px-20 relative"
+            class="relative z-10 w-full h-full mx-auto observed flex-col flex contain-layout mt-20 sm:mt-24"
           >
-            <div
+            <h3
               aria-disabled="true"
-              class="grid group/main min-[970px]:grid-cols-[1fr_1fr] gap-12 mb-32 observed-portfolio aria-disabled:pointer-events-none pointer-events-auto observed"
+              class="font-oxanium w-full mr-auto sm:ml-auto max-w-4xl before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_10px,_rgb(240_46_170_/28%)_0px_10px,_rgb(52_105_170)_0px_20px,_rgb(240_46_170_/0%)_0px_25px] before:absolute before:content-[''] before:w-4 xs:before:w-4 before:h-7 xs:before:h-9 before:bg-slate-200 before:-left-4 before:top-1 text-3xl xs:text-4xl relative whitespace-nowrap p-3 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-4 ml-6 transition-all duration-500 aria-disabled:translate-y-20 translate-y-0 aria-disabled:opacity-0 opacity-100 aria-disabled:scale-150 aria-disabled:blur-sm scale-100 blur-[0px] ease-in-out observed"
+            >
+              Portfolio
+            </h3>
+            <div
+              class="max-w-4xl w-full mx-auto h-full mt-8 sm:mt-24 py-8 px-8 min-[800px]:px-20 relative"
             >
               <div
-                class="h-[450px] xs:h-[500px] sm:h-[700px] min-[970px]:h-[700px]"
+                aria-disabled="true"
+                class="grid group/main min-[970px]:grid-cols-[1fr_1fr] gap-12 mb-56 observed-portfolio aria-disabled:pointer-events-none pointer-events-auto observed"
               >
                 <div
-                  class="w-fit transition-all duration-500 group-aria-disabled/main:translate-y-20 translate-y-0 group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/main:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] h-full relative mr-auto ml-auto min-[970px]:mr-0 min-[970px]:ml-auto delay-100"
+                  class="h-[450px] xs:h-[500px] sm:h-[700px] min-[970px]:h-[700px]"
                 >
                   <div
-                    class="max-w-36 xs:max-w-40 sm:max-w-52 w-full relative rounded-md transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)_translateX(-15px)] xs:transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)_translateX(-40px)]"
+                    class="w-fit transition-all duration-500 group-aria-disabled/main:translate-y-20 translate-y-0 group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/main:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] h-full relative mr-auto ml-auto min-[970px]:mr-0 min-[970px]:ml-auto delay-100"
                   >
-                    <img
-                      class="w-full rounded-md max-h-[500px]"
-                      src="/libs/css/assets/images/projects/mobile/taskx5.webp"
-                      alt=""
-                    />
                     <div
-                      class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] duration-500 delay-100 transition-all [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 sm:-right-3 sm:-top-3 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
-                    ></div>
+                      class="max-w-36 xs:max-w-40 sm:max-w-52 w-full relative rounded-md transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)_translateX(-15px)] xs:transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)_translateX(-40px)]"
+                    >
+                      <img
+                        class="w-full rounded-md max-h-[500px]"
+                        src="/libs/css/assets/images/projects/mobile/taskx5.webp"
+                        alt=""
+                      />
+                      <div
+                        class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] duration-500 delay-100 transition-all [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 sm:-right-3 sm:-top-3 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
+                      ></div>
+                    </div>
+                    <div
+                      class="absolute xs:-bottom-12 sm:bottom-11 -right-24 md:-right-36 rounded-md w-24 xs:w-32 md:w-36 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
+                    >
+                      <img
+                        class="rounded-md"
+                        src="/libs/css/assets/images/projects/mobile/taskx1.webp"
+                        alt=""
+                      />
+                      <div
+                        class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
+                      ></div>
+                    </div>
                   </div>
-                  <div
-                    class="absolute xs:-bottom-12 sm:bottom-11 -right-24 md:-right-36 rounded-md w-24 xs:w-32 md:w-36 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
+                </div>
+                <div
+                  class="w-full self-start sm:mt-0 mt-5 duration-500 delay-100 group-aria-disabled/main:translate-x-20 translate-x-0 group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:blur-sm group-aria-disabled/main:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
+                >
+                  <article
+                    class="p-2 sm:p-4 translate-x-0 sm:translate-x-16 min-[970px]:translate-x-0 max-w-md w-full duration-500 delay-100 transition-all ease-in-out transform-[perspective(4em)_rotateY(-2deg)_translateZ(-4px)] group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)]"
                   >
-                    <img
-                      class="rounded-md"
-                      src="/libs/css/assets/images/projects/mobile/taskx1.webp"
-                      alt=""
-                    />
+                    <h4
+                      class="font-oxanium text-amber-400 text-3xl xs:text-4xl mb-2 drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7]"
+                    >
+                      Task-X
+                    </h4>
+                    <p class="font-oxanium text-white text-lg xs:text-xl mb-2">
+                      A task app with social integration allowing users to
+                      create a profile, add tasks and interact with other users'
+                      tasks.
+                    </p>
+                    <div class="flex gap-2 sm:gap-4 items-center">
+                      <a
+                        href="https://github.com/jordanss1/task-x"
+                        title="https://github.com/jordanss1/task-x"
+                        target="_blank"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-brands fa-square-github text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl"
+                          >Source</span
+                        >
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                      <a
+                        href="/task-x"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl">
+                          Overview
+                        </span>
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                      <a
+                        title="https://task-x.onrender.com/"
+                        href="https://task-x.onrender.com/"
+                        target="_blank"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-right-from-bracket group-hover:text-amber-300 group-active:text-amber-300 text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span
+                          class="text-sm xs:text-lg group-hover:text-amber-300 group-active:text-amber-300 sm:text-xl"
+                        >
+                          Website
+                        </span>
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                        <div
+                          class="absolute pointer-events-none p-1 -top-4 left-0 w-fit group-hover:-translate-y-24 group-active:-translate-y-24 -translate-y-10 opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
+                        >
+                          Website loads slow due to host render.com
+                        </div>
+                      </a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div
+                aria-disabled="true"
+                class="grid group/grid min-[970px]:grid-cols-[1fr_1fr] gap-4 xs:gap-12 controller-div mb-20 xs:mb-32 aria-disabled:pointer-events-none pointer-events-auto observed-portfolio observed"
+                aria-expanded="false"
+              >
+                <div
+                  class="w-full self-start duration-500 delay-100 group-aria-disabled/grid:-translate-x-20 translate-x-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:blur-sm group-aria-disabled/grid:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
+                >
+                  <article
+                    class="p-4 -translate-x-3 xs:translate-x-5 sm:translate-x-24 min-[970px]:-translate-x-5 max-w-md w-full duration-500 delay-100 transition-all ease-in-out transform-[perspective(4em)_rotateY(2deg)_translateZ(-4px)] group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)] min-[970px]:mb-0 mb-5"
+                  >
+                    <div class="mb-2">
+                      <div class="flex items-center justify-between px-1">
+                        <div
+                          aria-disabled="true"
+                          class="group drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] flex gap-2 p-2 rounded-sm h-full w-fit"
+                        >
+                          <div
+                            class="rounded-full size-2 p-1.5 transition-all ease-in border-slate-300 hover:border-white active:border-white cursor-pointer border bg-black/60 group-aria-disabled:bg-amber-400 group-aria-disabled:hover:bg-amber-300 hover:bg-slate-400/20 active:bg-slate-400/20 map-switch-1"
+                          ></div>
+                          <div
+                            class="rounded-full size-2 p-1.5 transition-all ease-in group-aria-disabled:border-slate-400 border-slate-300 hover:border-white active:border-white cursor-pointer border group-aria-disabled:bg-black/60 hover:bg-amber-300 bg-amber-400 group-aria-disabled:hover:bg-slate-400/20 group-aria-disabled:active:bg-slate-400/20 map-switch-2"
+                          ></div>
+                        </div>
+                        <h4
+                          class="font-oxanium text-amber-400 text-3xl xs:text-4xl w-full drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] text-end mb-0"
+                        >
+                          Doublemap
+                        </h4>
+                      </div>
+                      <span
+                        class="group-aria-expanded/grid:hidden block text-lg text-slate-200 text-end"
+                      >
+                        mapbox version
+                      </span>
+                      <span
+                        class="group-aria-expanded/grid:block hidden text-lg text-slate-200 text-end"
+                      >
+                        leaflet version
+                      </span>
+                    </div>
+                    <div class="group">
+                      <p
+                        class="font-oxanium group-aria-expanded/grid:hidden block text-white text-lg xs:text-xl mb-2 text-end"
+                      >
+                        A map providing modern points of interest, search
+                        ability and country information, whilst also offering a
+                        historical side to see historical events mapped out and
+                        country information.
+                      </p>
+                      <p
+                        class="font-oxanium text-white text-lg xs:text-xl mb-2 text-end group-aria-expanded/grid:block hidden"
+                      >
+                        A map providing different points of interest as well as
+                        news and wikipedia articles, weather, and a currency
+                        converter for countries.
+                      </p>
+                    </div>
+                    <div class="flex flex-row-reverse gap-4 items-center">
+                      <a
+                        class="flex group-aria-expanded/grid:hidden gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-pointer *:group-hover:text-amber-300 *:group-active:text-amber-300"
+                        title="https://github.com/jordanss1/doublemap"
+                        href="https://github.com/jordanss1/doublemap"
+                        target="_blank"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-right-from-bracket transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
+                        ></i>
+                        <span class="sm:text-xl text-sm xs:text-lg text-white">
+                          Source
+                        </span>
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                      <a
+                        class="hidden group-aria-expanded/grid:flex gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 bg-black/0 hover:bg-black/30 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-default"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-right-from-bracket group-hover:text-slate-300/50 group-active:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
+                        ></i>
+                        <span
+                          class="sm:text-xl group-hover:text-slate-300/50 group-hactiveover:text-slate-300/50 text-sm xs:text-lg text-white"
+                        >
+                          Source
+                        </span>
+                        <div
+                          class="absolute pointer-events-none p-1 -top-4 left-0 w-fit group-hover:-translate-y-12 group-active:-translate-y-12 translate-y-10 opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
+                        >
+                          Code not available yet
+                        </div>
+                      </a>
+                      <a
+                        href="/double-map"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl">
+                          Overview
+                        </span>
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                      <a
+                        href="https://www.double-map.online/"
+                        title="https://www.double-map.online/"
+                        target="_blank"
+                        class="flex group-aria-expanded/grid:hidden gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl"
+                          >Website</span
+                        >
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                      <a
+                        href="https://map.double-map.online/"
+                        title="https://map.double-map.online/"
+                        target="_blank"
+                        class="hidden group-aria-expanded/grid:flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl"
+                          >Website</span
+                        >
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                    </div>
+                  </article>
+                </div>
+                <div class="h-44 xs:h-56 sm:h-96">
+                  <div
+                    class="w-fit h-full relative mr-auto ml-auto min-[970px]:mr-0 min-[970px]:ml-auto transition-all duration-500 group-aria-disabled/grid:translate-y-20 translate-y-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/grid:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] delay-100"
+                  >
                     <div
-                      class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
-                    ></div>
+                      class="max-w-44 xs:max-w-64 sm:max-w-80 min-[970px]:translate-x-4 min-[970px]:max-w-72 w-full relative rounded-md xs:translate-x-0 -translate-x-10 transform-[perspective(3em)rotateY(-1deg)translateZ(15px)translateY(16px)]"
+                    >
+                      <img
+                        class="w-full group-aria-expanded/grid:hidden block rounded-md max-h-[500px]"
+                        src="/libs/css/assets/images/projects/desktop/doublemap1-1.webp"
+                        alt=""
+                      />
+                      <img
+                        class="w-full group-aria-expanded/grid:block hidden rounded-md max-h-[500px]"
+                        src="/libs/css/assets/images/projects/desktop/doublemap2-4.webp"
+                        alt=""
+                      />
+                      <div
+                        class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1.5 -top-1 sm:-right-2 sm:-top-1 w-[106%] h-[107%] rounded-md -z-10 conic-bg"
+                      ></div>
+                    </div>
+                    <div
+                      class="absolute -bottom-3 sm:bottom-9 xs:-right-30 xs:-bottom-12 -right-20 xs:-right-24 md:bottom-10 sm:-right-36 rounded-md w-20 xs:w-28 sm:w-36 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(-1deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
+                    >
+                      <img
+                        class="rounded-md group-aria-expanded/grid:hidden block"
+                        src="/libs/css/assets/images/projects/mobile/doublemap1-4.webp"
+                        alt=""
+                      />
+                      <img
+                        class="rounded-md group-aria-expanded/grid:block hidden"
+                        src="/libs/css/assets/images/projects/mobile/doublemap2-1.webp"
+                        alt=""
+                      />
+                      <div
+                        class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] xs:-right-1.5 sm:-right-2 -right-1 -top-1 sm:-top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
+                      ></div>
+                    </div>
                   </div>
                 </div>
               </div>
               <div
-                class="w-full self-start sm:mt-0 mt-5 duration-500 delay-100 group-aria-disabled/main:translate-x-20 translate-x-0 group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:blur-sm group-aria-disabled/main:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
+                aria-disabled="true"
+                class="grid group/grid min-[970px]:grid-cols-[1fr_1fr] xs:gap-12 gap-4 controller-div aria-disabled:pointer-events-none pointer-events-auto mb-20 xs:mb-52 observed observed-portfolio"
               >
-                <article
-                  class="p-2 sm:p-4 translate-x-0 sm:translate-x-16 min-[970px]:translate-x-0 max-w-md w-full duration-500 delay-100 transition-all ease-in-out transform-[perspective(4em)_rotateY(-2deg)_translateZ(-4px)] group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)]"
-                >
-                  <h4
-                    class="font-oxanium text-amber-400 text-3xl xs:text-4xl mb-2 drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7]"
+                <div class="h-64 xs:h-72 sm:h-96">
+                  <div
+                    class="w-fit h-full relative mr-auto translate-x-0 ml-auto min-[970px]:mr-0 min-[970px]:ml-auto transition-all duration-500 group-aria-disabled/grid:translate-y-20 translate-y-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/grid:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] delay-100"
                   >
-                    Task-X
-                  </h4>
-                  <p class="font-oxanium text-white text-lg xs:text-xl mb-2">
-                    A task app with social integration allowing users to create
-                    a profile, add tasks and interact with other users' tasks.
-                  </p>
-                  <div class="flex gap-2 sm:gap-4 items-center">
-                    <a
-                      href="https://github.com/jordanss1/task-x"
-                      title="https://github.com/jordanss1/task-x"
-                      target="_blank"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                    <div
+                      class="max-w-44 xs:max-w-64 sm:max-w-80 min-[970px]:-translate-x-4 min-[970px]:max-w-72 w-full relative rounded-md transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)] xs:transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)]"
                     >
-                      <i
-                        class="fa-brands fa-square-github text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">Source</span>
+                      <img
+                        class="w-full rounded-md max-h-[500px]"
+                        src="/libs/css/assets/images/projects/desktop/whatsong5.webp"
+                        alt=""
+                      />
                       <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1 -top-[3px] xs:-top-1 xs:-right-1.5 sm:-top-1.5 w-[105%] h-[107%] rounded-md -z-10 conic-bg"
                       ></div>
-                    </a>
-                    <a
-                      href="/task-x"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                    </div>
+                    <div
+                      class="absolute xs:-bottom-4 sm:bottom-9 -bottom-2 -right-32 xs:-right-24 md:bottom-1 sm:-right-28 rounded-md w-16 xs:w-20 sm:w-32 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
                     >
-                      <i
-                        class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">
-                        Overview
-                      </span>
+                      <img
+                        class="rounded-md"
+                        src="/libs/css/assets/images/projects/mobile/whatsong3.webp"
+                        alt=""
+                      />
                       <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1.5 -top-1 md:-right-2 xs:-top-1 md:-top-2 w-[110%] h-[105%] md:h-[107%] md:w-[111%] rounded-md -z-10 conic-bg"
                       ></div>
-                    </a>
-                    <a
-                      title="https://task-x.onrender.com/"
-                      href="https://task-x.onrender.com/"
-                      target="_blank"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-solid fa-arrow-right-from-bracket group-hover:text-amber-300 group-active:text-amber-300 text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span
-                        class="text-sm xs:text-lg group-hover:text-amber-300 group-active:text-amber-300 sm:text-xl"
-                      >
-                        Website
-                      </span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                      <div
-                        class="absolute pointer-events-none p-1 -top-4 left-0 w-fit group-hover:-translate-y-24 group-active:-translate-y-24 -translate-y-10 opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
-                      >
-                        Website loads slow due to host render.com
-                      </div>
-                    </a>
+                    </div>
                   </div>
-                </article>
-              </div>
-            </div>
-            <div
-              aria-disabled="true"
-              class="grid group/grid min-[970px]:grid-cols-[1fr_1fr] gap-4 xs:gap-12 controller-div mb-20 xs:mb-32 aria-disabled:pointer-events-none pointer-events-auto observed-portfolio observed"
-              aria-expanded="false"
-            >
-              <div
-                class="w-full self-start duration-500 delay-100 group-aria-disabled/grid:-translate-x-20 translate-x-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:blur-sm group-aria-disabled/grid:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
-              >
-                <article
-                  class="p-4 -translate-x-3 xs:translate-x-5 sm:translate-x-24 min-[970px]:-translate-x-5 max-w-md w-full duration-500 delay-100 transition-all ease-in-out transform-[perspective(4em)_rotateY(2deg)_translateZ(-4px)] group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)] min-[970px]:mb-0 mb-5"
+                </div>
+                <div
+                  class="w-full self-start sm:mt-0 mt-5 duration-500 delay-100 group-aria-disabled/grid:translate-x-20 translate-x-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:blur-sm group-aria-disabled/grid:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
                 >
-                  <div class="mb-2">
-                    <div class="flex items-center justify-between px-1">
-                      <div
-                        aria-disabled="true"
-                        class="group drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] flex gap-2 p-2 rounded-sm h-full w-fit"
+                  <article
+                    class="p-2 sm:p-4 -translate-x-2 xs:translate-x-0 sm:translate-x-16 min-[970px]:translate-x-0 max-w-md w-full transform-[perspective(4em)_rotateY(-2deg)_translateZ(-4px)] duration-500 delay-100 transition-all ease-in-out group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)]"
+                  >
+                    <h4
+                      class="font-oxanium text-amber-400 text-3xl xs:text-4xl mb-2 drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7]"
+                    >
+                      Whatsong
+                    </h4>
+                    <p class="font-oxanium text-white text-lg xs:text-xl mb-2">
+                      A music based app that integrates the Spotify API,
+                      allowing users to search artists and song as well as their
+                      details.
+                    </p>
+                    <div class="flex gap-2 sm:gap-4 items-center">
+                      <a
+                        href="https://www.github.com/jordanss1/whatsong"
+                        title="https://www.github.com/jordanss1/whatsong"
+                        target="_blank"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
                       >
+                        <i
+                          class="fa-brands fa-square-github text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl"
+                          >Source</span
+                        >
                         <div
-                          class="rounded-full size-2 p-1.5 transition-all ease-in border-slate-300 hover:border-white active:border-white cursor-pointer border bg-black/60 group-aria-disabled:bg-amber-400 group-aria-disabled:hover:bg-amber-300 hover:bg-slate-400/20 active:bg-slate-400/20 map-switch-1"
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
                         ></div>
+                      </a>
+                      <a
+                        href="/whatsong"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl">
+                          Overview
+                        </span>
                         <div
-                          class="rounded-full size-2 p-1.5 transition-all ease-in group-aria-disabled:border-slate-400 border-slate-300 hover:border-white active:border-white cursor-pointer border group-aria-disabled:bg-black/60 hover:bg-amber-300 bg-amber-400 group-aria-disabled:hover:bg-slate-400/20 group-aria-disabled:active:bg-slate-400/20 map-switch-2"
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
                         ></div>
-                      </div>
+                      </a>
+                      <a
+                        href="https://whatsong-rust.vercel.app/"
+                        title="https://whatsong-rust.vercel.app/"
+                        target="_blank"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl"
+                          >Website</span
+                        >
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div
+                aria-disabled="true"
+                class="grid group/grid min-[970px]:grid-cols-[1fr_1fr] gap-4 xs:gap-12 controller-div mb-20 xs:mb-32 aria-disabled:pointer-events-none pointer-events-auto observed-portfolio observed"
+              >
+                <div
+                  class="w-full self-start duration-500 delay-100 group-aria-disabled/grid:-translate-x-20 translate-x-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:blur-sm group-aria-disabled/grid:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
+                >
+                  <article
+                    class="p-4 -translate-x-3 xs:translate-x-5 sm:translate-x-24 min-[970px]:-translate-x-5 max-w-md w-full duration-500 delay-100 transition-all ease-in-out transform-[perspective(4em)_rotateY(2deg)_translateZ(-4px)] group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)] min-[970px]:mb-0 mb-5"
+                  >
+                    <div class="mb-2">
                       <h4
-                        class="font-oxanium text-amber-400 text-3xl xs:text-4xl w-full drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] text-end mb-0"
+                        class="font-oxanium text-amber-400 text-3xl xs:text-4xl whitespace-nowrap overflow-visible w-full drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] text-end mb-0"
                       >
-                        Doublemap
+                        Company Directory
                       </h4>
                     </div>
-                    <span
-                      class="group-aria-expanded/grid:hidden block text-lg text-slate-200 text-end"
-                    >
-                      mapbox version
-                    </span>
-                    <span
-                      class="group-aria-expanded/grid:block hidden text-lg text-slate-200 text-end"
-                    >
-                      leaflet version
-                    </span>
-                  </div>
-                  <div class="group">
-                    <p
-                      class="font-oxanium group-aria-expanded/grid:hidden block text-white text-lg xs:text-xl mb-2 text-end"
-                    >
-                      A map providing modern points of interest, search ability
-                      and country information, whilst also offering a historical
-                      side to see historical events mapped out and country
-                      information.
-                    </p>
-                    <p
-                      class="font-oxanium text-white text-lg xs:text-xl mb-2 text-end group-aria-expanded/grid:block hidden"
-                    >
-                      A map providing different points of interest as well as
-                      news and wikipedia articles, weather, and a currency
-                      converter for countries.
-                    </p>
-                  </div>
-                  <div class="flex flex-row-reverse gap-4 items-center">
-                    <a
-                      class="flex group-aria-expanded/grid:hidden gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-pointer *:group-hover:text-amber-300 *:group-active:text-amber-300"
-                      title="https://github.com/jordanss1/doublemap"
-                      href="https://github.com/jordanss1/doublemap"
-                      target="_blank"
-                    >
-                      <i
-                        class="fa-solid fa-arrow-right-from-bracket transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
-                      ></i>
-                      <span class="sm:text-xl text-sm xs:text-lg text-white">
-                        Source
-                      </span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                    <a
-                      class="hidden group-aria-expanded/grid:flex gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 bg-black/0 hover:bg-black/30 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-default"
-                    >
-                      <i
-                        class="fa-solid fa-arrow-right-from-bracket group-hover:text-slate-300/50 group-active:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
-                      ></i>
-                      <span
-                        class="sm:text-xl group-hover:text-slate-300/50 group-hactiveover:text-slate-300/50 text-sm xs:text-lg text-white"
+                    <div class="">
+                      <p
+                        class="font-oxanium text-white text-lg xs:text-xl mb-2 text-end"
                       >
-                        Source
-                      </span>
-                      <div
-                        class="absolute pointer-events-none p-1 -top-4 left-0 w-fit group-hover:-translate-y-12 group-active:-translate-y-12 translate-y-10 opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
+                        A company directory where users can search, modify, add
+                        and delete personnel, department and location records.
+                      </p>
+                    </div>
+                    <div class="flex flex-row-reverse gap-4 items-center">
+                      <a
+                        class="flex gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 bg-black/0 hover:bg-black/30 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-default"
                       >
-                        Code not available yet
-                      </div>
-                    </a>
-                    <a
-                      href="/double-map"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">
-                        Overview
-                      </span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                    <a
-                      href="https://www.double-map.online/"
-                      title="https://www.double-map.online/"
-                      target="_blank"
-                      class="flex group-aria-expanded/grid:hidden gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">Website</span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                    <a
-                      href="https://map.double-map.online/"
-                      title="https://map.double-map.online/"
-                      target="_blank"
-                      class="hidden group-aria-expanded/grid:flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">Website</span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                  </div>
-                </article>
-              </div>
-              <div class="h-44 xs:h-56 sm:h-96">
-                <div
-                  class="w-fit h-full relative mr-auto ml-auto min-[970px]:mr-0 min-[970px]:ml-auto transition-all duration-500 group-aria-disabled/grid:translate-y-20 translate-y-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/grid:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] delay-100"
-                >
-                  <div
-                    class="max-w-44 xs:max-w-64 sm:max-w-80 min-[970px]:translate-x-4 min-[970px]:max-w-72 w-full relative rounded-md xs:translate-x-0 -translate-x-10 transform-[perspective(3em)rotateY(-1deg)translateZ(15px)translateY(16px)]"
-                  >
-                    <img
-                      class="w-full group-aria-expanded/grid:hidden block rounded-md max-h-[500px]"
-                      src="/libs/css/assets/images/projects/desktop/doublemap1-1.webp"
-                      alt=""
-                    />
-                    <img
-                      class="w-full group-aria-expanded/grid:block hidden rounded-md max-h-[500px]"
-                      src="/libs/css/assets/images/projects/desktop/doublemap2-4.webp"
-                      alt=""
-                    />
-                    <div
-                      class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1.5 -top-1 sm:-right-2 sm:-top-1 w-[106%] h-[107%] rounded-md -z-10 conic-bg"
-                    ></div>
-                  </div>
-                  <div
-                    class="absolute -bottom-3 sm:bottom-9 xs:-right-30 xs:-bottom-12 -right-20 xs:-right-24 md:bottom-10 sm:-right-36 rounded-md w-20 xs:w-28 sm:w-36 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(-1deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
-                  >
-                    <img
-                      class="rounded-md group-aria-expanded/grid:hidden block"
-                      src="/libs/css/assets/images/projects/mobile/doublemap1-4.webp"
-                      alt=""
-                    />
-                    <img
-                      class="rounded-md group-aria-expanded/grid:block hidden"
-                      src="/libs/css/assets/images/projects/mobile/doublemap2-1.webp"
-                      alt=""
-                    />
-                    <div
-                      class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] xs:-right-1.5 sm:-right-2 -right-1 -top-1 sm:-top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
-                    ></div>
-                  </div>
+                        <i
+                          class="fa-solid fa-arrow-right-from-bracket group-hover:text-slate-300/50 group-active:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
+                        ></i>
+                        <span
+                          class="sm:text-xl group-hover:text-slate-300/50 group-hactiveover:text-slate-300/50 text-sm xs:text-lg text-white"
+                        >
+                          Source
+                        </span>
+                        <div
+                          class="absolute pointer-events-none p-1 -top-4 left-0 w-fit group-hover:-translate-y-12 group-active:-translate-y-12 translate-y-10 opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
+                        >
+                          Code not available yet
+                        </div>
+                      </a>
+                      <a
+                        href="/directory"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl">
+                          Overview
+                        </span>
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                      <a
+                        href="https://directory.jordanss.co.uk/"
+                        title="https://directory.jordanss.co.uk/"
+                        target="_blank"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl"
+                          >Website</span
+                        >
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                    </div>
+                  </article>
                 </div>
-              </div>
-            </div>
-            <div
-              aria-disabled="true"
-              class="grid group/grid min-[970px]:grid-cols-[1fr_1fr] xs:gap-12 gap-4 controller-div aria-disabled:pointer-events-none pointer-events-auto mb-20 xs:mb-32 observed observed-portfolio"
-            >
-              <div class="h-64 xs:h-72 sm:h-96">
-                <div
-                  class="w-fit h-full relative mr-auto translate-x-0 ml-auto min-[970px]:mr-0 min-[970px]:ml-auto transition-all duration-500 group-aria-disabled/grid:translate-y-20 translate-y-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/grid:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] delay-100"
-                >
+                <div class="h-44 xs:h-56 sm:h-96">
                   <div
-                    class="max-w-44 xs:max-w-64 sm:max-w-80 min-[970px]:-translate-x-4 min-[970px]:max-w-72 w-full relative rounded-md transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)] xs:transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)]"
+                    class="w-fit h-full relative mr-auto xs:-translate-x-2 sm:translate-x-0 ml-auto min-[970px]:mr-0 min-[970px]:ml-auto transition-all duration-500 group-aria-disabled/grid:translate-y-20 translate-y-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/grid:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] delay-100"
                   >
-                    <img
-                      class="w-full rounded-md max-h-[500px]"
-                      src="/libs/css/assets/images/projects/desktop/whatsong5.webp"
-                      alt=""
-                    />
                     <div
-                      class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1 -top-[3px] xs:-top-1 xs:-right-1.5 sm:-top-1.5 w-[105%] h-[107%] rounded-md -z-10 conic-bg"
-                    ></div>
-                  </div>
-                  <div
-                    class="absolute xs:-bottom-4 sm:bottom-9 -bottom-2 -right-32 xs:-right-24 md:bottom-1 sm:-right-28 rounded-md w-16 xs:w-20 sm:w-32 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
-                  >
-                    <img
-                      class="rounded-md"
-                      src="/libs/css/assets/images/projects/mobile/whatsong3.webp"
-                      alt=""
-                    />
+                      class="max-w-44 xs:max-w-64 sm:max-w-80 min-[970px]:translate-x-4 min-[970px]:max-w-72 w-full relative rounded-md xs:translate-x-0 -translate-x-10 transform-[perspective(3em)rotateY(-1deg)translateZ(15px)translateY(16px)]"
+                    >
+                      <img
+                        class="w-full rounded-md max-h-[500px]"
+                        src="/libs/css/assets/images/projects/desktop/directory2.webp"
+                        alt=""
+                      />
+                      <div
+                        class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1.5 -top-1 sm:-right-2 sm:-top-1 w-[106%] h-[107%] rounded-md -z-10 conic-bg"
+                      ></div>
+                    </div>
                     <div
-                      class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1.5 -top-1 md:-right-2 xs:-top-1 md:-top-2 w-[110%] h-[105%] md:h-[107%] md:w-[111%] rounded-md -z-10 conic-bg"
-                    ></div>
+                      class="absolute -bottom-3 sm:bottom-9 xs:-right-30 xs:-bottom-12 -right-20 xs:-right-24 md:bottom-10 sm:-right-36 rounded-md w-20 xs:w-28 sm:w-36 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(-1deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
+                    >
+                      <img
+                        class="rounded-md"
+                        src="/libs/css/assets/images/projects/mobile/directory4.webp"
+                        alt=""
+                      />
+                      <div
+                        class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] xs:-right-1.5 sm:-right-2 -right-1 -top-1 sm:-top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
+                      ></div>
+                    </div>
                   </div>
                 </div>
               </div>
               <div
-                class="w-full self-start sm:mt-0 mt-5 duration-500 delay-100 group-aria-disabled/grid:translate-x-20 translate-x-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:blur-sm group-aria-disabled/grid:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
+                aria-disabled="true"
+                class="grid group/grid min-[970px]:grid-cols-[1fr_1fr] gap-2 xs:gap-12 mb-32 aria-disabled:pointer-events-none pointer-events-auto observed observed-portfolio"
               >
-                <article
-                  class="p-2 sm:p-4 -translate-x-2 xs:translate-x-0 sm:translate-x-16 min-[970px]:translate-x-0 max-w-md w-full transform-[perspective(4em)_rotateY(-2deg)_translateZ(-4px)] duration-500 delay-100 transition-all ease-in-out group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)]"
+                <div
+                  class="w-full self-start sm:mt-0 mt-5 duration-500 delay-100 group-aria-disabled/grid:-translate-x-20 translate-x-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:blur-sm group-aria-disabled/grid:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
                 >
-                  <h4
-                    class="font-oxanium text-amber-400 text-3xl xs:text-4xl mb-2 drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7]"
+                  <article
+                    class="p-4 -translate-x-5 xs:translate-x-0 sm:translate-x-16 max-w-md w-full transform-[perspective(4em)_rotateY(2deg)_translateZ(-4px)] min-[970px]:mb-0 mb-5 min-[970px]:translate-x-2 duration-500 delay-100 transition-all ease-in-out group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)]"
                   >
-                    Whatsong
-                  </h4>
-                  <p class="font-oxanium text-white text-lg xs:text-xl mb-2">
-                    A music based app that integrates the Spotify API, allowing
-                    users to search artists and song as well as their details.
-                  </p>
-                  <div class="flex gap-2 sm:gap-4 items-center">
-                    <a
-                      href="https://www.github.com/jordanss1/whatsong"
-                      title="https://www.github.com/jordanss1/whatsong"
-                      target="_blank"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-brands fa-square-github text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">Source</span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                    <a
-                      href="/whatsong"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">
-                        Overview
+                    <div class="mb-2">
+                      <h4
+                        class="font-oxanium text-amber-400 text-end text-3xl xs:text-4xl drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7]"
+                      >
+                        Hackernews
+                      </h4>
+                      <span
+                        class="group-aria-expanded/grid:hidden block text-lg text-slate-200 text-end"
+                      >
+                        clone
                       </span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                    <a
-                      href="https://whatsong-rust.vercel.app/"
-                      title="https://whatsong-rust.vercel.app/"
-                      target="_blank"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">Website</span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                  </div>
-                </article>
-              </div>
-            </div>
-            <div
-              aria-disabled="true"
-              class="grid group/grid min-[970px]:grid-cols-[1fr_1fr] gap-4 xs:gap-12 controller-div mb-20 xs:mb-32 aria-disabled:pointer-events-none pointer-events-auto observed-portfolio observed"
-            >
-              <div
-                class="w-full self-start duration-500 delay-100 group-aria-disabled/grid:-translate-x-20 translate-x-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:blur-sm group-aria-disabled/grid:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
-              >
-                <article
-                  class="p-4 -translate-x-3 xs:translate-x-5 sm:translate-x-24 min-[970px]:-translate-x-5 max-w-md w-full duration-500 delay-100 transition-all ease-in-out transform-[perspective(4em)_rotateY(2deg)_translateZ(-4px)] group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)] min-[970px]:mb-0 mb-5"
-                >
-                  <div class="mb-2">
-                    <h4
-                      class="font-oxanium text-amber-400 text-3xl xs:text-4xl whitespace-nowrap overflow-visible w-full drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] text-end mb-0"
-                    >
-                      Company Directory
-                    </h4>
-                  </div>
-                  <div class="">
+                    </div>
                     <p
-                      class="font-oxanium text-white text-lg xs:text-xl mb-2 text-end"
+                      class="font-oxanium text-end text-white text-lg xs:text-xl mb-2"
                     >
-                      A company directory where users can search, modify, add
-                      and delete personnel, department and location records.
+                      A clone of Hackernews that looks good on all devices.
                     </p>
-                  </div>
-                  <div class="flex flex-row-reverse gap-4 items-center">
-                    <a
-                      class="flex gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 bg-black/0 hover:bg-black/30 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-default"
-                    >
-                      <i
-                        class="fa-solid fa-arrow-right-from-bracket group-hover:text-slate-300/50 group-active:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
-                      ></i>
-                      <span
-                        class="sm:text-xl group-hover:text-slate-300/50 group-hactiveover:text-slate-300/50 text-sm xs:text-lg text-white"
+                    <div class="flex gap-2 sm:gap-4 items-center justify-end">
+                      <a
+                        href="https://www.github.com/jordanss1/hackernews-clone"
+                        title="https://www.github.com/jordanss1/hackernews-clone"
+                        target="_blank"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
                       >
-                        Source
-                      </span>
-                      <div
-                        class="absolute pointer-events-none p-1 -top-4 left-0 w-fit group-hover:-translate-y-12 group-active:-translate-y-12 translate-y-10 opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
+                        <i
+                          class="fa-brands fa-square-github text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl"
+                          >Source</span
+                        >
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                      <a
+                        href="/hackernews"
+                        class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-2 relative rounded-md"
                       >
-                        Code not available yet
-                      </div>
-                    </a>
-                    <a
-                      href="/directory"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">
-                        Overview
-                      </span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                    <a
-                      href="https://directory.jordanss.co.uk/"
-                      title="https://directory.jordanss.co.uk/"
-                      target="_blank"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">Website</span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                  </div>
-                </article>
-              </div>
-              <div class="h-44 xs:h-56 sm:h-96">
-                <div
-                  class="w-fit h-full relative mr-auto xs:-translate-x-2 sm:translate-x-0 ml-auto min-[970px]:mr-0 min-[970px]:ml-auto transition-all duration-500 group-aria-disabled/grid:translate-y-20 translate-y-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/grid:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] delay-100"
-                >
-                  <div
-                    class="max-w-44 xs:max-w-64 sm:max-w-80 min-[970px]:translate-x-4 min-[970px]:max-w-72 w-full relative rounded-md xs:translate-x-0 -translate-x-10 transform-[perspective(3em)rotateY(-1deg)translateZ(15px)translateY(16px)]"
-                  >
-                    <img
-                      class="w-full rounded-md max-h-[500px]"
-                      src="/libs/css/assets/images/projects/desktop/directory2.webp"
-                      alt=""
-                    />
-                    <div
-                      class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1.5 -top-1 sm:-right-2 sm:-top-1 w-[106%] h-[107%] rounded-md -z-10 conic-bg"
-                    ></div>
-                  </div>
-                  <div
-                    class="absolute -bottom-3 sm:bottom-9 xs:-right-30 xs:-bottom-12 -right-20 xs:-right-24 md:bottom-10 sm:-right-36 rounded-md w-20 xs:w-28 sm:w-36 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(-1deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
-                  >
-                    <img
-                      class="rounded-md"
-                      src="/libs/css/assets/images/projects/mobile/directory4.webp"
-                      alt=""
-                    />
-                    <div
-                      class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] xs:-right-1.5 sm:-right-2 -right-1 -top-1 sm:-top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
-                    ></div>
-                  </div>
+                        <i
+                          class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
+                        ></i>
+                        <span class="text-sm xs:text-lg sm:text-xl">
+                          Overview
+                        </span>
+                        <div
+                          class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
+                        ></div>
+                      </a>
+                      <button
+                        class="flex gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 bg-black/0 hover:bg-black/30 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-default"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-right-from-bracket group-hover:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
+                        ></i>
+                        <span
+                          class="sm:text-xl group-hover:text-slate-300/50 text-sm xs:text-lg text-white"
+                        >
+                          Website
+                        </span>
+                        <div
+                          class="absolute -top-4 left-0 w-fit group-hover:-translate-y-16 group-active:-translate-y-16 translate-y-0 opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
+                        >
+                          API can only be used in development
+                        </div>
+                      </button>
+                    </div>
+                  </article>
                 </div>
-              </div>
-            </div>
-            <div
-              aria-disabled="true"
-              class="grid group/grid min-[970px]:grid-cols-[1fr_1fr] gap-2 xs:gap-12 mb-32 aria-disabled:pointer-events-none pointer-events-auto observed observed-portfolio"
-            >
-              <div
-                class="w-full self-start sm:mt-0 mt-5 duration-500 delay-100 group-aria-disabled/grid:-translate-x-20 translate-x-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:blur-sm group-aria-disabled/grid:scale-110 scale-100 blur-[0px] ease-in-out transition-all"
-              >
-                <article
-                  class="p-4 -translate-x-5 xs:translate-x-0 sm:translate-x-16 max-w-md w-full transform-[perspective(4em)_rotateY(2deg)_translateZ(-4px)] min-[970px]:mb-0 mb-5 min-[970px]:translate-x-2 duration-500 delay-100 transition-all ease-in-out group-aria-disabled/main:transform-[perspective(4em)_rotateY(0deg)_translateZ(-4px)]"
-                >
-                  <div class="mb-2">
-                    <h4
-                      class="font-oxanium text-amber-400 text-end text-3xl xs:text-4xl drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7]"
-                    >
-                      Hackernews
-                    </h4>
-                    <span
-                      class="group-aria-expanded/grid:hidden block text-lg text-slate-200 text-end"
-                    >
-                      clone
-                    </span>
-                  </div>
-                  <p
-                    class="font-oxanium text-end text-white text-lg xs:text-xl mb-2"
-                  >
-                    A clone of Hackernews that looks good on all devices.
-                  </p>
-                  <div class="flex gap-2 sm:gap-4 items-center justify-end">
-                    <a
-                      href="https://www.github.com/jordanss1/hackernews-clone"
-                      title="https://www.github.com/jordanss1/hackernews-clone"
-                      target="_blank"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
-                    >
-                      <i
-                        class="fa-brands fa-square-github text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">Source</span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                    <a
-                      href="/hackernews"
-                      class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-2 relative rounded-md"
-                    >
-                      <i
-                        class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
-                      ></i>
-                      <span class="text-sm xs:text-lg sm:text-xl">
-                        Overview
-                      </span>
-                      <div
-                        class="absolute rounded-md group-hover:h-[105%] group-active:h-[105%] bottom-0 -left-1 w-[105%] h-[0%] bg-gradient-to-r from-[#5e18e1ba] to-black/40 -z-10"
-                      ></div>
-                    </a>
-                    <button
-                      class="flex gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 bg-black/0 hover:bg-black/30 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-default"
-                    >
-                      <i
-                        class="fa-solid fa-arrow-right-from-bracket group-hover:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
-                      ></i>
-                      <span
-                        class="sm:text-xl group-hover:text-slate-300/50 text-sm xs:text-lg text-white"
-                      >
-                        Website
-                      </span>
-                      <div
-                        class="absolute -top-4 left-0 w-fit group-hover:-translate-y-16 group-active:-translate-y-16 translate-y-0 opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
-                      >
-                        API can only be used in development
-                      </div>
-                    </button>
-                  </div>
-                </article>
-              </div>
-              <div
-                class="h-[450px] xs:h-[500px] sm:h-[700px] min-[970px]:h-[700px]"
-              >
                 <div
-                  class="w-fit h-full min-[970px]:translate-x-0 sm:translate-x-10 xs:translate-x-20 relative mr-auto ml-auto min-[970px]:mr-0 min-[970px]:ml-auto transition-all duration-500 group-aria-disabled/grid:translate-y-20 translate-y-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/grid:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] delay-100"
+                  class="h-[450px] xs:h-[500px] sm:h-[700px] min-[970px]:h-[700px]"
                 >
                   <div
-                    class="max-w-36 xs:max-w-40 sm:max-w-52 w-full relative rounded-md transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)_translateX(-15px)] xs:transform-[perspective(3em)_rotateY(-1deg)_translateZ(15px)_translateY(76px)_translateX(-40px)]"
+                    class="w-fit h-full min-[970px]:translate-x-0 sm:translate-x-10 xs:translate-x-20 relative mr-auto ml-auto min-[970px]:mr-0 min-[970px]:ml-auto transition-all duration-500 group-aria-disabled/grid:translate-y-20 translate-y-0 group-aria-disabled/grid:opacity-0 opacity-100 group-aria-disabled/grid:scale-75 scale-100 blur-[0px] ease-in-out group-aria-disabled/grid:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] delay-100"
                   >
-                    <img
-                      class="w-full rounded-md max-h-[500px]"
-                      src="/libs/css/assets/images/projects/mobile/hackernews1.webp"
-                      alt=""
-                    />
                     <div
-                      class="absolute [box-shadow:inset_0_-23px_25px_#0000008a,inset_0_-36px_30px_#0000007a,inset_0_-16px_40px_#c3c3c3b5,0_-2px_1px_#c3c3c300,0_4px_2px_#00000017,-12px_0_26px_#00000052,0_26px_28px_#00000038,0_0_16px_#ffffff94] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 sm:-right-3 sm:-top-3 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
-                    ></div>
-                  </div>
-                  <div
-                    class="absolute xs:-bottom-12 sm:bottom-11 -left-5 xs:-left-24 md:-left-36 rounded-md w-24 xs:w-32 md:w-36 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
-                  >
-                    <img
-                      class="rounded-md"
-                      src="/libs/css/assets/images/projects/mobile/hackernews3.webp"
-                      alt=""
-                    />
+                      class="max-w-36 xs:max-w-40 sm:max-w-52 w-full relative rounded-md transform-[perspective(3em)_rotateY(1deg)_translateZ(15px)_translateY(76px)_translateX(-15px)] xs:transform-[perspective(3em)_rotateY(-1deg)_translateZ(15px)_translateY(76px)_translateX(-40px)]"
+                    >
+                      <img
+                        class="w-full rounded-md max-h-[500px]"
+                        src="/libs/css/assets/images/projects/mobile/hackernews1.webp"
+                        alt=""
+                      />
+                      <div
+                        class="absolute [box-shadow:inset_0_-23px_25px_#0000008a,inset_0_-36px_30px_#0000007a,inset_0_-16px_40px_#c3c3c3b5,0_-2px_1px_#c3c3c300,0_4px_2px_#00000017,-12px_0_26px_#00000052,0_26px_28px_#00000038,0_0_16px_#ffffff94] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 sm:-right-3 sm:-top-3 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
+                      ></div>
+                    </div>
                     <div
-                      class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
-                    ></div>
+                      class="absolute xs:-bottom-12 sm:bottom-11 -left-5 xs:-left-24 md:-left-36 rounded-md w-24 xs:w-32 md:w-36 h-fit transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-72px)] xs:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-34px)] sm:transform-[perspective(19em)_rotateY(354deg)_translateZ(1px)_translate(-55px)]"
+                    >
+                      <img
+                        class="rounded-md"
+                        src="/libs/css/assets/images/projects/mobile/hackernews3.webp"
+                        alt=""
+                      />
+                      <div
+                        class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
+                      ></div>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
-      <section
-        aria-disabled="true"
-        id="contact"
-        class="h-[811px] flex flex-col group/main justify-center items-center relative contain-layout [background:linear-gradient(181deg,_#13147f00_7%,_#171717_67%),_linear-gradient(90deg,_#13137e_25%,_#142581_70%)] observed"
-      >
-        <div
-          class="flex flex-col-reverse relative h-full items-center min-[790px]:-translate-x-40 md:-translate-x-28 justify-center gap-4 max-w-3xl w-full rounded-lg p-4"
+        </section>
+        <section
+          aria-disabled="true"
+          id="contact"
+          class="h-[811px] min-[790px]:mb-45 mb-24 flex flex-col group/main justify-center items-center relative contain-layout observed"
         >
           <div
-            class="relative max-w-lg w-full -translate-y-1 translate-x-0 min-[790px]:translate-x-[69px] md:translate-x-0 md:translate-y-0"
+            class="absolute left-1/2 top-16 sm:top-20 z-20 w-[calc(100%-2rem)] max-w-4xl -translate-x-1/2 sm:w-[calc(100%-5rem)]"
           >
-            <div
-              class="absolute drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] min-[790px]:transform-[perspective(6em)rotateY(5deg)rotateX(0deg)scale(1)translateX(0px)] group-aria-disabled/main:transform-[perspective(6em)rotateX(-3deg)scale(0.7)] transform-[perspective(0em)rotateX(0deg)scale(1)] min-[790px]:group-aria-disabled/main:transform-[perspective(6em)rotateY(3deg)rotateX(-3deg)scale(0.7)translateX(255px)] group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:blur-sm blur-[0px] transition-all duration-500 -top-14 sm:-top-20 left-0 flex items-center gap-2"
+            <h3
+              aria-disabled="true"
+              class="font-oxanium w-full mr-auto sm:ml-auto max-w-4xl before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_10px,_rgb(240_46_170_/28%)_0px_10px,_rgb(52_105_170)_0px_20px,_rgb(240_46_170_/0%)_0px_25px] before:absolute before:content-[''] before:w-4 xs:before:w-4 before:h-7 xs:before:h-9 before:bg-slate-200 before:-left-4 before:top-1 text-3xl xs:text-4xl relative whitespace-nowrap p-3 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-4 ml-6 transition-all duration-500 aria-disabled:translate-y-20 translate-y-0 aria-disabled:opacity-0 opacity-100 aria-disabled:scale-150 scale-100 aria-disabled:blur-sm blur-[0px] ease-in-out observed"
             >
-              <div class="rounded-lg border-2 border-slate-300">
-                <img
-                  src="/libs/css/assets/images/write.svg"
-                  class="size-7 sm:size-9"
-                  alt=""
-                />
-              </div>
-              <h4 class="font-oxanium text-3xl sm:text-4xl text-slate-100">
-                Contact
-              </h4>
-            </div>
-            <form
-              class="w-full flex [box-shadow:rgba(0,_0,_0,_0.17)_0px_-23px_25px_0px_inset,_rgba(0,_0,_0,_0.15)_0px_-36px_30px_0px_inset,_rgba(0,_0,_0,_0.1)_0px_-79px_40px_0px_inset,_rgba(0,_0,_0,_0.06)_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgba(0,_0,_0,_0.09)_0px_8px_4px,_rgba(0,_0,_0,_0.09)_0px_16px_8px,_rgba(0,_0,_0,_0.09)_0px_32px_16px] flex-col justify-center items-center p-4 xs:p-8 [background:conic-gradient(from_266deg_at_34%_134%,_#1800c5,_#6c01e1)] rounded-lg gap-4 max-w-md md:max-w-lg min-[790px]:transform-[perspective(6em)rotateY(1deg)rotateX(0deg)scale(1)translateX(-5px)translateY(6px)] md:transform-[perspective(6em)rotateY(1deg)rotateX(0deg)scale(1)translateX(3px)translateY(6px)] min-[790px]:group-aria-disabled/main:transform-[perspective(6em)rotateY(3deg)rotateX(-3deg)scale(0.7)translateX(255px)translateY(0px)] group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:blur-sm blur-[0px] group-aria-disabled/main:transform-[perspective(6em)rotateX(-3deg)scale(0.9)] transform-[perspective(6em)rotateX(0deg)scale(1)] transition-all duration-500 overflow-hidden relative min-[790px]:mx-0 mx-auto"
-            >
-              <div
-                id="contact-error"
-                aria-disabled="true"
-                class="inset-0 group flex justify-center items-center absolute aria-disabled:pointer-events-none pointer-events-auto z-50"
-              >
-                <div
-                  class="h-36 w-48 border-red-500 border-2 bg-slate-400 opacity-100 transition-all ease-in-out translate-y-0 group-aria-disabled:translate-y-4 group-aria-disabled:opacity-0 group-aria-disabled:blur-sm blur-[0px] overflow-auto p-2 flex flex-col gap-1 rounded-lg"
-                >
-                  <div
-                    aria-disabled="true"
-                    class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
-                  >
-                    <i class="fa-solid fa-xmark"></i>
-                    <span id="name-error"></span>
-                  </div>
-                  <div
-                    aria-disabled="true"
-                    class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
-                  >
-                    <i class="fa-solid fa-xmark"></i>
-                    <span id="email-error"></span>
-                  </div>
-                  <div
-                    aria-disabled="true"
-                    class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
-                  >
-                    <i class="fa-solid fa-xmark"></i>
-                    <span id="message-error"></span>
-                  </div>
-                  <div
-                    aria-disabled="true"
-                    class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
-                  >
-                    <i class="fa-solid fa-xmark"></i>
-                    <span id="general-error"></span>
-                  </div>
-                </div>
-              </div>
-              <div class="flex sm:flex-row flex-col gap-4 sm:gap-2 w-full">
-                <input
-                  id="name-input"
-                  placeholder="Your name"
-                  class="focus:outline-none h-8 font-abel p-2 placeholder:drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] placeholder:text-xl placeholder:text-slate-200 text-slate-200 text-xl w-full bg-gray-600 rounded-lg focus:ring-2 focus:ring-sky-400"
-                  type="text"
-                />
-                <input
-                  id="email-input"
-                  placeholder="Your email"
-                  class="focus:outline-none h-8 font-abel p-2 placeholder:drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] placeholder:text-xl placeholder:text-slate-200 text-slate-200 text-xl w-full bg-gray-600 rounded-lg focus:ring-2 focus:ring-sky-400"
-                  type="text"
-                />
-              </div>
-              <textarea
-                class="focus:outline-none p-2 placeholder:drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] placeholder:text-xl text-slate-200 placeholder:text-slate-200 text-xl font-abel w-full rounded-lg h-44 bg-gray-600 focus:ring-2 focus:ring-sky-400"
-                name=""
-                id="message-input"
-                placeholder="What you'd like to say"
-              ></textarea>
-              <button
-                id="contact-button"
-                aria-busy="false"
-                aria-disabled="false"
-                class="group flex justify-center items-center aria-disabled:bg-slate-400/50 border-slate-200 active:border-slate-200/0 active:scale-105 active:font-semibold active:text-sky-400 active:bg-slate-400/50 hover:scale-95 scale-100 hover:border-slate-50 active:duration-75 hover:text-slate-200 transition-all ease-in cursor-pointer border-2 w-full p-1 rounded-lg text-sky-400 font-abel text-2xl"
-              >
-                <span
-                  class="group-aria-busy:hidden group-aria-disabled:hidden block"
-                >
-                  Send
-                </span>
-                <div
-                  class="group-aria-busy:flex group-aria-disabled:hidden hidden justify-end bg-black/0 w-fit rounded-md p-1"
-                >
-                  <div
-                    class="border-4 rounded-full border-slate-400 border-t-white w-7 h-7 animate-spin"
-                  ></div>
-                </div>
-                <div
-                  class="group-aria-busy:hidden group-aria-disabled:flex hidden rounded-full p-2 bg-green-500 size-9 justify-center items-center border border-white"
-                >
-                  <i class="fa-solid fa-check text-slate-200 text-2xl"></i>
-                </div>
-              </button>
-              <div
-                class="w-full h-full pointer-events-none hidden min-[790px]:block absolute overflow-hidden"
-              >
-                <div
-                  class="flex absolute transition-all duration-500 delay-300 ease-in-out group-aria-disabled/main:translate-x-24 translate-x-0 origin-right group-aria-disabled/main:scale-75 scale-100 -right-[227px] justify-center rounded-lg items-center -top-12"
-                >
-                  <div class="relative">
-                    <img
-                      src="/libs/css/assets/images/sticker_copy.png"
-                      class="h-[450px] md:h-[600px] rounded-full"
-                      alt=""
-                    />
-                  </div>
-                </div>
-              </div>
-            </form>
+              Contact
+            </h3>
           </div>
           <div
-            class="hidden min-[790px]:flex absolute -right-24 -z-10 justify-center rounded-full items-center top-[177px] transform-[perspective(4em)rotateY(-1deg)] [box-shadow:0_54px_55px_#92929240,_0_-12px_30px_#ffffff40,_0_4px_6px_#ffffff99,_0_12px_13px_#c2c2c282,_0_-3px_5px_#ffffff78]"
+            class="relative z-10 flex flex-col-reverse h-full items-center min-[790px]:-translate-x-40 md:-translate-x-28 justify-center gap-4 max-w-3xl w-full rounded-lg p-4"
           >
             <div
-              class="absolute -top-10 md:top-3 right-5 md:right-0 duration-500 delay-500 ease-in-out group-aria-disabled/main:-translate-x-12 translate-x-0 origin-right group-aria-disabled/main:scale-125 scale-100 group-aria-disabled/main:blur-sm blur-[0px] group-aria-disabled/main:opacity-0 opacity-100"
+              class="relative max-w-lg w-full -translate-y-1 translate-x-0 min-[790px]:translate-x-[69px] md:translate-x-0 md:translate-y-0"
             >
-              <div
-                class="size-2 rounded-full absolute top-[72px] right-3 border-slate-200 border-2 [background:conic-gradient(from_43deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)]"
-              ></div>
-              <div
-                class="size-4 rounded-full absolute top-12 -right-3 border-slate-200 border-2 [background:conic-gradient(from_103deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)]"
-              ></div>
-              <div
-                class="size-6 rounded-full absolute top-4 -right-10 border-slate-200 border-2 [background:conic-gradient(from_180deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)]"
-              ></div>
-              <div
-                class="w-16 h-12 md:w-24 md:h-20 [box-shadow:rgb(160_160_160_/34%)_0px_19px_38px,_rgb(130_0_225_/25%)_0px_15px_12px] rounded-full absolute flex items-center justify-center top-[-42px] -right-20 md:-top-[72px] md:-right-28 border-slate-200 border-2 [background:conic-gradient(from_243deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)] transform-[perspective(4em)rotateY(-4deg)]"
+              <form
+                class="w-full flex [box-shadow:rgba(0,_0,_0,_0.17)_0px_-23px_25px_0px_inset,_rgba(0,_0,_0,_0.15)_0px_-36px_30px_0px_inset,_rgba(0,_0,_0,_0.1)_0px_-79px_40px_0px_inset,_rgba(0,_0,_0,_0.06)_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgba(0,_0,_0,_0.09)_0px_8px_4px,_rgba(0,_0,_0,_0.09)_0px_16px_8px,_rgba(0,_0,_0,_0.09)_0px_32px_16px] flex-col justify-center items-center p-4 xs:p-8 [background:conic-gradient(from_266deg_at_34%_134%,_#1800c5,_#6c01e1)] rounded-lg gap-4 max-w-md md:max-w-lg min-[790px]:transform-[perspective(6em)rotateY(1deg)rotateX(0deg)scale(1)translateX(-5px)translateY(6px)] md:transform-[perspective(6em)rotateY(1deg)rotateX(0deg)scale(1)translateX(3px)translateY(6px)] min-[790px]:group-aria-disabled/main:transform-[perspective(6em)rotateY(3deg)rotateX(-3deg)scale(0.7)translateX(255px)translateY(0px)] group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:blur-sm blur-[0px] group-aria-disabled/main:transform-[perspective(6em)rotateX(-3deg)scale(0.9)] transform-[perspective(6em)rotateX(0deg)scale(1)] transition-all duration-500 overflow-hidden relative min-[790px]:mx-0 mx-auto"
               >
-                <img
-                  class="size-10 md:size-16"
-                  src="/libs/css/assets/images/message.svg"
-                />
-              </div>
+                <div
+                  id="contact-error"
+                  aria-disabled="true"
+                  class="inset-0 group flex justify-center items-center absolute aria-disabled:pointer-events-none pointer-events-auto z-50"
+                >
+                  <div
+                    class="h-36 w-48 border-red-500 border-2 bg-slate-400 opacity-100 transition-all ease-in-out translate-y-0 group-aria-disabled:translate-y-4 group-aria-disabled:opacity-0 group-aria-disabled:blur-sm blur-[0px] overflow-auto p-2 flex flex-col gap-1 rounded-lg"
+                  >
+                    <div
+                      aria-disabled="true"
+                      class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
+                    >
+                      <i class="fa-solid fa-xmark"></i>
+                      <span id="name-error"></span>
+                    </div>
+                    <div
+                      aria-disabled="true"
+                      class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
+                    >
+                      <i class="fa-solid fa-xmark"></i>
+                      <span id="email-error"></span>
+                    </div>
+                    <div
+                      aria-disabled="true"
+                      class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
+                    >
+                      <i class="fa-solid fa-xmark"></i>
+                      <span id="message-error"></span>
+                    </div>
+                    <div
+                      aria-disabled="true"
+                      class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
+                    >
+                      <i class="fa-solid fa-xmark"></i>
+                      <span id="general-error"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex sm:flex-row flex-col gap-4 sm:gap-2 w-full">
+                  <input
+                    id="name-input"
+                    placeholder="Your name"
+                    class="focus:outline-none h-8 font-abel p-2 placeholder:drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] placeholder:text-xl placeholder:text-slate-200 text-slate-200 text-xl w-full bg-gray-600 rounded-lg focus:ring-2 focus:ring-sky-400"
+                    type="text"
+                  />
+                  <input
+                    id="email-input"
+                    placeholder="Your email"
+                    class="focus:outline-none h-8 font-abel p-2 placeholder:drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] placeholder:text-xl placeholder:text-slate-200 text-slate-200 text-xl w-full bg-gray-600 rounded-lg focus:ring-2 focus:ring-sky-400"
+                    type="text"
+                  />
+                </div>
+                <textarea
+                  class="focus:outline-none p-2 placeholder:drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] placeholder:text-xl text-slate-200 placeholder:text-slate-200 text-xl font-abel w-full rounded-lg h-44 bg-gray-600 focus:ring-2 focus:ring-sky-400"
+                  name=""
+                  id="message-input"
+                  placeholder="What you'd like to say"
+                ></textarea>
+                <button
+                  id="contact-button"
+                  aria-busy="false"
+                  aria-disabled="false"
+                  class="group flex justify-center items-center aria-disabled:bg-slate-400/50 border-slate-200 active:border-slate-200/0 active:scale-105 active:font-semibold active:text-sky-400 active:bg-slate-400/50 hover:scale-95 scale-100 hover:border-slate-50 active:duration-75 hover:text-slate-200 transition-all ease-in cursor-pointer border-2 w-full p-1 rounded-lg text-sky-400 font-abel text-2xl"
+                >
+                  <span
+                    class="group-aria-busy:hidden group-aria-disabled:hidden block"
+                  >
+                    Send
+                  </span>
+                  <div
+                    class="group-aria-busy:flex group-aria-disabled:hidden hidden justify-end bg-black/0 w-fit rounded-md p-1"
+                  >
+                    <div
+                      class="border-4 rounded-full border-slate-400 border-t-white w-7 h-7 animate-spin"
+                    ></div>
+                  </div>
+                  <div
+                    class="group-aria-busy:hidden group-aria-disabled:flex hidden rounded-full p-2 bg-green-500 size-9 justify-center items-center border border-white"
+                  >
+                    <i class="fa-solid fa-check text-slate-200 text-2xl"></i>
+                  </div>
+                </button>
+                <div
+                  class="w-full h-full pointer-events-none hidden min-[790px]:block absolute overflow-hidden"
+                >
+                  <div
+                    class="flex absolute transition-all duration-500 delay-300 ease-in-out group-aria-disabled/main:translate-x-24 translate-x-0 origin-right group-aria-disabled/main:scale-75 scale-100 -right-[227px] justify-center rounded-lg items-center -top-12"
+                  >
+                    <div class="relative">
+                      <img
+                        src="/libs/css/assets/images/sticker_copy.png"
+                        class="h-[450px] md:h-[600px] rounded-full"
+                        alt=""
+                      />
+                    </div>
+                  </div>
+                </div>
+              </form>
             </div>
             <div
-              class="relative rounded-full border-8 border-white overflow-hidden"
+              class="hidden min-[790px]:flex absolute -right-24 -z-10 justify-center rounded-full items-center top-[177px] transform-[perspective(4em)rotateY(-1deg)] [box-shadow:0_54px_55px_#92929240,_0_-12px_30px_#ffffff40,_0_4px_6px_#ffffff99,_0_12px_13px_#c2c2c282,_0_-3px_5px_#ffffff78]"
             >
-              <img
-                src="/libs/css/assets/images/sticker_copy.png"
-                class="h-[450px] md:h-[600px] rounded-full transition-all group-aria-disabled/main:transform-[perspective(4em)rotateX(-4deg)] transform-[perspective(4em)rotateX(0deg)] duration-500 delay-300 ease-in-out group-aria-disabled/main:translate-x-24 translate-x-0 group-aria-disabled/main:translate-y-24 translate-y-0 origin-right group-aria-disabled/main:scale-75 scale-100 group-aria-disabled/main:blur-sm blur-[0px] group-aria-disabled/main:opacity-0 opacity-100"
-                alt=""
-              />
               <div
-                class="absolute top-0 right-0 md:right-10 w-[155%] h-full z-10 transform-[perspective(4em)rotateY(-2deg)] rounded-full mix-blend-saturation [background:conic-gradient(from_243deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)]"
-              ></div>
+                class="absolute -top-10 md:top-3 right-5 md:right-0 duration-500 delay-500 ease-in-out group-aria-disabled/main:-translate-x-12 translate-x-0 origin-right group-aria-disabled/main:scale-125 scale-100 group-aria-disabled/main:blur-sm blur-[0px] group-aria-disabled/main:opacity-0 opacity-100"
+              >
+                <div
+                  class="size-2 rounded-full absolute top-[72px] right-3 border-slate-200 border-2 [background:conic-gradient(from_43deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)]"
+                ></div>
+                <div
+                  class="size-4 rounded-full absolute top-12 -right-3 border-slate-200 border-2 [background:conic-gradient(from_103deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)]"
+                ></div>
+                <div
+                  class="size-6 rounded-full absolute top-4 -right-10 border-slate-200 border-2 [background:conic-gradient(from_180deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)]"
+                ></div>
+                <div
+                  class="w-16 h-12 md:w-24 md:h-20 [box-shadow:rgb(160_160_160_/34%)_0px_19px_38px,_rgb(130_0_225_/25%)_0px_15px_12px] rounded-full absolute flex items-center justify-center top-[-42px] -right-20 md:-top-[72px] md:-right-28 border-slate-200 border-2 [background:conic-gradient(from_243deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)] transform-[perspective(4em)rotateY(-4deg)]"
+                >
+                  <img
+                    class="size-10 md:size-16"
+                    src="/libs/css/assets/images/message.svg"
+                  />
+                </div>
+              </div>
+              <div
+                class="relative rounded-full border-8 border-white overflow-hidden"
+              >
+                <img
+                  src="/libs/css/assets/images/sticker_copy.png"
+                  class="h-[450px] md:h-[600px] rounded-full transition-all group-aria-disabled/main:transform-[perspective(4em)rotateX(-4deg)] transform-[perspective(4em)rotateX(0deg)] duration-500 delay-300 ease-in-out group-aria-disabled/main:translate-x-24 translate-x-0 group-aria-disabled/main:translate-y-24 translate-y-0 origin-right group-aria-disabled/main:scale-75 scale-100 group-aria-disabled/main:blur-sm blur-[0px] group-aria-disabled/main:opacity-0 opacity-100"
+                  alt=""
+                />
+                <div
+                  class="absolute top-0 right-0 md:right-10 w-[155%] h-full z-10 transform-[perspective(4em)rotateY(-2deg)] rounded-full mix-blend-saturation [background:conic-gradient(from_243deg_at_50%_125%,_#20b2aa,_#135da5,_#0000bd,_#8801eb,_#4b0082,_#0600a2,_#135da5,_#20b2aa)]"
+                ></div>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
     </main>
 
     <script src="./libs/js/jquery.js"></script>

@@ -204,6 +204,165 @@
 }
 
 @layer components {
+  .sections-flow {
+    --skills-flow-height: 740px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-image:
+      conic-gradient(
+        from 188deg at -2% calc(var(--skills-flow-height) - 7vh),
+        #37828600 0%,
+        #140c7c 8%,
+        #10207e 35%,
+        #4b1f88 62%,
+        #156e84cc 87%,
+        #140c7c 100%
+      ),
+      linear-gradient(181deg, #140c7c 15%, #130d7e 100%),
+      linear-gradient(181deg, #140c7c 15%, #130d7e 100%);
+  }
+
+  @media (min-width: 424px) {
+    .sections-flow {
+      --skills-flow-height: 1080px;
+    }
+  }
+
+  @media (min-width: 640px) {
+    .sections-flow {
+      --skills-flow-height: 1120px;
+    }
+  }
+
+  /* Starts with the previous Skills texture, then fades into the
+     continuous Portfolio gradient by the time Portfolio begins. */
+  .sections-flow::before {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    z-index: -1;
+    height: var(--skills-flow-height);
+    pointer-events: none;
+    background-image:
+      linear-gradient(157deg, #201893 20%, rgba(0, 0, 0, 0.22) 100%),
+      conic-gradient(
+        from 90deg at 50% 125%,
+        #20b2aa 0%,
+        #135da5 25%,
+        #4b0082 50%,
+        #135da5 75%,
+        #20b2aa 100%
+      );
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      #000 0%,
+      rgba(0, 0, 0, 0.9) 28%,
+      rgba(0, 0, 0, 0.66) 50%,
+      rgba(0, 0, 0, 0.34) 74%,
+      rgba(0, 0, 0, 0.12) 90%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      #000 0%,
+      rgba(0, 0, 0, 0.9) 28%,
+      rgba(0, 0, 0, 0.66) 50%,
+      rgba(0, 0, 0, 0.34) 74%,
+      rgba(0, 0, 0, 0.12) 90%,
+      transparent 100%
+    );
+  }
+
+  .section-blend-top {
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    z-index: 1;
+    height: clamp(8rem, 12vw, 12rem);
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      #000 0%,
+      rgba(0, 0, 0, 0.9) 20%,
+      rgba(0, 0, 0, 0.62) 45%,
+      rgba(0, 0, 0, 0.24) 72%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      #000 0%,
+      rgba(0, 0, 0, 0.9) 20%,
+      rgba(0, 0, 0, 0.62) 45%,
+      rgba(0, 0, 0, 0.24) 72%,
+      transparent 100%
+    );
+  }
+
+  /* Bottom-edge colours sampled from each preceding section. */
+  .blend-home-about {
+    background: linear-gradient(90deg, #000000 0%, #000000 100%);
+  }
+
+  .skills-spotlight-bg {
+    --conic-deg: 0deg;
+    --spotlight-color: #19879cb3;
+    --coverage-one: 7%;
+    --coverage-two: 15%;
+    background-image:
+      radial-gradient(
+        circle at 50% 50%,
+        rgba(255, 255, 255, 0.3) 0%,
+        rgba(214, 249, 255, 0.16) 2.2%,
+        rgba(126, 231, 255, 0.06) 12%,
+        transparent 30%
+      ),
+      radial-gradient(
+        ellipse at 28% 18%,
+        rgba(255, 255, 255, 0.14) 0%,
+        rgba(173, 239, 255, 0.05) 34%,
+        transparent 62%
+      ),
+      conic-gradient(
+        from var(--conic-deg) at 50% 50%,
+        rgba(255, 255, 255, 0.34) 0%,
+        var(--spotlight-color) 1.1%,
+        rgba(163, 240, 255, 0.24) var(--coverage-one),
+        rgba(126, 231, 255, 0.1) var(--coverage-two),
+        rgba(32, 178, 170, 0.04) 28%,
+        transparent 40%,
+        transparent 100%
+      ),
+      conic-gradient(
+        from var(--conic-deg) at 50% 50%,
+        rgba(225, 250, 255, 0.09) 0%,
+        rgba(126, 231, 255, 0.05) var(--coverage-one),
+        rgba(32, 178, 170, 0.02) var(--coverage-two),
+        transparent 26%,
+        transparent 100%
+      ),
+      radial-gradient(
+        circle at 50% 50%,
+        transparent 38%,
+        rgba(4, 8, 30, 0.16) 68%,
+        rgba(2, 4, 20, 0.46) 100%
+      ),
+      conic-gradient(
+        from 107deg at 50% 125%,
+        #198b90 0%,
+        #125d8d 14%,
+        #0b1475 29%,
+        #2c1276 44%,
+        #4a2386 53%,
+        #35137c 62%,
+        #0c0f6d 76%,
+        #145b86 89%,
+        #1f9e9b 100%
+      );
+    background-blend-mode: screen, screen, screen, screen, multiply, normal;
+  }
+
   .home-ambient {
     -webkit-mask-image: linear-gradient(
       to bottom,
@@ -211,12 +370,7 @@
       #000 38%,
       transparent 100%
     );
-    mask-image: linear-gradient(
-      to bottom,
-      #000 0%,
-      #000 38%,
-      transparent 100%
-    );
+    mask-image: linear-gradient(to bottom, #000 0%, #000 38%, transparent 100%);
   }
 
   .project-body {
@@ -264,5 +418,188 @@
     .project-header__back {
       @apply transition-none;
     }
+  }
+}
+
+/* Mobile contact form: glass card matching the About panel below 790px */
+@media (max-width: 789.98px) {
+  #contact form {
+    isolation: isolate;
+    width: 100% !important;
+    max-width: 28rem !important;
+    padding: 1.35rem 1.15rem !important;
+    gap: 1rem !important;
+    border: 1px solid rgba(251, 191, 36, 0.22) !important;
+    border-radius: 1rem !important;
+    background:
+      radial-gradient(circle at 100% 0%, rgba(251, 191, 36, 0.18), transparent 42%),
+      radial-gradient(circle at 0% 100%, rgba(52, 0, 255, 0.28), transparent 52%),
+      linear-gradient(135deg, rgba(8, 12, 44, 0.92), rgba(22, 12, 61, 0.8) 55%, rgba(8, 8, 20, 0.94)) !important;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.42) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    transform: none !important;
+    font-family: var(--font-oxanium), Arial, sans-serif;
+  }
+
+  #contact form::before {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    height: 1px;
+    z-index: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgba(251, 191, 36, 0.8),
+      transparent
+    );
+  }
+
+  #contact form::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.16;
+    pointer-events: none;
+    background-image:
+      linear-gradient(to right, rgba(251, 191, 36, 0.22) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.2) 1px, transparent 1px);
+    background-size: 48px 48px;
+    -webkit-mask-image: radial-gradient(
+      ellipse at top right,
+      black 0%,
+      transparent 68%
+    );
+    mask-image: radial-gradient(ellipse at top right, black 0%, transparent 68%);
+  }
+
+  #contact form > *:not(#contact-error) {
+    position: relative;
+    z-index: 1;
+  }
+
+  #contact form > div.w-full {
+    flex-direction: column !important;
+    gap: 0.9rem !important;
+  }
+
+  #contact form input,
+  #contact form textarea {
+    width: 100% !important;
+    padding: 0.7rem 0.85rem !important;
+    color: #e2e8f0 !important;
+    font-family: var(--font-oxanium), Arial, sans-serif !important;
+    font-size: 1rem !important;
+    line-height: 1.4 !important;
+    background: rgba(6, 10, 34, 0.55) !important;
+    border: 1px solid rgba(148, 163, 184, 0.24) !important;
+    border-radius: 0.85rem !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease,
+      background-color 0.2s ease;
+  }
+
+  #contact form input {
+    height: 2.85rem !important;
+  }
+
+  #contact form textarea {
+    height: 9.5rem !important;
+    min-height: 8rem;
+    padding-top: 0.75rem !important;
+    resize: vertical;
+  }
+
+  #contact form input::placeholder,
+  #contact form textarea::placeholder {
+    color: rgba(148, 163, 184, 0.85) !important;
+    font-size: 1rem !important;
+    text-shadow: none !important;
+    filter: none !important;
+  }
+
+  #contact form input:focus,
+  #contact form textarea:focus {
+    outline: none !important;
+    border-color: rgba(251, 191, 36, 0.65) !important;
+    background: rgba(8, 12, 44, 0.78) !important;
+    box-shadow:
+      0 0 0 3px rgba(251, 191, 36, 0.16),
+      inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+  }
+
+  #contact form #contact-button {
+    min-height: 3rem;
+    padding: 0.8rem 1.25rem !important;
+    border: 1px solid rgba(251, 191, 36, 0.65) !important;
+    border-radius: 0.9rem !important;
+    color: #1c1303 !important;
+    font-family: var(--font-oxanium), Arial, sans-serif !important;
+    font-size: 1.125rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.04em;
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 55%, #d97706 100%) !important;
+    box-shadow:
+      0 12px 32px rgba(251, 191, 36, 0.22),
+      inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      background 0.2s ease;
+  }
+
+  #contact form #contact-button:hover {
+    transform: translateY(-1px) !important;
+    color: #1c1303 !important;
+    border-color: rgba(253, 230, 138, 0.85) !important;
+    background: linear-gradient(135deg, #fcd34d 0%, #fbbf24 55%, #f59e0b 100%) !important;
+    box-shadow:
+      0 16px 40px rgba(251, 191, 36, 0.3),
+      inset 0 1px 0 rgba(255, 255, 255, 0.45) !important;
+  }
+
+  #contact form #contact-button:active {
+    transform: translateY(1px) scale(0.995) !important;
+    color: #1c1303 !important;
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+  }
+
+  #contact form #contact-button[aria-disabled="true"] {
+    color: rgba(226, 232, 240, 0.8) !important;
+    border-color: rgba(148, 163, 184, 0.3) !important;
+    background: rgba(148, 163, 184, 0.28) !important;
+    box-shadow: none !important;
+    transform: none !important;
+  }
+
+  #contact-error > div {
+    width: calc(100% - 2rem) !important;
+    max-width: 20rem;
+    height: auto !important;
+    min-height: 9rem;
+    padding: 1rem !important;
+    color: #fca5a5 !important;
+    background: rgba(25, 10, 22, 0.95) !important;
+    border: 1px solid rgba(248, 113, 113, 0.55) !important;
+    border-radius: 0.9rem !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(12px);
+  }
+
+  #contact-error > div > div {
+    font-family: var(--font-oxanium), Arial, sans-serif;
+    font-size: 0.95rem !important;
+    line-height: 1.35;
+  }
+
+  #contact-error span,
+  #contact-error i {
+    color: #fca5a5 !important;
   }
 }
