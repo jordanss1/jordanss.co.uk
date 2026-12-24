@@ -477,7 +477,7 @@
     mask-image: radial-gradient(ellipse at top right, black 0%, transparent 68%);
   }
 
-  #contact form > *:not(#contact-error) {
+  #contact form > *:not(#contact-error):not(.sr-only) {
     position: relative;
     z-index: 1;
   }
@@ -602,4 +602,48 @@
   #contact-error i {
     color: #fca5a5 !important;
   }
+}
+
+/* Accessibility utilities */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 10000;
+  padding: 0.55rem 0.9rem;
+  border-radius: 0.5rem;
+  color: #170f02;
+  font-family: var(--font-oxanium), Arial, sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+  background: #fbbf24;
+  transform: translateY(-200%);
+  transition: transform 0.15s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid #fbbf24;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.nav-bt:focus-visible {
+  outline-offset: -2px;
 }

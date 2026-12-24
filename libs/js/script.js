@@ -69,12 +69,18 @@ $(function () {
 $(".nav-bt").on("click", function (e) {
   e.preventDefault();
 
-  const targetSelector = `#${$(this).attr("href")}`;
+  const href = $(this).attr("href") || "";
+  const targetSelector = href.startsWith("#") ? href : `#${href}`;
+  const targetElement = document.querySelector(targetSelector);
 
-  const targetElement = $(targetSelector)[0];
+  if (!targetElement) return;
+
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
 
   targetElement.scrollIntoView({
-    behavior: "smooth",
+    behavior: prefersReducedMotion ? "auto" : "smooth",
     block: "start",
   });
 });
@@ -239,7 +245,16 @@ function updateSlider(sliderTrack) {
   sliderTrack.css("transform", `translateX(${-offset}px)`);
 }
 
+$(".map-switch-1, .map-switch-2").on("keydown", function (e) {
+  if (e.key === "Enter" || e.key === " ") {
+    e.preventDefault();
+    $(this).trigger("click");
+  }
+});
+
 $(".map-switch-1").on("click", function () {
+  $(this).attr("aria-pressed", "true");
+  $(".map-switch-2").attr("aria-pressed", "false");
   $(this).closest(".group").attr("aria-disabled", "true");
   $(this).closest(".controller-div").attr("aria-expanded", "false");
   $("#map-overview").attr("aria-expanded", "false");
@@ -254,6 +269,8 @@ $(".map-switch-1").on("click", function () {
 });
 
 $(".map-switch-2").on("click", function () {
+  $(this).attr("aria-pressed", "true");
+  $(".map-switch-1").attr("aria-pressed", "false");
   $(this).closest(".group").attr("aria-disabled", "false");
   $(this).closest(".controller-div").attr("aria-expanded", "true");
   $("#map-overview").attr("aria-expanded", "true");
@@ -272,6 +289,11 @@ const toggleMapOverview = () => {
     $("#map-overview").attr("aria-expanded") === "true";
 
   $("#map-overview").attr(
+    "aria-expanded",
+    isOverviewExpanded ? "false" : "true",
+  );
+
+  $("#overview-switch").attr(
     "aria-expanded",
     isOverviewExpanded ? "false" : "true",
   );
@@ -376,6 +398,11 @@ $("#contact-button").on("click", async function (e) {
   $("#email-error").text("");
   $("#message-error").text("");
   $("#general-error").text("");
+  $("#contact-status").text("");
+  $("#name-input, #email-input, #message-input").attr(
+    "aria-invalid",
+    "false",
+  );
 
   const name = $("#name-input").val().trim();
   const email = $("#email-input").val().trim();
@@ -384,25 +411,30 @@ $("#contact-button").on("click", async function (e) {
   if (!isValidEmail(email) && email.length) {
     $("#email-error").text("Not valid email");
     $("#email-error").closest("div").attr("aria-disabled", "false");
+    $("#email-input").attr("aria-invalid", "true");
   }
 
   if (!name.length) {
     $("#name-error").text("Name field is empty");
     $("#name-error").closest("div").attr("aria-disabled", "false");
+    $("#name-input").attr("aria-invalid", "true");
   }
 
   if (!email.length) {
     $("#email-error").text("Email field is empty");
     $("#email-error").closest("div").attr("aria-disabled", "false");
+    $("#email-input").attr("aria-invalid", "true");
   }
 
   if (!message.length) {
     $("#message-error").text("Message field is empty");
     $("#message-error").closest("div").attr("aria-disabled", "false");
+    $("#message-input").attr("aria-invalid", "true");
   }
 
   if (!isValidEmail(email) || !email.length || !message.length) {
     $("#contact-error").attr("aria-disabled", "false");
+    $("#contact-status").text("Please check the highlighted form fields.");
 
     errorTimer = setTimeout(
       () => $("#contact-error").attr("aria-disabled", "true"),
@@ -413,6 +445,8 @@ $("#contact-button").on("click", async function (e) {
     contactSending = false;
     return;
   }
+
+  $("#contact-status").text("Sending your message.");
 
   try {
     const { data } = await $.ajax({
@@ -428,6 +462,7 @@ $("#contact-button").on("click", async function (e) {
 
     if (data === "success") {
       $("#contact-button").attr("aria-disabled", "true");
+      $("#contact-status").text("Message sent successfully.");
       $("#message-input").val("");
 
       setTimeout(
@@ -450,6 +485,9 @@ $("#contact-button").on("click", async function (e) {
     $("#contact-error").attr("aria-disabled", "false");
     $("#general-error").text(error);
     $("#general-error").closest("div").attr("aria-disabled", "false");
+    $("#contact-status").text(
+      "There was a problem sending your message. Please try again.",
+    );
   } finally {
     contactSending = false;
   }

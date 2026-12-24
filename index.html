@@ -3,6 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Jordan S. is a full-stack web developer building accessible, responsive web applications with React, Next.js, TypeScript, Node.js and PHP."
+    />
+    <meta name="author" content="Jordan S." />
+    <meta name="theme-color" content="#130f40" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://jordanss.co.uk/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:site_name" content="Jordan S." />
+    <meta property="og:title" content="Jordan S. | Full-Stack Web Developer" />
+    <meta
+      property="og:description"
+      content="Jordan S. is a full-stack web developer building accessible, responsive web applications with React, Next.js, TypeScript, Node.js and PHP."
+    />
+    <meta property="og:url" content="https://jordanss.co.uk/" />
+    <meta
+      property="og:image"
+      content="https://jordanss.co.uk/libs/css/assets/images/sticker_copy.png"
+    />
+    <meta property="og:image:alt" content="Illustration of Jordan S." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jordan S. | Full-Stack Web Developer" />
+    <meta
+    />
+    <meta
     <link rel="icon" type="image/x-icon" href="./favicon.ico" />
     <link rel="stylesheet" href="./libs/css/styles.css" />
     <link rel="stylesheet" href="./libs/css/output.css" />
@@ -10,105 +38,125 @@
     <link href="./assets/font-awesome/css/regular.css" rel="stylesheet" />
     <link href="./assets/font-awesome/css/solid.css" rel="stylesheet" />
     <link href="./assets/font-awesome/css/brands.css" rel="stylesheet" />
-    <title>Jordan S.</title>
+    <title>Jordan S. | Full-Stack Web Developer</title>
   </head>
   <body>
-    <main class="min-h-screen">
-      <div class="visible" id="preloader"></div>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="visible" id="preloader" aria-hidden="true"></div>
 
-      <nav
-        id="nav"
-        aria-expanded="false"
-        class="fixed pointer-events-none group/nav top-0 left-1 md:left-4 h-full gap-4 flex items-center my-auto max-w-32 w-full z-[9998] p-1"
+    <nav
+      id="nav"
+      aria-label="Primary navigation"
+      aria-expanded="false"
+      class="fixed pointer-events-none group/nav top-0 left-1 md:left-4 h-full gap-4 flex items-center my-auto max-w-32 w-full z-[9998] p-1"
+    >
+      <input type="checkbox" id="nav-toggle" class="sr-only peer" />
+
+      <label
+        for="nav-toggle"
+        class="fixed top-2 size-9 group rounded-full flex items-center justify-center opacity-70 hover:opacity-100 active:opacity-100 transition-all ease-in cursor-pointer pointer-events-auto hover:bg-slate-500 active:bg-slate-500 bg-slate-600 left-2 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-amber-300 sm:hidden"
       >
-        <input type="checkbox" id="nav-toggle" class="hidden peer" />
-
-        <label
-          for="nav-toggle"
-          class="fixed top-2 size-9 group rounded-full flex items-center justify-center opacity-70 hover:opacity-100 active:opacity-100 transition-all ease-in cursor-pointer pointer-events-auto hover:bg-slate-500 active:bg-slate-500 bg-slate-600 left-2 sm:hidden"
+        <span class="sr-only">Toggle navigation menu</span>
+        <i
+          aria-hidden="true"
+          class="fa-solid fa-angles-right text-slate-400 group-hover:text-white group-hover:translate-y-[1px] group-active:text-white group-active:translate-y-[1px] transition-all ease-out text-xl !inline group-aria-expanded/nav:!hidden"
+        ></i>
+        <i
+          aria-hidden="true"
+          class="fa-solid fa-angles-left text-slate-400 group-hover:text-white group-hover:translate-y-[1px] group-active:text-white group-active:translate-y-[1px] transition-all ease-out text-xl !hidden group-aria-expanded/nav:!inline"
+        ></i>
+      </label>
+      <ul
+        id="nav-ul"
+        class="h-fit overflow-hidden group sm:w-fit transition-all duration-500 ease-in-out flex flex-col gap-4"
+      >
+        <li
+          class="list-none group-aria-expanded/nav:delay-0 delay-300 group-aria-expanded/nav:scale-x-100 group-aria-expanded/nav:opacity-100 opacity-0 scale-x-0 origin-left transition-all pointer-events-auto sm:opacity-100 sm:scale-x-100"
         >
-          <i
-            class="fa-solid fa-angles-right text-slate-400 group-hover:text-white group-hover:translate-y-[1px] group-active:text-white group-active:translate-y-[1px] transition-all ease-out text-xl !inline group-aria-expanded/nav:!hidden"
-          ></i>
-          <i
-            class="fa-solid fa-angles-left text-slate-400 group-hover:text-white group-hover:translate-y-[1px] group-active:text-white group-active:translate-y-[1px] transition-all ease-out text-xl !hidden group-aria-expanded/nav:!inline"
-          ></i>
-        </label>
-        <ul
-          id="nav-ul"
-          class="h-fit overflow-hidden group sm:w-fit transition-all duration-500 ease-in-out flex flex-col gap-4"
+          <a
+            href="#home"
+            aria-label="Home"
+            class="bg-slate-300 hover:bg-slate-200 active:bg-slate-200 md:size-11 size-9 cursor-pointer group p-2 hover:rounded-lg active:rounded-lg overflow-hidden rounded-sm flex items-center gap-2 transition-all duration-500 ease-out hover:justify-normal hover:w-20 sm:hover:w-24 md:hover:w-[102px] active:justify-normal active:w-20 sm:active:w-24 md:active:w-[102px] nav-bt"
+          >
+            <img
+              class="md:w-7 w-5"
+              src="/libs/css/assets/images/home.svg"
+              alt=""
+            />
+            <span
+              class="text-slate-800 sm:text-[1rem] text-xs hidden group-hover:inline group-active:inline font-abel"
+            >
+              Home
+            </span>
+          </a>
+        </li>
+        <li
+          class="list-none pointer-events-auto delay-200 group-aria-expanded/nav:delay-100 group-aria-expanded/nav:scale-x-100 group-aria-expanded/nav:opacity-100 transition-all opacity-0 scale-x-0 origin-left sm:opacity-100 sm:scale-x-100"
         >
-          <li
-            class="list-none group-aria-expanded/nav:delay-0 delay-300 group-aria-expanded/nav:scale-x-100 group-aria-expanded/nav:opacity-100 opacity-0 scale-x-0 origin-left transition-all pointer-events-auto sm:opacity-100 sm:scale-x-100"
+          <a
+            href="#about"
+            aria-label="About"
+            class="bg-slate-300 hover:bg-slate-200 active:bg-slate-200 md:size-11 size-9 cursor-pointer group p-2 hover:rounded-lg active:rounded-lg overflow-hidden rounded-sm flex items-center gap-2 transition-all duration-500 ease-out hover:justify-normal hover:w-20 sm:hover:w-24 md:hover:w-[102px] active:justify-normal active:w-20 sm:active:w-24 md:active:w-[102px] nav-bt"
           >
-            <a
-              href="home"
-              class="bg-slate-300 hover:bg-slate-200 active:bg-slate-200 md:size-11 size-9 cursor-pointer group p-2 hover:rounded-lg active:rounded-lg overflow-hidden rounded-sm flex items-center gap-2 transition-all duration-500 ease-out hover:justify-normal hover:w-20 sm:hover:w-24 md:hover:w-[102px] active:justify-normal active:w-20 sm:active:w-24 md:active:w-[102px] nav-bt"
+            <img
+              class="md:w-7 w-5"
+              src="/libs/css/assets/images/about.svg"
+              alt=""
+            />
+            <span
+              class="text-slate-800 sm:text-[1rem] text-xs hidden group-hover:inline group-active:inline delay-300 font-abel"
             >
-              <img class="md:w-7 w-5" src="/libs/css/assets/images/home.svg" />
-              <span
-                class="text-slate-800 sm:text-[1rem] text-xs hidden group-hover:inline group-active:inline font-abel"
-              >
-                Home
-              </span>
-            </a>
-          </li>
-          <li
-            class="list-none pointer-events-auto delay-200 group-aria-expanded/nav:delay-100 group-aria-expanded/nav:scale-x-100 group-aria-expanded/nav:opacity-100 transition-all opacity-0 scale-x-0 origin-left sm:opacity-100 sm:scale-x-100"
+              About
+            </span>
+          </a>
+        </li>
+        <li
+          class="list-none pointer-events-auto delay-100 group-aria-expanded/nav:delay-200 group-aria-expanded/nav:scale-x-100 group-aria-expanded/nav:opacity-100 transition-all opacity-0 scale-x-0 origin-left sm:opacity-100 sm:scale-x-100"
+        >
+          <a
+            href="#portfolio"
+            aria-label="Portfolio"
+            class="bg-slate-300 hover:bg-slate-200 active:bg-slate-200 md:size-11 size-9 cursor-pointer group p-2 hover:rounded-lg active:rounded-lg overflow-hidden rounded-sm flex items-center gap-2 transition-all duration-500 ease-out hover:justify-normal hover:w-20 sm:hover:w-24 md:hover:w-[102px] active:justify-normal active:w-20 sm:active:w-24 md:active:w-[102px] nav-bt"
           >
-            <a
-              href="about"
-              class="bg-slate-300 hover:bg-slate-200 active:bg-slate-200 md:size-11 size-9 cursor-pointer group p-2 hover:rounded-lg active:rounded-lg overflow-hidden rounded-sm flex items-center gap-2 transition-all duration-500 ease-out hover:justify-normal hover:w-20 sm:hover:w-24 md:hover:w-[102px] active:justify-normal active:w-20 sm:active:w-24 md:active:w-[102px] nav-bt"
+            <img
+              class="md:w-7 w-5"
+              src="/libs/css/assets/images/portfolio.svg"
+              alt=""
+            />
+            <span
+              class="text-slate-800 sm:text-[1rem] text-xs hidden group-hover:inline group-active:inline delay-300 font-abel"
             >
-              <img class="md:w-7 w-5" src="/libs/css/assets/images/about.svg" />
-              <span
-                class="text-slate-800 sm:text-[1rem] text-xs hidden group-hover:inline group-active:inline delay-300 font-abel"
-              >
-                About
-              </span>
-            </a>
-          </li>
-          <li
-            class="list-none pointer-events-auto delay-100 group-aria-expanded/nav:delay-200 group-aria-expanded/nav:scale-x-100 group-aria-expanded/nav:opacity-100 transition-all opacity-0 scale-x-0 origin-left sm:opacity-100 sm:scale-x-100"
+              Portfolio
+            </span>
+          </a>
+        </li>
+        <li
+          class="list-none pointer-events-auto delay-0 group-aria-expanded/nav:delay-300 group-aria-expanded/nav:scale-x-100 group-aria-expanded/nav:opacity-100 transition-all opacity-0 scale-x-0 origin-left sm:opacity-100 sm:scale-x-100"
+        >
+          <a
+            href="#contact"
+            aria-label="Contact"
+            class="bg-slate-300 hover:bg-slate-200 active:bg-slate-200 md:size-11 size-9 cursor-pointer group p-2 hover:rounded-lg active:rounded-lg overflow-hidden rounded-sm flex items-center gap-2 transition-all duration-500 ease-out hover:justify-normal hover:w-20 sm:hover:w-24 md:hover:w-[102px] active:justify-normal active:w-20 sm:active:w-24 md:active:w-[102px] nav-bt"
           >
-            <a
-              href="portfolio"
-              class="bg-slate-300 hover:bg-slate-200 active:bg-slate-200 md:size-11 size-9 cursor-pointer group p-2 hover:rounded-lg active:rounded-lg overflow-hidden rounded-sm flex items-center gap-2 transition-all duration-500 ease-out hover:justify-normal hover:w-20 sm:hover:w-24 md:hover:w-[102px] active:justify-normal active:w-20 sm:active:w-24 md:active:w-[102px] nav-bt"
+            <img
+              class="md:w-7 w-5"
+              src="/libs/css/assets/images/contact.svg"
+              alt=""
+            />
+            <span
+              class="text-slate-800 sm:text-[1rem] text-xs hidden group-hover:inline group-active:inline delay-300 font-abel"
             >
-              <img
-                class="md:w-7 w-5"
-                src="/libs/css/assets/images/portfolio.svg"
-              />
-              <span
-                class="text-slate-800 sm:text-[1rem] text-xs hidden group-hover:inline group-active:inline delay-300 font-abel"
-              >
-                Portfolio
-              </span>
-            </a>
-          </li>
-          <li
-            class="list-none pointer-events-auto delay-0 group-aria-expanded/nav:delay-300 group-aria-expanded/nav:scale-x-100 group-aria-expanded/nav:opacity-100 transition-all opacity-0 scale-x-0 origin-left sm:opacity-100 sm:scale-x-100"
-          >
-            <a
-              href="contact"
-              class="bg-slate-300 hover:bg-slate-200 active:bg-slate-200 md:size-11 size-9 cursor-pointer group p-2 hover:rounded-lg active:rounded-lg overflow-hidden rounded-sm flex items-center gap-2 transition-all duration-500 ease-out hover:justify-normal hover:w-20 sm:hover:w-24 md:hover:w-[102px] active:justify-normal active:w-20 sm:active:w-24 md:active:w-[102px] nav-bt"
-            >
-              <img
-                class="md:w-7 w-5"
-                src="/libs/css/assets/images/contact.svg"
-              />
-              <span
-                class="text-slate-800 sm:text-[1rem] text-xs hidden group-hover:inline group-active:inline delay-300 font-abel"
-              >
-                Contact
-              </span>
-            </a>
-          </li>
-        </ul>
-      </nav>
+              Contact
+            </span>
+          </a>
+        </li>
+      </ul>
+    </nav>
 
+    <main id="main-content" class="min-h-screen" tabindex="-1">
       <section
         id="home"
+        aria-labelledby="home-title"
         class="h-screen overflow-hidden p-4 flex justify-center items-center relative contain-layout bg-[linear-gradient(197deg,_#130f40_0%,_#000000_74%)]"
       >
         <div
@@ -195,10 +243,12 @@
               <img
                 src="/libs/css/assets/images/sticker(11).png"
                 class="relative -top-2"
+                alt="Illustration of Jordan S. working at a computer"
               />
             </div>
             <div class="flex w-full flex-col items-center gap-6">
               <h1
+                id="home-title"
                 class="font-quantico m-auto mt-6 font-bold text-5xl xs:text-6xl sm:text-[90px] drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] whitespace-nowrap text-slate-100"
               >
                 Jordan Shade
@@ -213,17 +263,24 @@
                   Frontend Developer
                 </h2>
                 <div class="hidden">
-                  <img class="" src="/libs/css/assets/images/syntax-1.svg" />
+                  <img
+                    class=""
+                    src="/libs/css/assets/images/syntax-1.svg"
+                    alt=""
+                  />
                 </div>
               </div>
               <div class="flex gap-2">
                 <a
+                  aria-label="GitHub profile (opens in a new tab)"
                   title="https://www.github.com/jordanss1"
                   href="https://www.github.com/jordanss1"
                   target="_blank"
                   class="cursor-pointer p-2 group flex justify-center items-center"
+                  rel="noopener noreferrer"
                 >
                   <i
+                    aria-hidden="true"
                     class="fa-brands fa-github text-slate-100 group-hover:text-white group-active:text-white transition-all duration-300 group-hover:scale-110 group-active:scale-110 group-hover:translate-y-0.5 group-active:translate-y-0.5 ease-out mt-0 sm:mt-2 text-5xl sm:text-6xl"
                   ></i>
                 </a>
@@ -246,6 +303,7 @@
       >
         <section
           id="about"
+          aria-labelledby="about-title"
           class="h-full min-h-[500px] pt-32 pb-48 sm:pb-64 xs:min-h-[750px] relative px-4 sm:px-10 [background:linear-gradient(16deg,_#192a9778_0%,_#130f40e6_45%,_#000000_70%),_conic-gradient(from_215deg_at_0_0,_#0a0a42_0%,_#2d0ab4)] overflow-hidden"
         >
           <div
@@ -306,6 +364,7 @@
                     About me
                   </p>
                   <h2
+                    id="about-title"
                     class="font-quantico mt-4 text-3xl xs:text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
                   >
                     Hi, I'm <span class="text-amber-400">Jordan</span>.
@@ -315,14 +374,14 @@
                   >
                     Hi there! I'm Jordan, and I enjoy building things for the
                     web. I'm a full-stack web developer with a passion for
-                    creating thoughtful, well-crafted applications that look
+                    creating thoughtful, well crafted applications that look
                     great and work just as well under the hood. I enjoy working
                     across the stack, from crafting responsive, accessible
                     interfaces with React, Next.js and TypeScript to building
                     backend functionality, integrating APIs and working with
-                    databases. I take pride in writing clean, maintainable code,
-                    solving problems and paying attention to the little details
-                    that make a difference to the overall experience.
+                    databases. I love writing clean, maintainable code, solving
+                    problems and paying attention to the little details that
+                    make a difference to the overall experience.
                   </p>
                   <div
                     class="mt-8 grid gap-5 border-t border-[rgba(148,163,184,0.16)] pt-8 md:grid-cols-[1.35fr_0.65fr] md:gap-10"
@@ -331,18 +390,18 @@
                       class="text-sm xs:text-base sm:text-lg leading-7 sm:leading-8 text-slate-300"
                     >
                       I've had the opportunity to work with a diverse range of
-                      clients, from small independent businesses to larger
-                      organisations and complex ecommerce distributors. This has
-                      given me experience working across different platforms,
-                      business requirements and technical challenges, from
-                      building websites from the ground up to extending existing
-                      systems, integrating third-party services and improving
-                      established applications. I'm always exploring new
-                      technologies, experimenting with ideas and looking for
-                      better ways to approach problems. I particularly enjoy the
-                      intersection of design and engineering, where a good
+                      clients, from small businesses to larger organisations and
+                      complex ecommerce distributors. This has given me
+                      experience working across different platforms, business
+                      requirements and technical challenges, from building
+                      websites from the ground up to extending existing systems,
+                      integrating third party services and improving established
+                      applications. I'm always exploring new technologies,
+                      experimenting with ideas and looking for better ways to
+                      approach problems. I enjoy tinkering with design and
+                      engineering (although new to design), where a good
                       understanding of both can turn an idea into something
-                      genuinely useful.
+                      useful.
                     </p>
                     <div
                       class="rounded-xl border border-[rgba(251,191,36,0.22)] bg-[rgba(12,18,120,0.18)] p-4 sm:p-5"
@@ -357,7 +416,7 @@
                         class="text-sm xs:text-base sm:text-lg leading-7 sm:leading-8 text-slate-300"
                       >
                         Away from the code, I'm usually tinkering with Linux,
-                        exploring self-hosted services, experimenting with local
+                        exploring self hosted services, experimenting with local
                         AI or finding something new to learn.
                       </p>
                     </div>
@@ -393,6 +452,7 @@
                 class="absolute left-5 top-0 z-30 flex size-10 -translate-x-1/2 items-center justify-center rounded-full border border-amber-400/40 bg-[#090d26] shadow-[0_0_24px_rgba(52,0,255,0.45)] md:left-1/2"
               >
                 <i
+                  aria-hidden="true"
                   class="fa-solid fa-briefcase text-base text-amber-300 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4]"
                 ></i>
               </div>
@@ -422,7 +482,10 @@
                         <span
                           class="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 font-oxanium text-[0.68rem] uppercase tracking-[0.16em] text-amber-300 sm:text-xs"
                         >
-                          <i class="fa-regular fa-calendar text-[0.7rem]"></i>
+                          <i
+                            aria-hidden="true"
+                            class="fa-regular fa-calendar text-[0.7rem]"
+                          ></i>
                           July 2025 - Oct 2026
                         </span>
                       </div>
@@ -435,6 +498,7 @@
                         class="mt-2 flex items-center gap-2.5 font-oxanium text-sm text-slate-300 sm:text-base md:justify-end"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-regular fa-building text-base text-amber-300 sm:text-lg"
                         ></i>
                         <span>Rusty Monkey</span>
@@ -465,7 +529,10 @@
                         <span
                           class="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 font-oxanium text-[0.68rem] uppercase tracking-[0.16em] text-amber-300 sm:text-xs"
                         >
-                          <i class="fa-regular fa-calendar text-[0.7rem]"></i>
+                          <i
+                            aria-hidden="true"
+                            class="fa-regular fa-calendar text-[0.7rem]"
+                          ></i>
                           Jan 2023 - April 2023
                         </span>
                       </div>
@@ -478,6 +545,7 @@
                         class="mt-2 flex items-center gap-2.5 font-oxanium text-sm text-slate-300 sm:text-base"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-regular fa-building text-base text-[#7c6bff] sm:text-lg"
                         ></i>
                         <span>CD2 Solutions</span>
@@ -510,7 +578,10 @@
                         <span
                           class="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 font-oxanium text-[0.68rem] uppercase tracking-[0.16em] text-amber-300 sm:text-xs"
                         >
-                          <i class="fa-regular fa-calendar text-[0.7rem]"></i>
+                          <i
+                            aria-hidden="true"
+                            class="fa-regular fa-calendar text-[0.7rem]"
+                          ></i>
                           Feb 2022 - Jan 2023
                         </span>
                       </div>
@@ -523,6 +594,7 @@
                         class="mt-2 flex items-center gap-2.5 font-oxanium text-sm text-slate-300 sm:text-base md:justify-end"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-regular fa-building text-base text-[#fb7185] sm:text-lg"
                         ></i>
                         <span>ROOTs Technology</span>
@@ -538,9 +610,11 @@
       <div class="sections-flow">
         <section
           id="skills"
+          aria-labelledby="skills-title"
           class="h-[740px] xs:h-[1080px] sm:h-[1120px] px-4 sm:px-10 w-full relative overflow-hidden"
         >
           <div
+            aria-hidden="true"
             class="skills-square w-full h-full left-1/2 -translate-x-1/2 absolute mx-auto transition-all overflow-hidden top-6 [clip-path:_polygon(0%_0%,_0%_100%,_25%_100%,_25%_25%,_75%_25%,_75%_75%,_25%_75%,_25%_100%,_100%_100%,_100%_0%)]"
           ></div>
           <div
@@ -557,13 +631,15 @@
             class="relative z-10 max-w-4xl group/main h-full mx-auto flex-col flex contain-layout mt-16 xs:mt-24 sm:mt-28 observed"
           >
             <h3
+              id="skills-title"
               class="font-oxanium w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_10px,_rgb(240_46_170_/28%)_0px_10px,_rgb(52_105_170)_0px_20px,_rgb(240_46_170_/0%)_0px_25px] before:absolute before:content-[''] before:w-4 xs:before:w-4 before:h-7 xs:before:h-9 before:bg-slate-200 before:-left-4 before:top-1 text-3xl xs:text-4xl relative whitespace-nowrap p-3 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-4 sm:ml-0 ml-6 group-aria-disabled/main:blur-sm transition-all duration-500 group-aria-disabled/main:translate-y-20 translate-y-0 group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:scale-150 scale-100 blur-[0px] ease-in-out"
             >
               Skills
             </h3>
             <div class="w-full h-full mt-0 xs:mt-10 relative">
               <div
-                id=""
+                role="group"
+                aria-label="Technical skills"
                 class="skills-list skills-square max-w-md xs:w-full mx-auto xs:h-[457px] transition-all rounded-xl overflow-hidden mt-20 xs:mt-14 sm:scale-110 md:scale-125 top-0 skills-spotlight-bg animate-spinReverse [clip-path:_polygon(0%_0%,_0%_100%,_25%_100%,_25%_25%,_75%_25%,_75%_75%,_25%_75%,_25%_100%,_100%_100%,_100%_0%)] [box-shadow:rgb(0_0_0_/_46%)_0px_-30px_36px_-28px_inset,_rgb(19_15_86_/_69%)_-20px_10px_33px_-13px_inset,_rgb(19_15_86_/_69%)_10px_0px_33px_-12px_inset] relative h-80 w-[304px] aspect-square gap-0 xs:gap-2 py-1 px-2 xs:p-0 xs:py-4 xs:px-4 sm:px-7 flex flex-col group-aria-disabled/main:blur-sm duration-500 group-aria-disabled/main:[transform:perspective(4rem)rotateX(6deg)] [transform:perspective(4rem)rotateX(0deg)] translate-x-0 group-aria-disabled/main:-translate-x-48 group-aria-disabled/main:opacity-0 opacity-100 blur-[0px] ease-in-out"
               >
                 <div
@@ -576,6 +652,7 @@
                     <img
                       class="size-10 xs:size-12 rounded-lg my-auto"
                       src="/libs/css/assets/images/javascript.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -590,6 +667,7 @@
                     <img
                       class="size-10 xs:size-12 rounded-lg bg-blue-800 p-1 my-auto"
                       src="/libs/css/assets/images/jquery.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -604,6 +682,7 @@
                     <img
                       class="size-11 xs:size-13 rounded-lg my-auto"
                       src="/libs/css/assets/images/typescript.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -618,6 +697,7 @@
                     <img
                       class="size-11 xs:size-13 rounded-lg my-auto"
                       src="/libs/css/assets/images/react.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -632,6 +712,7 @@
                     <img
                       class="size-11 xs:size-13 rounded-lg my-auto"
                       src="/libs/css/assets/images/nodejs.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -646,6 +727,7 @@
                     <img
                       class="size-12 xs:size-14 rounded-lg my-auto"
                       src="/libs/css/assets/images/php.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -664,6 +746,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg bg-slate-200 my-auto p-1"
                       src="/libs/css/assets/images/express.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -678,6 +761,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg bg-slate-200 my-auto p-1"
                       src="/libs/css/assets/images/redux.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -692,6 +776,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg bg-slate-200 my-auto p-1"
                       src="/libs/css/assets/images/next-js.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -710,6 +795,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg bg-slate-200 border-[#44a8b3] border-2 my-auto p-1"
                       src="/libs/css/assets/images/tailwind.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -724,6 +810,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg my-auto"
                       src="/libs/css/assets/images/bootstrap.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -742,6 +829,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg p-1 bg-white my-auto"
                       src="/libs/css/assets/images/mysql.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -756,6 +844,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg my-auto"
                       src="/libs/css/assets/images/mongodb.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -774,6 +863,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg my-auto bg-slate-200 border-[#539fce] border-2 p-1"
                       src="/libs/css/assets/images/docker.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -788,6 +878,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg my-auto bg-slate-200 border-[#99425b] border-2"
                       src="/libs/css/assets/images/jest.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -802,6 +893,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg my-auto bg-slate-200 border-[#99425b] border-1 p-1"
                       src="/libs/css/assets/images/react-router.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs w-10 text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -816,6 +908,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg my-auto bg-slate-200 border-slate-800 border-2"
                       src="/libs/css/assets/images/git.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -830,6 +923,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg my-auto"
                       src="/libs/css/assets/images/npm.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -844,6 +938,7 @@
                     <img
                       class="size-12 xs:size-13 rounded-lg my-auto bg-slate-800 border-slate-400 border-1"
                       src="/libs/css/assets/images/framer.svg"
+                      alt=""
                     />
                     <span
                       class="text-xs text-center text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-hover:opacity-100 group-active:blur-[0px] group-active:opacity-100 -translate-y-3 group-active:translate-y-0 group-hover:translate-y-0 font-oxanium"
@@ -858,12 +953,14 @@
         </section>
         <section
           id="portfolio"
+          aria-labelledby="portfolio-title"
           class="min-h-screen px-4 sm:px-10 w-full overflow-hidden"
         >
           <div
             class="relative z-10 w-full h-full mx-auto observed flex-col flex contain-layout mt-20 sm:mt-24"
           >
             <h3
+              id="portfolio-title"
               aria-disabled="true"
               class="font-oxanium w-full mr-auto sm:ml-auto max-w-4xl before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_10px,_rgb(240_46_170_/28%)_0px_10px,_rgb(52_105_170)_0px_20px,_rgb(240_46_170_/0%)_0px_25px] before:absolute before:content-[''] before:w-4 xs:before:w-4 before:h-7 xs:before:h-9 before:bg-slate-200 before:-left-4 before:top-1 text-3xl xs:text-4xl relative whitespace-nowrap p-3 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-4 ml-6 transition-all duration-500 aria-disabled:translate-y-20 translate-y-0 aria-disabled:opacity-0 opacity-100 aria-disabled:scale-150 aria-disabled:blur-sm scale-100 blur-[0px] ease-in-out observed"
             >
@@ -888,7 +985,7 @@
                       <img
                         class="w-full rounded-md max-h-[500px]"
                         src="/libs/css/assets/images/projects/mobile/taskx5.webp"
-                        alt=""
+                        alt="Task-X mobile interface preview 5"
                       />
                       <div
                         class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] duration-500 delay-100 transition-all [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 sm:-right-3 sm:-top-3 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
@@ -900,7 +997,7 @@
                       <img
                         class="rounded-md"
                         src="/libs/css/assets/images/projects/mobile/taskx1.webp"
-                        alt=""
+                        alt="Task-X mobile interface preview 1"
                       />
                       <div
                         class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
@@ -930,8 +1027,10 @@
                         title="https://github.com/jordanss1/task-x"
                         target="_blank"
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                        rel="noopener noreferrer"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-brands fa-square-github text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl"
@@ -946,6 +1045,7 @@
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl">
@@ -960,8 +1060,10 @@
                         href="https://task-x.onrender.com/"
                         target="_blank"
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:text-white cursor-pointer p-1 relative rounded-md"
+                        rel="noopener noreferrer"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-arrow-right-from-bracket group-hover:text-amber-300 group-active:text-amber-300 text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span
@@ -983,6 +1085,7 @@
                 </div>
               </div>
               <div
+                id="map-overview"
                 aria-disabled="true"
                 class="grid group/grid min-[970px]:grid-cols-[1fr_1fr] gap-4 xs:gap-12 controller-div mb-20 xs:mb-32 aria-disabled:pointer-events-none pointer-events-auto observed-portfolio observed"
                 aria-expanded="false"
@@ -1000,9 +1103,19 @@
                           class="group drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] flex gap-2 p-2 rounded-sm h-full w-fit"
                         >
                           <div
+                            role="button"
+                            tabindex="0"
+                            aria-label="Show Mapbox version"
+                            aria-pressed="true"
+                            aria-controls="map-overview"
                             class="rounded-full size-2 p-1.5 transition-all ease-in border-slate-300 hover:border-white active:border-white cursor-pointer border bg-black/60 group-aria-disabled:bg-amber-400 group-aria-disabled:hover:bg-amber-300 hover:bg-slate-400/20 active:bg-slate-400/20 map-switch-1"
                           ></div>
                           <div
+                            role="button"
+                            tabindex="0"
+                            aria-label="Show Leaflet version"
+                            aria-pressed="false"
+                            aria-controls="map-overview"
                             class="rounded-full size-2 p-1.5 transition-all ease-in group-aria-disabled:border-slate-400 border-slate-300 hover:border-white active:border-white cursor-pointer border group-aria-disabled:bg-black/60 hover:bg-amber-300 bg-amber-400 group-aria-disabled:hover:bg-slate-400/20 group-aria-disabled:active:bg-slate-400/20 map-switch-2"
                           ></div>
                         </div>
@@ -1046,8 +1159,10 @@
                         title="https://github.com/jordanss1/doublemap"
                         href="https://github.com/jordanss1/doublemap"
                         target="_blank"
+                        rel="noopener noreferrer"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-arrow-right-from-bracket transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
                         ></i>
                         <span class="sm:text-xl text-sm xs:text-lg text-white">
@@ -1061,6 +1176,7 @@
                         class="hidden group-aria-expanded/grid:flex gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 bg-black/0 hover:bg-black/30 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-default"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-arrow-right-from-bracket group-hover:text-slate-300/50 group-active:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
                         ></i>
                         <span
@@ -1079,6 +1195,7 @@
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl">
@@ -1093,8 +1210,10 @@
                         title="https://www.double-map.online/"
                         target="_blank"
                         class="flex group-aria-expanded/grid:hidden gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                        rel="noopener noreferrer"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl"
@@ -1109,8 +1228,10 @@
                         title="https://map.double-map.online/"
                         target="_blank"
                         class="hidden group-aria-expanded/grid:flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                        rel="noopener noreferrer"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl"
@@ -1133,12 +1254,12 @@
                       <img
                         class="w-full group-aria-expanded/grid:hidden block rounded-md max-h-[500px]"
                         src="/libs/css/assets/images/projects/desktop/doublemap1-1.webp"
-                        alt=""
+                        alt="Doublemap desktop interface preview 1-1"
                       />
                       <img
                         class="w-full group-aria-expanded/grid:block hidden rounded-md max-h-[500px]"
                         src="/libs/css/assets/images/projects/desktop/doublemap2-4.webp"
-                        alt=""
+                        alt="Doublemap desktop interface preview 2-4"
                       />
                       <div
                         class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1.5 -top-1 sm:-right-2 sm:-top-1 w-[106%] h-[107%] rounded-md -z-10 conic-bg"
@@ -1150,12 +1271,12 @@
                       <img
                         class="rounded-md group-aria-expanded/grid:hidden block"
                         src="/libs/css/assets/images/projects/mobile/doublemap1-4.webp"
-                        alt=""
+                        alt="Doublemap mobile interface preview 1-4"
                       />
                       <img
                         class="rounded-md group-aria-expanded/grid:block hidden"
                         src="/libs/css/assets/images/projects/mobile/doublemap2-1.webp"
-                        alt=""
+                        alt="Doublemap mobile interface preview 2-1"
                       />
                       <div
                         class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] xs:-right-1.5 sm:-right-2 -right-1 -top-1 sm:-top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
@@ -1178,7 +1299,7 @@
                       <img
                         class="w-full rounded-md max-h-[500px]"
                         src="/libs/css/assets/images/projects/desktop/whatsong5.webp"
-                        alt=""
+                        alt="Whatsong desktop interface preview 5"
                       />
                       <div
                         class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1 -top-[3px] xs:-top-1 xs:-right-1.5 sm:-top-1.5 w-[105%] h-[107%] rounded-md -z-10 conic-bg"
@@ -1190,7 +1311,7 @@
                       <img
                         class="rounded-md"
                         src="/libs/css/assets/images/projects/mobile/whatsong3.webp"
-                        alt=""
+                        alt="Whatsong mobile interface preview 3"
                       />
                       <div
                         class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1.5 -top-1 md:-right-2 xs:-top-1 md:-top-2 w-[110%] h-[105%] md:h-[107%] md:w-[111%] rounded-md -z-10 conic-bg"
@@ -1220,8 +1341,10 @@
                         title="https://www.github.com/jordanss1/whatsong"
                         target="_blank"
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                        rel="noopener noreferrer"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-brands fa-square-github text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl"
@@ -1236,6 +1359,7 @@
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl">
@@ -1250,8 +1374,10 @@
                         title="https://whatsong-rust.vercel.app/"
                         target="_blank"
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                        rel="noopener noreferrer"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl"
@@ -1295,6 +1421,7 @@
                         class="flex gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 bg-black/0 hover:bg-black/30 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-default"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-arrow-right-from-bracket group-hover:text-slate-300/50 group-active:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
                         ></i>
                         <span
@@ -1313,6 +1440,7 @@
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl">
@@ -1327,8 +1455,10 @@
                         title="https://directory.jordanss.co.uk/"
                         target="_blank"
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                        rel="noopener noreferrer"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-arrow-right-from-bracket text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl"
@@ -1351,7 +1481,7 @@
                       <img
                         class="w-full rounded-md max-h-[500px]"
                         src="/libs/css/assets/images/projects/desktop/directory2.webp"
-                        alt=""
+                        alt="Company Directory desktop interface preview 2"
                       />
                       <div
                         class="absolute [box-shadow:rgb(0_0_0_/_54%)_0px_-23px_25px_0px_inset,_rgb(0_0_0_/_48%)_0px_-36px_30px_0px_inset,_rgb(195_195_195_/_71%)_0px_-79px_40px_0px_inset,_#c3c3c300_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgb(0_0_0_/_32%)_25px_0px_26px,_rgb(0_0_0_/_22%)_0px_-3px_28px,_#ffffff94_0px_0px_16px] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-1.5 -top-1 sm:-right-2 sm:-top-1 w-[106%] h-[107%] rounded-md -z-10 conic-bg"
@@ -1363,7 +1493,7 @@
                       <img
                         class="rounded-md"
                         src="/libs/css/assets/images/projects/mobile/directory4.webp"
-                        alt=""
+                        alt="Company Directory mobile interface preview 4"
                       />
                       <div
                         class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] xs:-right-1.5 sm:-right-2 -right-1 -top-1 sm:-top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
@@ -1405,8 +1535,10 @@
                         title="https://www.github.com/jordanss1/hackernews-clone"
                         target="_blank"
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                        rel="noopener noreferrer"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-brands fa-square-github text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl"
@@ -1421,6 +1553,7 @@
                         class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-2 relative rounded-md"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-book-open text-sm xs:text-lg sm:text-2xl"
                         ></i>
                         <span class="text-sm xs:text-lg sm:text-xl">
@@ -1431,9 +1564,14 @@
                         ></div>
                       </a>
                       <button
+                        type="button"
+                        disabled
+                        aria-disabled="true"
+                        aria-describedby="website-disabled-tooltip"
                         class="flex gap-2 group items-baseline transition-all delay-75 ease-in-out duration-150 bg-black/0 hover:bg-black/30 *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 p-2 relative rounded-md cursor-default"
                       >
                         <i
+                          aria-hidden="true"
                           class="fa-solid fa-arrow-right-from-bracket group-hover:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 text-sm xs:text-lg text-white sm:text-2xl"
                         ></i>
                         <span
@@ -1442,6 +1580,7 @@
                           Website
                         </span>
                         <div
+                          id="website-disabled-tooltip"
                           class="absolute -top-4 left-0 w-fit group-hover:-translate-y-16 group-active:-translate-y-16 translate-y-0 opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
                         >
                           API can only be used in development
@@ -1462,7 +1601,7 @@
                       <img
                         class="w-full rounded-md max-h-[500px]"
                         src="/libs/css/assets/images/projects/mobile/hackernews1.webp"
-                        alt=""
+                        alt="Hacker News mobile interface preview 1"
                       />
                       <div
                         class="absolute [box-shadow:inset_0_-23px_25px_#0000008a,inset_0_-36px_30px_#0000007a,inset_0_-16px_40px_#c3c3c3b5,0_-2px_1px_#c3c3c300,0_4px_2px_#00000017,-12px_0_26px_#00000052,0_26px_28px_#00000038,0_0_16px_#ffffff94] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 sm:-right-3 sm:-top-3 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
@@ -1474,7 +1613,7 @@
                       <img
                         class="rounded-md"
                         src="/libs/css/assets/images/projects/mobile/hackernews3.webp"
-                        alt=""
+                        alt="Hacker News mobile interface preview 3"
                       />
                       <div
                         class="absolute [box-shadow:inset_0_-23px_25px_#0000006e,_inset_0_0_30px_#c2c2c247,_inset_0_-28px_24px_#c3c3c347,_0_5px_2px_#0000002b,_0_4px_2px_#00000017,_-23px_0_25px_#00000052,_0_-8px_20px_#00000038,_10px_13px_15px_#0000008a] [background:conic-gradient(from_var(--deg-portfolio,40deg)_at_0_100%,_red,_#f06,_#f0c,_#c0f,_#1413b7,_#156c84,_#21628a,_#131b7e,_#00f)] -right-2 -top-2 w-[110%] h-[105%] rounded-md -z-10 conic-bg"
@@ -1489,12 +1628,14 @@
         <section
           aria-disabled="true"
           id="contact"
+          aria-labelledby="contact-title"
           class="h-[811px] min-[790px]:mb-45 mb-24 flex flex-col group/main justify-center items-center relative contain-layout observed"
         >
           <div
             class="absolute left-1/2 top-16 sm:top-20 z-20 w-[calc(100%-2rem)] max-w-4xl -translate-x-1/2 sm:w-[calc(100%-5rem)]"
           >
             <h3
+              id="contact-title"
               aria-disabled="true"
               class="font-oxanium w-full mr-auto sm:ml-auto max-w-4xl before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_10px,_rgb(240_46_170_/28%)_0px_10px,_rgb(52_105_170)_0px_20px,_rgb(240_46_170_/0%)_0px_25px] before:absolute before:content-[''] before:w-4 xs:before:w-4 before:h-7 xs:before:h-9 before:bg-slate-200 before:-left-4 before:top-1 text-3xl xs:text-4xl relative whitespace-nowrap p-3 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-4 ml-6 transition-all duration-500 aria-disabled:translate-y-20 translate-y-0 aria-disabled:opacity-0 opacity-100 aria-disabled:scale-150 scale-100 aria-disabled:blur-sm blur-[0px] ease-in-out observed"
             >
@@ -1508,10 +1649,14 @@
               class="relative max-w-lg w-full -translate-y-1 translate-x-0 min-[790px]:translate-x-[69px] md:translate-x-0 md:translate-y-0"
             >
               <form
+                novalidate
                 class="w-full flex [box-shadow:rgba(0,_0,_0,_0.17)_0px_-23px_25px_0px_inset,_rgba(0,_0,_0,_0.15)_0px_-36px_30px_0px_inset,_rgba(0,_0,_0,_0.1)_0px_-79px_40px_0px_inset,_rgba(0,_0,_0,_0.06)_0px_2px_1px,_rgba(0,_0,_0,_0.09)_0px_4px_2px,_rgba(0,_0,_0,_0.09)_0px_8px_4px,_rgba(0,_0,_0,_0.09)_0px_16px_8px,_rgba(0,_0,_0,_0.09)_0px_32px_16px] flex-col justify-center items-center p-4 xs:p-8 [background:conic-gradient(from_266deg_at_34%_134%,_#1800c5,_#6c01e1)] rounded-lg gap-4 max-w-md md:max-w-lg min-[790px]:transform-[perspective(6em)rotateY(1deg)rotateX(0deg)scale(1)translateX(-5px)translateY(6px)] md:transform-[perspective(6em)rotateY(1deg)rotateX(0deg)scale(1)translateX(3px)translateY(6px)] min-[790px]:group-aria-disabled/main:transform-[perspective(6em)rotateY(3deg)rotateX(-3deg)scale(0.7)translateX(255px)translateY(0px)] group-aria-disabled/main:opacity-0 opacity-100 group-aria-disabled/main:blur-sm blur-[0px] group-aria-disabled/main:transform-[perspective(6em)rotateX(-3deg)scale(0.9)] transform-[perspective(6em)rotateX(0deg)scale(1)] transition-all duration-500 overflow-hidden relative min-[790px]:mx-0 mx-auto"
               >
                 <div
                   id="contact-error"
+                  role="alert"
+                  aria-live="assertive"
+                  aria-atomic="true"
                   aria-disabled="true"
                   class="inset-0 group flex justify-center items-center absolute aria-disabled:pointer-events-none pointer-events-auto z-50"
                 >
@@ -1522,54 +1667,77 @@
                       aria-disabled="true"
                       class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
                     >
-                      <i class="fa-solid fa-xmark"></i>
+                      <i aria-hidden="true" class="fa-solid fa-xmark"></i>
                       <span id="name-error"></span>
                     </div>
                     <div
                       aria-disabled="true"
                       class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
                     >
-                      <i class="fa-solid fa-xmark"></i>
+                      <i aria-hidden="true" class="fa-solid fa-xmark"></i>
                       <span id="email-error"></span>
                     </div>
                     <div
                       aria-disabled="true"
                       class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
                     >
-                      <i class="fa-solid fa-xmark"></i>
+                      <i aria-hidden="true" class="fa-solid fa-xmark"></i>
                       <span id="message-error"></span>
                     </div>
                     <div
                       aria-disabled="true"
                       class="text-xl aria-disabled:hidden text-red-500 font-abel flex gap-2 items-baseline"
                     >
-                      <i class="fa-solid fa-xmark"></i>
+                      <i aria-hidden="true" class="fa-solid fa-xmark"></i>
                       <span id="general-error"></span>
                     </div>
                   </div>
                 </div>
                 <div class="flex sm:flex-row flex-col gap-4 sm:gap-2 w-full">
+                  <label class="sr-only" for="name-input">Your name</label>
                   <input
                     id="name-input"
+                    name="name"
+                    autocomplete="name"
+                    required
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-describedby="name-error"
                     placeholder="Your name"
                     class="focus:outline-none h-8 font-abel p-2 placeholder:drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] placeholder:text-xl placeholder:text-slate-200 text-slate-200 text-xl w-full bg-gray-600 rounded-lg focus:ring-2 focus:ring-sky-400"
                     type="text"
                   />
+                  <label class="sr-only" for="email-input">Your email</label>
                   <input
                     id="email-input"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    inputmode="email"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    required
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-describedby="email-error"
                     placeholder="Your email"
                     class="focus:outline-none h-8 font-abel p-2 placeholder:drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] placeholder:text-xl placeholder:text-slate-200 text-slate-200 text-xl w-full bg-gray-600 rounded-lg focus:ring-2 focus:ring-sky-400"
-                    type="text"
                   />
                 </div>
+                <label class="sr-only" for="message-input">Your message</label>
                 <textarea
+                  name="message"
+                  required
+                  aria-required="true"
+                  aria-invalid="false"
+                  aria-describedby="message-error"
                   class="focus:outline-none p-2 placeholder:drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] placeholder:text-xl text-slate-200 placeholder:text-slate-200 text-xl font-abel w-full rounded-lg h-44 bg-gray-600 focus:ring-2 focus:ring-sky-400"
-                  name=""
                   id="message-input"
                   placeholder="What you'd like to say"
                 ></textarea>
                 <button
                   id="contact-button"
+                  type="submit"
                   aria-busy="false"
                   aria-disabled="false"
                   class="group flex justify-center items-center aria-disabled:bg-slate-400/50 border-slate-200 active:border-slate-200/0 active:scale-105 active:font-semibold active:text-sky-400 active:bg-slate-400/50 hover:scale-95 scale-100 hover:border-slate-50 active:duration-75 hover:text-slate-200 transition-all ease-in cursor-pointer border-2 w-full p-1 rounded-lg text-sky-400 font-abel text-2xl"
@@ -1589,7 +1757,10 @@
                   <div
                     class="group-aria-busy:hidden group-aria-disabled:flex hidden rounded-full p-2 bg-green-500 size-9 justify-center items-center border border-white"
                   >
-                    <i class="fa-solid fa-check text-slate-200 text-2xl"></i>
+                    <i
+                      aria-hidden="true"
+                      class="fa-solid fa-check text-slate-200 text-2xl"
+                    ></i>
                   </div>
                 </button>
                 <div
@@ -1607,6 +1778,13 @@
                     </div>
                   </div>
                 </div>
+                <span
+                  id="contact-status"
+                  class="sr-only"
+                  role="status"
+                  aria-live="polite"
+                  aria-atomic="true"
+                ></span>
               </form>
             </div>
             <div
@@ -1630,6 +1808,7 @@
                   <img
                     class="size-10 md:size-16"
                     src="/libs/css/assets/images/message.svg"
+                    alt=""
                   />
                 </div>
               </div>
