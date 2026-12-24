@@ -96,7 +96,7 @@ let targetAngles = [
   { class: "node-skill", angle: 10 },
   { class: "php-skill", angle: 26 },
   { class: "express-skill", angle: 278 },
-  { class: "redux-skill", angle: 45 },
+  { class: "redux-skill", angle: 340 },
   { class: "tailwind-skill", angle: 255 },
   { class: "bootstrap-skill", angle: 70 },
   { class: "mysql-skill", angle: 225 },
@@ -107,27 +107,53 @@ let targetAngles = [
   { class: "git-skill", angle: 151 },
   { class: "npm-skill", angle: 133 },
   { class: "framer-skill", angle: 117 },
+  { class: "nextjs-skill", angle: 45 },
 ];
-let hovered;
-let targetAngle;
+let hovered = false;
+let targetAngle = null;
+let activeSkill = null;
+let spotlightTween = null;
+const SPOTLIGHT_TWEEN_MS = 780;
+const SPOTLIGHT_IDLE_SPEED = 0.55;
 
-$(".skill").on("mouseenter", function () {
-  let match = targetAngles.find((angle) => $(this).hasClass(angle.class));
-  if (match) {
-    hovered = true;
-    targetAngle = match.angle;
+const easeInOutCubic = (t) =>
+  t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 
-    $(".skill").each(function () {
-      if (!$(this).hasClass(match.class)) {
-        $(this).attr("aria-disabled", "true");
-      }
-    });
-  }
-});
+const normalizeAngle = (value) => ((value % 360) + 360) % 360;
 
-$(".skill").on("mouseleave", function () {
-  isHovering = false;
+const startSpotlightTween = (to) => {
+  const current = normalizeAngle(angle);
+  const delta = ((to - current) % 360 + 540) % 360 - 180;
+  spotlightTween = { from: current, to: current + delta, start: null };
+};
+
+const setHoveredSkill = ($skill) => {
+  const match = targetAngles.find((angle) => $skill.hasClass(angle.class));
+  if (!match) return;
+
+  hovered = true;
+  targetAngle = match.angle;
+
+  $(".skills-square").css("--spotlight-color", `#e1faff94`);
+  $(".skills-square").css("--coverage-one", `5%`);
+  $(".skills-square").css("--coverage-two", `10%`);
+
+  const nextTween = normalizeAngle(match.angle);
+  startSpotlightTween(nextTween);
+
+  $(".skill").each(function () {
+    $(this).attr(
+      "aria-disabled",
+      $(this).hasClass(match.class) ? "false" : "true",
+    );
+  });
+};
+
+const clearHoveredSkill = () => {
+  hovered = false;
   targetAngle = null;
+  spotlightTween = null;
+
   $(".skills-square").css("--spotlight-color", `#19879cb3`);
   $(".skills-square").css("--coverage-one", `7%`);
   $(".skills-square").css("--coverage-two", `15%`);
@@ -135,29 +161,69 @@ $(".skill").on("mouseleave", function () {
   $(".skill").each(function () {
     $(this).attr("aria-disabled", "false");
   });
+};
+
+$(".skills-list").on("mousemove", function (e) {
+  const $skills = $(this).find(".skill");
+  if (!$skills.length) return;
+
+  let $closest = null;
+  let closestDistance = Infinity;
+  const pointerX = e.clientX;
+  const pointerY = e.clientY;
+
+  $skills.each(function () {
+    const rect = this.getBoundingClientRect();
+    const centerX = rect.left + rect.width / 2;
+    const centerY = rect.top + rect.height / 2;
+    const distance =
+      (pointerX - centerX) ** 2 + (pointerY - centerY) ** 2;
+
+    if (distance < closestDistance) {
+      closestDistance = distance;
+      $closest = $(this);
+    }
+  });
+
+  if ($closest && $closest[0] !== activeSkill) {
+    activeSkill = $closest[0];
+    setHoveredSkill($closest);
+  }
 });
 
-const animateSkillSquare = () => {
-  if (angle >= 360) angle -= 360;
+$(".skills-list").on("mouseleave", function () {
+  activeSkill = null;
+  clearHoveredSkill();
+});
 
-  if (hovered && targetAngle !== null) {
-    if (angle !== targetAngle) {
-      $(".skills-square").css("--spotlight-color", `  #e1faff94`);
-      $(".skills-square").css("--coverage-one", `5%`);
-      $(".skills-square").css("--coverage-two", `10%`);
-
-      const diff = (targetAngle - angle + 360) % 360;
-      angle = targetAngle;
+const animateSkillSquare = (now = performance.now()) => {
+  if (spotlightTween) {
+    if (spotlightTween.start === null) {
+      spotlightTween.start = now;
     }
-  } else {
-    angle += 1;
+
+    const progress = Math.min(
+      (now - spotlightTween.start) / SPOTLIGHT_TWEEN_MS,
+      1,
+    );
+    const eased = easeInOutCubic(progress);
+    angle =
+      spotlightTween.from +
+      (spotlightTween.to - spotlightTween.from) * eased;
+
+    if (progress >= 1) {
+      angle = normalizeAngle(spotlightTween.to);
+      spotlightTween = null;
+    }
+  } else if (!hovered || targetAngle === null) {
+    angle = normalizeAngle(angle + SPOTLIGHT_IDLE_SPEED);
   }
 
   $(".skills-square").css("--conic-deg", `${angle}deg`);
   requestAnimationFrame(animateSkillSquare);
 };
 
-animateSkillSquare();
+requestAnimationFrame(animateSkillSquare);
 
 let index = 0;
 
