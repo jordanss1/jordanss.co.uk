@@ -138,17 +138,56 @@
         </div>
       </div>
       <div class="project-page__inner">
-        <div
-          class="flex items-baseline drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] mb-8"
-        >
+        <div class="flex items-center justify-between gap-3 md:gap-4 mb-8">
           <h1
-            class="font-oxanium w-full py-2 text-amber-400 text-2xl sm:text-3xl lg:text-4xl"
+            class="font-oxanium min-w-0 py-2 text-amber-400 text-2xl sm:text-3xl lg:text-4xl drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7]"
           >
             Company Directory
           </h1>
+
+          <nav
+            aria-label="Project links"
+            class="flex shrink-0 flex-wrap items-center gap-2 md:hidden"
+          >
+            <div class="flex gap-2 items-center">
+              <a
+                class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *: *:text-white cursor-default p-1 relative rounded-md"
+              >
+                <i
+                  aria-hidden="true"
+                  class="fa-brands fa-square-github text-2xl group-hover:text-slate-300/50 transition-all delay-75 ease-in-out duration-150 z-20"
+                ></i>
+                <div
+                  class="absolute pointer-events-none -top-4 left-1/2 w-36 -translate-x-1/2 group-hover:-translate-y-14 group-active:-translate-y-14 -translate-y-10 p-2 mx-auto opacity-0 group-hover:opacity-100 group-active:opacity-100 blur-sm group-hover:blur-[0px] group-active:blur-[0px] text-white rounded-md bg-gradient-to-r from-[#5e18e1ba] to-black/40"
+                >
+                  Code not available yet
+                </div>
+                <div
+                  class="absolute rounded-md group-hover:h-full group-active:h-full bottom-0 -left-0 w-full h-[0%] bg-gradient-to-r from-[#5e18e188] to-black/40 z-10"
+                ></div>
+              </a>
+              <a
+                title="https://directory.jordanss.co.uk/"
+                href="https://directory.jordanss.co.uk/"
+                target="_blank"
+                class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:text-white cursor-pointer p-1 relative rounded-md"
+                rel="noopener noreferrer"
+                aria-label="Open live Company Directory website (opens in a new tab)"
+              >
+                <i
+                  aria-hidden="true"
+                  class="fa-solid group-hover:text-amber-300 group-active:text-amber-300 fa-arrow-right-from-bracket z-20 text-2xl sm:text-3xl"
+                ></i>
+
+                <div
+                  class="absolute rounded-md group-hover:h-full group-active:h-full bottom-0 -left-0 w-full h-[0%] bg-gradient-to-r from-[#5e18e188] to-black/40 z-10"
+                ></div>
+              </a>
+            </div>
+          </nav>
         </div>
         <div
-          class="w-full h-full flex md:flex-row flex-col justify-between gap-8 p-1 xs:p-2"
+          class="w-full h-full flex md:flex-row flex-col-reverse justify-between gap-8 p-1 xs:p-2"
         >
           <div
             class="md:flex-shrink md:basis-2/3 md:min-w-[500px] py-2 md:p-2 lg:min-w-[600px]"
@@ -185,7 +224,7 @@
             </p>
           </div>
           <div
-            class="md:flex-shrink-[2] md:basis-1/3 md:ml-auto flex flex-col gap-4 mx-auto md:mr-0 md:max-w-none w-full md:w-fit h-fit p-0 xs:p-5 md:p-2"
+            class="md:flex-shrink-[2] md:basis-1/3 md:ml-auto flex flex-col gap-4 mx-auto md:mr-0 md:max-w-none w-full md:w-fit h-fit p-0 lg:p-2 ml-2 lg:ml-0"
           >
             <div class="">
               <h2
@@ -194,7 +233,7 @@
                 Skills
               </h2>
               <div
-                class="justify-self-end md:justify-normal w-full p-2 grid-cols-[repeat(auto-fit,minmax(50px,65px))] h-fit justify-items-center grid *:cursor-pointer"
+                class="justify-self-end md:justify-normal w-full p-2 sm:grid-cols-[repeat(auto-fit,minmax(50px,65px))] grid-cols-[repeat(auto-fit,minmax(50px,53px))] h-fit justify-items-center grid *:cursor-pointer"
               >
                 <div
                   class="flex flex-col justify-center h-20 sm:h-24 md:h-[86px] lg:h-24 group scale-110 md:scale-100 lg:scale-110"
@@ -296,7 +335,7 @@
                 </div>
               </div>
             </div>
-            <div>
+            <div class="hidden md:block">
               <h2
                 class="font-oxanium w-full md:w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_5px,_rgb(240_46_170_/28%)_0px_5px,_rgb(52_105_170)_0px_10px,_rgb(240_46_170_/0%)_0px_17px] before:absolute before:content-[''] before:w-2 before:h-5 before:bg-slate-200 before:left-0 before:top-3 text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-0"
               >

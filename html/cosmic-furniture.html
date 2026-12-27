@@ -65,6 +65,9 @@
     <main id="main-content" class="project-page" tabindex="-1">
       <div class="project-gallery">
         <div
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Cosmic Furniture interface previews"
           class="[box-shadow:rgba(0,_0,_0,_0.4)_0px_2px_4px,_rgba(0,_0,_0,_0.3)_0px_7px_13px_-3px,_rgba(0,_0,_0,_0.2)_0px_-3px_0px_inset] [background:conic-gradient(from_90deg_at_50%_125%,_#20b2aa,_#135da5,_#0d0895,_#4b0082,_#4b0082,_#0d0895,_#135da5,_#20b2aa)] overflow-hidden relative p-8 xs:p-14 md:p-36 slider-container h-full"
         >
           <div
@@ -73,6 +76,7 @@
             <button
               class="h-full w-20 xs:w-32 transition-all ease-in-out p-4 cursor-pointer group prev-photo"
               aria-label="Previous screenshot"
+              aria-controls="cosmic-gallery-track"
               type="button"
             >
               <i
@@ -83,6 +87,7 @@
             <button
               class="h-full w-20 xs:w-32 transition-all ease-in-out p-4 cursor-pointer group next-photo"
               aria-label="Next screenshot"
+              aria-controls="cosmic-gallery-track"
               type="button"
             >
               <i
@@ -92,113 +97,224 @@
             </button>
           </div>
           <div
+            id="cosmic-gallery-track"
             class="flex gap-16 mx-[15%] sm:mx-0 max-w-xs sm:max-w-none slider-track transition-all ease-in-out duration-1000 h-full"
           >
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
               src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-1.webp"
               alt="Cosmic Furniture desktop interface preview 1"
+              width="2386"
+              height="1767"
+              decoding="async"
+              fetchpriority="high"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
               src="/libs/css/assets/images/projects/mobile/cosmic-furniture/cosmic-1.webp"
               alt="Cosmic Furniture mobile interface preview 1"
+              width="1078"
+              height="2220"
+              decoding="async"
+              fetchpriority="high"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
               src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-2.webp"
               alt="Cosmic Furniture desktop interface preview 2"
+              width="2386"
+              height="1767"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
               src="/libs/css/assets/images/projects/mobile/cosmic-furniture/cosmic-2.webp"
               alt="Cosmic Furniture mobile interface preview 2"
+              width="1080"
+              height="2215"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
               src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-3.webp"
               alt="Cosmic Furniture desktop interface preview 3"
+              width="2386"
+              height="1767"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
               src="/libs/css/assets/images/projects/mobile/cosmic-furniture/cosmic-3.webp"
               alt="Cosmic Furniture mobile interface preview 3"
+              width="1080"
+              height="2225"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
               src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-4.webp"
               alt="Cosmic Furniture desktop interface preview 4"
+              width="2386"
+              height="1767"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
               src="/libs/css/assets/images/projects/mobile/cosmic-furniture/cosmic-4.webp"
               alt="Cosmic Furniture mobile interface preview 4"
+              width="1080"
+              height="2221"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
               src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-5.webp"
               alt="Cosmic Furniture desktop interface preview 5"
+              width="2386"
+              height="1767"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
               src="/libs/css/assets/images/projects/mobile/cosmic-furniture/cosmic-5.webp"
               alt="Cosmic Furniture mobile interface preview 5"
+              width="1080"
+              height="2079"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
               src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-6.webp"
               alt="Cosmic Furniture desktop interface preview 6"
+              width="2386"
+              height="1767"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
               src="/libs/css/assets/images/projects/mobile/cosmic-furniture/cosmic-6.webp"
               alt="Cosmic Furniture mobile interface preview 6"
+              width="1080"
+              height="2220"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
               src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-7.webp"
               alt="Cosmic Furniture desktop interface preview 7"
+              width="2386"
+              height="1767"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
               src="/libs/css/assets/images/projects/mobile/cosmic-furniture/cosmic-7.webp"
               alt="Cosmic Furniture mobile interface preview 7"
+              width="1080"
+              height="2221"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
               src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-8.webp"
               alt="Cosmic Furniture desktop interface preview 8"
+              width="2386"
+              height="1767"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
               src="/libs/css/assets/images/projects/mobile/cosmic-furniture/cosmic-8.webp"
               alt="Cosmic Furniture mobile interface preview 8"
+              width="1080"
+              height="2228"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:block hidden"
               src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-9.webp"
               alt="Cosmic Furniture desktop interface preview 9"
+              width="2386"
+              height="1767"
+              decoding="async"
+              loading="lazy"
             />
             <img
               class="w-full shrink-0 rounded-lg [box-shadow:rgba(6,_24,_44,_0.4)_0px_0px_0px_3px,_rgba(6,_24,_44,_0.65)_0px_4px_9px_4px,_rgb(255_255_255_/0%)_0px_1px_100px_inset] sm:hidden block"
               src="/libs/css/assets/images/projects/mobile/cosmic-furniture/cosmic-9.webp"
               alt="Cosmic Furniture mobile interface preview 9"
+              width="1080"
+              height="2217"
+              decoding="async"
+              loading="lazy"
             />
           </div>
         </div>
       </div>
       <div class="project-page__inner">
-        <div
-          class="flex items-baseline drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7] mb-8"
-        >
+        <div class="flex items-center justify-between gap-3 md:gap-4 mb-8">
           <h1
-            class="font-oxanium w-full py-2 text-amber-400 text-2xl sm:text-3xl lg:text-4xl"
+            class="font-oxanium min-w-0 py-2 text-amber-400 text-2xl sm:text-3xl lg:text-4xl drop-shadow-[0px_0px_.2em_black,0px_0px_.05em_#b7b7b7]"
           >
             Cosmic Furniture
           </h1>
+
+          <nav
+            aria-label="Project links"
+            class="flex shrink-0 flex-wrap items-center gap-2 md:hidden"
+          >
+            <div class="flex gap-2 items-center">
+              <a
+                href="https://github.com/jordanss1/cosmic-furniture"
+                title="https://github.com/jordanss1/cosmic-furniture"
+                target="_blank"
+                class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:group-hover:text-amber-300 *:group-active:text-amber-300 *:text-white cursor-pointer p-1 relative rounded-md"
+                rel="noopener noreferrer"
+                aria-label="View source code on GitHub (opens in a new tab)"
+              >
+                <i
+                  aria-hidden="true"
+                  class="fa-brands fa-square-github text-2xl z-20 sm:text-3xl"
+                ></i>
+                <div
+                  class="absolute rounded-md group-hover:h-full group-active:h-full bottom-0 -left-0 w-full h-[0%] bg-gradient-to-r from-[#5e18e188] to-black/40 z-10"
+                ></div>
+              </a>
+              <a
+                href="https://cosmicfurniture.jordanss.co.uk/"
+                title="https://cosmicfurniture.jordanss.co.uk/"
+                target="_blank"
+                class="flex gap-2 group items-baseline *:drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#b7b7b7] *:transition-all *:delay-75 *:ease-in-out *:duration-150 *:text-white cursor-pointer p-1 relative rounded-md"
+                rel="noopener noreferrer"
+                aria-label="Open Cosmic Furniture website (opens in a new tab)"
+              >
+                <i
+                  aria-hidden="true"
+                  class="fa-solid group-hover:text-amber-300 group-active:text-amber-300 fa-arrow-right-from-bracket z-20 text-2xl sm:text-3xl"
+                ></i>
+                <div
+                  class="absolute rounded-md group-hover:h-full group-active:h-full bottom-0 -left-0 w-full h-[0%] bg-gradient-to-r from-[#5e18e188] to-black/40 z-10"
+                ></div>
+              </a>
+            </div>
+          </nav>
         </div>
         <div
-          class="w-full h-full flex md:flex-row flex-col justify-between gap-8 p-1 xs:p-2"
+          class="w-full h-full flex md:flex-row flex-col-reverse justify-between gap-8 p-1 xs:p-2"
         >
           <div
             class="md:flex-shrink md:basis-2/3 md:min-w-[500px] py-2 md:p-2 lg:min-w-[600px]"
@@ -231,8 +347,7 @@
               lazy-loads content further down the page. Security measures
               include input validation, rate limiting, security headers and a
               Content Security Policy. The result is a modular application
-              designed for efficient caching, reliable container deployments and
-              a fast shopping experience.
+              designed for efficient caching and reliable container deployments.
             </p>
             <h2
               class="font-oxanium w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_5px,_rgb(240_46_170_/28%)_0px_5px,_rgb(52_105_170)_0px_10px,_rgb(240_46_170_/0%)_0px_17px] before:absolute before:content-[''] before:w-2 before:h-5 before:bg-slate-200 before:left-0 before:top-3 text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-2 mt-6 mb-6"
@@ -240,7 +355,7 @@
               Tools for the job
             </h2>
             <div
-              class="mx-2 sm:mx-4 mt-2 overflow-hidden rounded-2xl border border-[rgba(251,191,36,0.22)] bg-[linear-gradient(135deg,rgba(13,18,58,0.88),rgba(7,10,30,0.82))] shadow-[0_20px_60px_rgba(0,0,0,0.35)] backdrop-blur-md"
+              class="mx-2 sm:mx-4 mt-2 overflow-hidden rounded-2xl border border-[rgba(251,191,36,0.22)] bg-[linear-gradient(135deg,rgba(13,18,58,0.88),rgba(7,10,30,0.82))] shadow-[0_20px_60px_rgba(0,0,0,0.35)] backdrop-blur-md mb-10"
             >
               <div
                 aria-hidden="true"
@@ -284,6 +399,8 @@
                             class="size-6 sm:size-7 shrink-0"
                             src="/libs/css/assets/images/figma.svg"
                             alt=""
+                            decoding="async"
+                            loading="lazy"
                           />
                           <span>Figma</span>
                         </span>
@@ -304,6 +421,8 @@
                             class="size-6 sm:size-7 shrink-0"
                             src="/libs/css/assets/images/comfyui.svg"
                             alt=""
+                            decoding="async"
+                            loading="lazy"
                           />
                           <span>ComfyUI</span>
                         </span>
@@ -324,6 +443,8 @@
                             class="size-6 sm:size-7 shrink-0"
                             src="/libs/css/assets/images/photopea.svg"
                             alt=""
+                            decoding="async"
+                            loading="lazy"
                           />
                           <span>Photopea</span>
                         </span>
@@ -344,6 +465,8 @@
                             class="size-6 sm:size-7 shrink-0"
                             src="/libs/css/assets/images/dbdiagram.svg"
                             alt=""
+                            decoding="async"
+                            loading="lazy"
                           />
                           <span>db-diagram</span>
                         </span>
@@ -365,6 +488,8 @@
                             class="size-6 sm:size-7 shrink-0"
                             src="/libs/css/assets/images/opencode.svg"
                             alt=""
+                            decoding="async"
+                            loading="lazy"
                           />
                           <span>OpenCode</span>
                         </span>
@@ -377,9 +502,393 @@
                 </table>
               </div>
             </div>
+            <h2
+              class="font-oxanium w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_5px,_rgb(240_46_170_/28%)_0px_5px,_rgb(52_105_170)_0px_10px,_rgb(240_46_170_/0%)_0px_17px] before:absolute before:content-[''] before:w-2 before:h-5 before:bg-slate-200 before:left-0 before:top-3 text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-2 mt-6 mb-6"
+            >
+              Design &amp; Assets
+            </h2>
+            <figure class="ml-4 mr-4 mb-6">
+              <iframe
+                aria-describedby="figma-caption"
+                src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/eYa67jWr9jslA6QA3Y6CzN/Cosmic-Furniture?node-id=0-1&t=f8XNOKyj0Bpb9TuJ-1"
+                width="100%"
+                height="600"
+                class="block w-full"
+                style="
+                  border: 1px solid rgba(251, 191, 36, 0.22);
+                  border-radius: 12px;
+                "
+                allowfullscreen
+                loading="lazy"
+                title="Cosmic Furniture Figma Design"
+              ></iframe>
+              <figcaption
+                id="figma-caption"
+                class="mt-3 px-2 text-center font-oxanium text-xs sm:text-sm leading-6 text-slate-400"
+              >
+                <span class="text-amber-400">Figma design:</span> A quick look
+                at the Cosmic Furniture branding and page designs.
+              </figcaption>
+            </figure>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              It feels a bit intimidating laying my first design ideas bare for
+              everyone to see, but there it is! It brought me so much joy
+              creating my first UI using real design principles (the best I
+              could), after doing multiple courses and creating many other
+              practice designs in the meantime. I had the image in my mind the
+              whole time and was anxious to get it down on paper. Could only
+              create one page on the free plan, so I had to work with that.
+            </p>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              With the layouts taking shape, the next challenge was bringing the
+              world of Cosmic Furniture to life visually. I needed original
+              product imagery and visual assets that matched the futuristic
+              aesthetic I had imagined, rather than relying on generic stock
+              photography. This is where I learned about AI image generation
+              and, ultimately, ComfyUI: allowing me to generate the content that
+              would bring it all to life.
+            </p>
+            <div class="mx-4 my-10 grid gap-4">
+              <figure>
+                <img
+                  class="w-full h-auto rounded-xl border border-[rgba(251,191,36,0.22)] bg-[#0a0f24] shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
+                  src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-comfyui1.webp"
+                  alt="ComfyUI upscale workflow graph used for Cosmic Furniture imagery"
+                  loading="lazy"
+                  width="1687"
+                  height="1211"
+                  decoding="async"
+                />
+              </figure>
+              <figure>
+                <img
+                  class="w-full h-auto rounded-xl border border-[rgba(251,191,36,0.22)] bg-[#0a0f24] shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
+                  src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-comfyui2.webp"
+                  alt="ComfyUI outpaint workflow graph expanding the top and bottom of a generated photo"
+                  loading="lazy"
+                  width="1687"
+                  height="1426"
+                  decoding="async"
+                />
+                <figcaption
+                  class="mt-3 px-2 text-center font-oxanium text-xs sm:text-sm leading-6 text-slate-400"
+                >
+                  <span class="text-amber-400">Image outpaint workflow:</span>
+                  Expanding the top and bottom of a generated photo in ComfyUI.
+                </figcaption>
+              </figure>
+            </div>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              AI image generation became a big part of bringing Cosmic
+              Furniture's identity to life. I used AI not just to create product
+              images, but also to help create product concepts, visual direction
+              and branding content. I started with Midjourney, but after
+              realising my GPU was capable of running image generation locally,
+              I moved over to ComfyUI. This gave me much more control over the
+              process, although getting the furniture to look consistent with
+              the style I had imagined took a lot of experimentation. It took
+              time to refine the prompts, workflows and outputs, but eventually
+              I got the look I was aiming for.
+            </p>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              I also developed outpainting workflows to produce both tall and
+              wide image variations, giving me the flexibility to use the same
+              visual direction across different parts of the website and across
+              different viewport widths. Once the generated images were right, I
+              used Photopea to create SVG logos and prepare SVG assets where
+              they were needed within product imagery. This was a much bigger
+              part of the project than I initially expected. A large amount of
+              time went into experimenting and refining the assets until
+              everything felt consistent and worked together as part of the
+              brand I wanted.
+            </p>
+            <figure class="my-10 ml-4">
+              <img
+                class="w-full h-auto rounded-xl border border-[rgba(251,191,36,0.22)] bg-[#0a0f24] shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
+                src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-docker1.webp"
+                alt="VSCode image of docker compose file for Nginx media server"
+                loading="lazy"
+                width="1697"
+                height="833"
+                decoding="async"
+              />
+              <figcaption
+                class="mt-3 px-2 text-center font-oxanium text-xs sm:text-sm leading-6 text-slate-400"
+              >
+                <span class="text-amber-400">Nginx media container:</span>
+                Used for Cosmic Furniture's media and future projects I will
+                deploy.
+              </figcaption>
+            </figure>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              With the amount of images and video being generated, I needed a
+              dedicated place to store and serve all the media without bundling
+              it into the Next.js application or Git repository. I created a
+              separate Nginx Docker container to act as a media server, hosting
+              all the product images, videos, logos and other assets used in
+              Cosmic Furniture. Keeping media separate from the application
+              makes it easier to manage, update and serve content independently
+              and allows the same service to be reused in future projects that
+              need dedicated media storage. It became a useful piece of
+              infrastructure, rather than something built solely for this
+              project.
+            </p>
+            <figure class="mx-4 my-6">
+              <iframe
+                aria-describedby="db-diagram-caption"
+                src="/libs/css/assets/images/mysql-db-diagram.pdf"
+                width="100%"
+                height="620"
+                class="block w-full rounded-xl"
+                style="
+                  border: 1px solid rgba(251, 191, 36, 0.22);
+                  border-radius: 12px;
+                  background: #0a0f24;
+                "
+                loading="lazy"
+                title="Cosmic Furniture MySQL database diagram"
+              ></iframe>
+              <figcaption
+                id="db-diagram-caption"
+                class="mt-3 px-2 text-center font-oxanium text-xs sm:text-sm leading-6 text-slate-400"
+              >
+                <span class="text-amber-400">Database schema:</span> The MySQL
+                relationships for Cosmic Furniture, scaffolded in db-diagram.
+              </figcaption>
+            </figure>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              With the design and content ready, I set up the MySQL database
+              first. I started by mapping out the schema in dbdiagram, sketching
+              the products, categories, models, images, videos, benefits, badges
+              and promos, and checking that every table relationship was
+              represented correctly before writing any SQL. Once the design made
+              sense, I created my development database using Docker, used docker
+              exec to enter the MySQL container, and added a persisted volume so
+              the data would survive container restarts and rebuilds. This gave
+              me a reliable, repeatable local database that I could reset or
+              carry forward without losing the data I had already imported.
+            </p>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              Later, I brought that database into the codebase with Drizzle ORM.
+              Rather than writing raw SQL everywhere, I defined the tables and
+              relationships in TypeScript using Drizzle's schema and relations,
+              then used its query API to fetch products, categories, models,
+              images, etc... in a type-safe way. I also used SQL seed data and
+              Drizzle migrations/schema snapshots to keep the local and
+              production databases aligned, with shared query functions under
+              lib/db so the home page, category pages and product pages all read
+              from the same source.
+            </p>
+            <h2
+              class="font-oxanium w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_5px,_rgb(240_46_170_/28%)_0px_5px,_rgb(52_105_170)_0px_10px,_rgb(240_46_170_/0%)_0px_17px] before:absolute before:content-[''] before:w-2 before:h-5 before:bg-slate-200 before:left-0 before:top-3 text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-2 mt-6 mb-6"
+            >
+              Code
+            </h2>
+            <figure class="my-8">
+              <img
+                class="h-48 sm:h-80 w-auto mx-auto"
+                src="/libs/css/assets/images/opencode.svg"
+                alt="OpenCode logo"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption
+                class="mt-3 px-2 text-center block font-oxanium text-xs sm:text-sm leading-6 text-slate-400"
+              >
+                <span class="text-amber-400">Agentic coding:</span> Opencode,
+                the best assistant a dev could have.
+              </figcaption>
+            </figure>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              I used OpenCode as a development assistant throughout Cosmic
+              Furniture, directing it to help with repetitive tasks, debugging,
+              accessibility and performance audits, security improvements and
+              build verification. I remained responsible for the technical
+              direction, architecture and implementation decisions, using it as
+              a tool to investigate problems, explore solutions and speed up
+              parts of the development process. I reviewed its suggestions,
+              guided its changes and tested the results rather than accepting
+              them blindly. The overall design, architecture and product
+              decisions remained mine.
+            </p>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              I also wanted to use agentic coding without compromising the
+              security of my development environment. I ran OpenCode inside a
+              Docker container using
+              <a
+                href="https://github.com/spiermar/opencode-container"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-amber-300 underline decoration-amber-300/50 underline-offset-2 transition-colors hover:text-amber-200 focus-visible:text-amber-200"
+                >opencode-container<span class="sr-only">
+                  (opens in a new tab)</span
+                ></a
+              >, with no elevated permissions and only the specific project
+              directory mounted. Environment variables and credentials were
+              removed before starting the container, preventing access to
+              secrets or files outside the project. This gave me a controlled
+              environment where I could direct OpenCode to search, edit and test
+              code while retaining control over what was changed and shipped.
+            </p>
+            <figure class="mx-4 my-10">
+              <img
+                class="w-full h-auto rounded-xl border border-[rgba(251,191,36,0.22)] bg-[#0a0f24] shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
+                src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-code3.webp"
+                alt="Dokploy staging dashboard showing the Cosmic Furniture staging application, Nginx media server and MySQL database running"
+                loading="lazy"
+                width="1588"
+                height="963"
+                decoding="async"
+              />
+              <figcaption
+                class="mt-3 px-2 text-center font-oxanium text-xs sm:text-sm leading-6 text-slate-400"
+              >
+                <span class="text-amber-400">Dokploy staging:</span> My separate
+                Dokploy staging environment running the Cosmic Furniture app,
+                Nginx media container and MySQL database.
+              </figcaption>
+            </figure>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              I set up a separate staging environment in Dokploy to give me a
+              realistic place to test changes before they reach production. It
+              has its own Next.js application, dedicated MySQL database and
+              Nginx Docker media container, keeping the application, data and
+              uploaded assets isolated from production. I also integrated GitHub
+              Actions to automate security and quality checks whenever changes
+              are pushed to the staging or production branches. Dependabot runs
+              weekly to check for updates to both npm packages and GitHub
+              Actions, grouping minor and patch updates into pull requests. Once
+              the security and CodeQL jobs pass, changes pushed to the staging
+              branch automatically trigger a deployment through the Dokploy API.
+              This gives me a repeatable workflow for checking changes in a safe
+              environment and keeping dependencies and code security under
+              regular review.
+            </p>
+            <div class="mx-4 my-10 grid gap-4">
+              <figure>
+                <img
+                  class="w-full mb-4 h-auto rounded-xl border border-[rgba(251,191,36,0.22)] bg-[#0a0f24] shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
+                  src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-code1.webp"
+                  alt="VSCode showing Cosmic Furniture globals.css with Tailwind theme tokens and component styles"
+                  loading="lazy"
+                  width="1697"
+                  height="1770"
+                  decoding="async"
+                />
+                <figcaption
+                  class="mt-3 px-2 text-center font-oxanium text-xs sm:text-sm leading-6 text-slate-400"
+                >
+                  <span class="text-amber-400">Tailwind reusable classes:</span>
+                  Component styles and variables being made reusable in my app.
+                </figcaption>
+              </figure>
+            </div>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              I started with the frontend first so I could establish the visuals
+              before wiring everything to a database. Tailwind CSS is used for
+              all CSS: I set up custom cosmic colours, fonts and spacing, then
+              created shared typography classes for headings, body text, buttons
+              etc... That made the more unique parts of the site easier to build
+              consistently - things like the animated gradient borders, custom
+              icon buttons, product cards, quantity controls, filter panels,
+              gallery tracks and the glassy navigation. I focused on building
+              reusable components so pages could be assembled from the same
+              blocks while still feeling distinct and responsive across desktop
+              and mobile.
+            </p>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              Once the visual foundation was in place, I focused on keeping the
+              frontend fast. Menus, the cart drawer and other interactive pieces
+              were dynamically loaded only when they were opened, which kept the
+              initial bundle smaller and avoided render blocking. I used Motion
+              for advanced animation control - shared variants, custom
+              transitions, hover and tap feedback, animated borders, and
+              carousel movement, rather than scattering one-off animations
+              throughout the app. I also made sure pages had proper metadata,
+              canonical URLs, Open Graph and Twitter cards, JSON-LD structured
+              data, sitemap and robots handling, semantic headings and
+              accessible labels so the site performs well both for users and
+              search engines.
+            </p>
+            <div class="mx-4 my-10 grid gap-4">
+              <figure>
+                <img
+                  class="w-full h-auto rounded-xl border border-[rgba(251,191,36,0.22)] bg-[#0a0f24] shadow-[0_20px_60px_rgba(0,0,0,0.35)]"
+                  src="/libs/css/assets/images/projects/desktop/cosmic-furniture/cosmic-code2.webp"
+                  alt="VSCode showing the generateStaticParams function for Cosmic Furniture product and category pages"
+                  loading="lazy"
+                  width="1233"
+                  height="810"
+                  decoding="async"
+                />
+                <figcaption
+                  class="mt-3 px-2 text-center font-oxanium text-xs sm:text-sm leading-6 text-slate-400"
+                >
+                  <span class="text-amber-400">Static generation:</span>
+                  generateStaticParams to pre-render product and category pages
+                  at build, reducing server work for better performance.
+                </figcaption>
+              </figure>
+            </div>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              For performance: of course the static pre-rendering, the main LCP
+              image gets priority loading while media further down on the page
+              stays lazy, CSS is inlined with the nextConfig experimental option
+              enabled, and fonts use display: "optional". I connected the
+              frontend to MySQL through Drizzle ORM in a way that supported fast
+              rendering and predictable caching. Shared query functions under
+              lib/db handle category listings, product details, facets, similar
+              products and product cards, with "use cache" and cacheLife keeping
+              expensive reads fast while still allowing fresh data over time.
+              Category pages fetch category content, filtered and sorted
+              products and facet counts together, while product pages load the
+              main product and similar products. Filters, sorting and pagination
+              use sanitised query limits and URL state to keep database requests
+              controlled.
+            </p>
+            <p
+              class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
+            >
+              One unexpected deployment challenge came from Railpack and
+              Dokploy. During production and staging builds, Dokploy's temporary
+              build container couldn't communicate with the MySQL service over
+              its Docker network. This meant database operations such as
+              generating static route parameters couldn't run during the normal
+              image build. Rather than redesigning the deployment setup, I
+              worked around this by adding custom Railpack build and start
+              commands to skip its default build step and run the standard npm
+              build commands when the application container starts, where it
+              could access MySQL.
+            </p>
           </div>
           <div
-            class="md:flex-shrink-[2] md:basis-1/3 md:ml-auto flex flex-col gap-4 mx-auto md:mr-0 md:max-w-none w-full md:w-fit h-fit p-0 xs:p-5 md:p-2"
+            class="md:flex-shrink-[2] md:basis-1/3 md:ml-auto flex flex-col gap-4 mx-auto md:mr-0 md:max-w-none w-full md:w-fit h-fit p-0 lg:p-2 ml-2 lg:ml-0"
           >
             <div class="">
               <h2
@@ -388,7 +897,7 @@
                 Skills
               </h2>
               <div
-                class="justify-self-end md:justify-normal w-full p-2 grid-cols-[repeat(auto-fit,minmax(50px,65px))] h-fit justify-items-center grid *:cursor-pointer"
+                class="justify-self-end md:justify-normal w-full p-2 sm:grid-cols-[repeat(auto-fit,minmax(50px,65px))] grid-cols-[repeat(auto-fit,minmax(50px,53px))] h-fit justify-items-center grid *:cursor-pointer"
               >
                 <div
                   class="flex flex-col justify-center h-20 sm:h-24 md:h-[86px] lg:h-24 group scale-110 md:scale-100 lg:scale-110"
@@ -397,6 +906,8 @@
                     class="size-9 sm:size-13 rounded-lg bg-slate-200 p-1 mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/next-js.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -411,6 +922,8 @@
                     class="size-9 sm:size-13 rounded-lg mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/react.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -425,6 +938,8 @@
                     class="size-9 sm:size-13 rounded-lg mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/typescript.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -439,6 +954,8 @@
                     class="size-9 sm:size-13 rounded-lg bg-slate-200 border-[#44a8b3] border-1 mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/tailwind.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -453,6 +970,8 @@
                     class="size-9 sm:size-13 rounded-lg bg-slate-800 border border-slate-400 mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/framer.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -467,6 +986,8 @@
                     class="size-9 sm:size-13 rounded-lg bg-white p-1 mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/mysql.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -481,6 +1002,8 @@
                     class="size-9 sm:size-14 rounded-lg mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/nodejs.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -495,6 +1018,8 @@
                     class="size-9 sm:size-13 rounded-lg mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/npm.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -509,6 +1034,8 @@
                     class="size-9 sm:size-13 rounded-lg bg-slate-200 border-[#539fce] border-2 p-1 mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/docker.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -523,6 +1050,8 @@
                     class="size-9 sm:size-13 rounded-lg bg-green-700 p-1 mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/nginx.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -537,6 +1066,8 @@
                     class="size-9 sm:size-13 rounded-lg bg-slate-800 border border-slate-400 p-1 mx-auto translate-y-0.5 group-hover:-translate-y-1 group-active:-translate-y-1 transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50"
                     src="/libs/css/assets/images/drizzle-orm.svg"
                     alt=""
+                    decoding="async"
+                    loading="lazy"
                   />
                   <span
                     class="text-xs text-white transition-all ease-in-out origin-top group-hover:delay-50 group-active:delay-50 opacity-0 blur-sm group-hover:blur-[0px] group-active:blur-[0px] group-active:opacity-100 group-hover:opacity-100 -translate-y-3 group-hover:translate-y-1 group-active:translate-y-1 font-oxanium flex h-8 w-full items-center justify-center text-center leading-4"
@@ -546,7 +1077,7 @@
                 </div>
               </div>
             </div>
-            <div>
+            <div class="hidden md:block">
               <h2
                 class="font-oxanium w-full md:w-fit before:[box-shadow:rgba(240,_46,_170,_0.4)_0px_0px,_rgba(240,_46,_170,_0.3)_0px_5px,_rgb(240_46_170_/28%)_0px_5px,_rgb(52_105_170)_0px_10px,_rgb(240_46_170_/0%)_0px_17px] before:absolute before:content-[''] before:w-2 before:h-5 before:bg-slate-200 before:left-0 before:top-3 text-xl sm:text-2xl relative whitespace-nowrap p-4 text-slate-100 drop-shadow-[0px_0px_.2em_black,0px_0px_.1em_#c4c4c4] left-0"
               >
