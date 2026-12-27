@@ -604,6 +604,19 @@
   }
 }
 
+/* Keep skill labels out of the layout so all icon containers stay equal. */
+.skills-list .skill > span {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  z-index: 2;
+  width: max-content;
+  max-width: 6rem;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
 /* Accessibility utilities */
 .skip-link {
   position: absolute;
