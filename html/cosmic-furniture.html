@@ -720,12 +720,11 @@
               Furniture, directing it to help with repetitive tasks, debugging,
               accessibility and performance audits, security improvements and
               build verification. I remained responsible for the technical
-              direction, architecture and implementation decisions, using it as
-              a tool to investigate problems, explore solutions and speed up
-              parts of the development process. I reviewed its suggestions,
-              guided its changes and tested the results rather than accepting
-              them blindly. The overall design, architecture and product
-              decisions remained mine.
+              direction and architecture, using Opencode as a tool to
+              investigate problems and speed up parts of the development
+              process. I reviewed its suggestions and tested the results rather
+              than accepting them blindly. The overall design, architecture and
+              product decisions remained mine.
             </p>
             <p
               class="font-oxanium p-4 text-white text-xs xs:text-sm sm:text-lg lg:text-xl leading-8 pb-0"
@@ -734,7 +733,7 @@
               security of my development environment. I ran OpenCode inside a
               Docker container using
               <a
-                href="https://github.com/spiermar/opencode-container"
+                href="https://github.com/pkhamre/opencode-container"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="font-semibold text-amber-300 underline decoration-amber-300/50 underline-offset-2 transition-colors hover:text-amber-200 focus-visible:text-amber-200"
@@ -880,11 +879,11 @@
               build container couldn't communicate with the MySQL service over
               its Docker network. This meant database operations such as
               generating static route parameters couldn't run during the normal
-              image build. Rather than redesigning the deployment setup, I
-              worked around this by adding custom Railpack build and start
-              commands to skip its default build step and run the standard npm
-              build commands when the application container starts, where it
-              could access MySQL.
+              build. Rather than redesigning the deployment setup, I worked
+              around this by adding custom Railpack build and start commands to
+              skip its default build step and run the standard npm build
+              commands when the application container starts, where it could
+              access MySQL.
             </p>
           </div>
           <div
